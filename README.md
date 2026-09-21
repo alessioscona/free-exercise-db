@@ -7,6 +7,66 @@ Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a brow
 I started building another fitness related app and was looking for free/open source exercise lists and imagery I stumbled upon
 [exercises.json](https://github.com/wrkout/exercises.json) which was amazing though the data wasn't structured the way I wanted it and I also wanted a browsable/searchable frontend to the data inspired by [this issue](https://github.com/wrkout/exercises.json/issues/5) so I restructured the data and built a simple frontend to it :)
 
+### Extensions in this fork
+
+This fork adds two optional, additive fields to every exercise document:
+
+```json
+{
+  "translations": {
+    "it": {
+      "name": "Ponte glutei con bilanciere",
+      "instructions": [ "…", "…", "…" ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": ["glutei", "anca", "forza"]
+  }
+}
+```
+
+*   **`translations`** — localized content keyed by language code. The
+    `instructions` array **must** have the same length and order as the base
+    `instructions` array, so the two stay aligned 1:1. Adding another language
+    requires no schema or code change.
+*   **`physiotherapy`** — whether the exercise is suitable for
+    physiotherapy/rehabilitation use, plus a small set of clinical tags. This
+    lets a consumer (e.g. ProAlly) default to showing rehab-suitable exercises
+    while still allowing the full catalog to be browsed.
+
+Both fields are optional and validated by [`schema.json`](./schema.json). The
+Italian translations follow the binding terminology in
+[`docs/glossary.it.md`](./docs/glossary.it.md).
+
+### Enrichment script
+
+`scripts/enrich.mjs` generates the Italian translations and the physiotherapy
+classification using an OpenAI-compatible LLM endpoint. It is idempotent and
+safe to re-run:
+
+```sh
+# Enrich everything that is still missing translations / classification
+node scripts/enrich.mjs
+
+# Re-do specific exercises from a JSON array of ids
+node scripts/enrich.mjs --ids missing.json --force --batch 1
+
+# Preview without writing
+node scripts/enrich.mjs --dry-run
+```
+
+Configuration via environment variables: `ENRICH_BASE_URL` (default
+`http://127.0.0.1:11434/v1`), `ENRICH_MODEL` (default
+`deepseek-v4.1-flash:cloud`), `ENRICH_BATCH`, `ENRICH_TEMPERATURE`.
+
+After enriching, regenerate the combined file so the CI `dist` check stays
+green:
+
+```sh
+make dist/exercises.json
+```
+
 ### What do they look like?
 
 All exercises are stored as seperate `JSON` documents and conform to the following [JSON Schema](./schema.json) eg.

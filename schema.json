@@ -133,6 +133,46 @@
           "type": "string"
         }
       ]
+    },
+    "translations": {
+      "type": "object",
+      "description": "Localized content keyed by BCP-47-ish language code (e.g. \"it\"). The instructions array MUST have the same length as the base \"instructions\" array so translations stay aligned 1:1.",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "instructions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "instructions"
+        ]
+      }
+    },
+    "physiotherapy": {
+      "type": "object",
+      "description": "Whether and why the exercise is suitable for physiotherapy/rehab use.",
+      "properties": {
+        "suitable": {
+          "type": "boolean"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "suitable"
+      ]
     }
   },
   "required": [
