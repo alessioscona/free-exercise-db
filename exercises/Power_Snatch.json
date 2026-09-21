@@ -28,5 +28,26 @@
     "Power_Snatch/0.jpg",
     "Power_Snatch/1.jpg"
   ],
-  "id": "Power_Snatch"
+  "id": "Power_Snatch",
+  "translations": {
+    "it": {
+      "name": "Strappo di potenza",
+      "instructions": [
+        "Inizia con un bilanciere carico a terra. La sbarra deve essere vicina o a contatto con gli stinchi e va presa con una presa ampia. I piedi devono essere direttamente sotto le anche, con le punte rivolte verso l'esterno secondo necessità. Abbassa le anche, con il petto in alto e la testa rivolta in avanti. Le spalle devono essere appena davanti al bilanciere. Questa sarà la posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso la parte anteriore dei talloni, sollevando il bilanciere da terra. L'angolo della schiena deve rimanere invariato finché il bilanciere non supera le ginocchia.",
+        "Passa alla seconda tirata estendendo anche, ginocchia e caviglie, spingendo il bilanciere verso l'alto il più rapidamente possibile. Il bilanciere deve essere vicino al corpo. Al culmine dell'estensione, solleva le spalle e lascia che i gomiti si flettano lateralmente.",
+        "Mentre porti i piedi nella posizione di ricezione, leggermente più larga, tira il corpo sotto il bilanciere mentre sollevi la sbarra sopra la testa. Il bilanciere deve essere ricevuto in uno squat parziale. Continua a sollevare il bilanciere fino alla posizione sopra la testa, ricevendo la sbarra bloccata sopra il capo.",
+        "Riporta alla posizione eretta con il peso sopra la testa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca",
+      "spalla"
+    ]
+  }
 }

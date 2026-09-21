@@ -22,5 +22,25 @@
     "One_Knee_To_Chest/0.jpg",
     "One_Knee_To_Chest/1.jpg"
   ],
-  "id": "One_Knee_To_Chest"
+  "id": "One_Knee_To_Chest",
+  "translations": {
+    "it": {
+      "name": "Un ginocchio al petto",
+      "instructions": [
+        "Inizia sdraiandoti sul pavimento.",
+        "Estendi una gamba dritta e tira l'altro ginocchio verso il petto. Mantieni sotto l'articolazione del ginocchio per proteggere la rotula.",
+        "Tira delicatamente quel ginocchio verso il naso.",
+        "Cambia lato. Questo allunga i glutei e la parte lombare della gamba piegata e il flessore dell'anca della gamba dritta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "allungamento",
+      "anca",
+      "schiena"
+    ]
+  }
 }

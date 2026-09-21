@@ -22,5 +22,24 @@
     "Recumbent_Bike/0.jpg",
     "Recumbent_Bike/1.jpg"
   ],
-  "id": "Recumbent_Bike"
+  "id": "Recumbent_Bike",
+  "translations": {
+    "it": {
+      "name": "Cyclette reclinata",
+      "instructions": [
+        "Per iniziare, siediti sulla cyclette e regola il sellino in base alla tua altezza.",
+        "Seleziona l'opzione desiderata dal menu. Potrebbe essere necessario iniziare a pedalare per accenderla. Puoi usare l'impostazione manuale oppure selezionare un programma da utilizzare. In genere, puoi inserire età e peso per stimare le calorie bruciate durante l'esercizio. Il livello di resistenza può essere modificato durante tutto l'allenamento. Le maniglie possono essere usate per monitorare la frequenza cardiaca e aiutarti a mantenere un'intensità adeguata.",
+        "Le cyclette reclinate offrono praticità, benefici cardiovascolari e un impatto minore rispetto ad altre attività. Una persona di 68 kg brucia circa 230 calorie pedalando a ritmo moderato per 30 minuti, rispetto a 450 calorie o più correndo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "riabilitazione-post-operatoria",
+      "bassa-intensita",
+      "mobilita"
+    ]
+  }
 }

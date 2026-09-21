@@ -19,5 +19,22 @@
     "Dynamic_Chest_Stretch/0.jpg",
     "Dynamic_Chest_Stretch/1.jpg"
   ],
-  "id": "Dynamic_Chest_Stretch"
+  "id": "Dynamic_Chest_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento dinamico dei pettorali",
+      "instructions": [
+        "In piedi con le mani unite e le braccia estese direttamente davanti a te. Questa sarà la posizione di partenza.",
+        "Mantenendo le braccia distese, porta rapidamente le braccia indietro il più possibile e poi di nuovo in avanti, simile a un movimento esagerato di battito delle mani. Ripeti 5-10 volte, aumentando la velocità."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "mobilita",
+      "allungamento"
+    ]
+  }
 }

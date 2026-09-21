@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "To begin, stand straight with your feet shoulder width apart from each other. Place your hands on your hips. This is the starting position.",
     "Now slowly inhale as much air as possible and then start to exhale as much as possible while bringing your stomach in as much as possible and hold this position. Try to visualize your navel touching your backbone.",
@@ -22,5 +20,26 @@
     "Stomach_Vacuum/0.jpg",
     "Stomach_Vacuum/1.jpg"
   ],
-  "id": "Stomach_Vacuum"
+  "id": "Stomach_Vacuum",
+  "translations": {
+    "it": {
+      "name": "Vacuum addominale",
+      "instructions": [
+        "Per iniziare, stai dritto con i piedi alla larghezza delle spalle. Metti le mani sui fianchi. Questa è la posizione di partenza.",
+        "Ora inspira lentamente quanta più aria possibile, poi inizia a espirare il più possibile mentre porti la pancia verso l'interno il più possibile e mantieni questa posizione. Cerca di visualizzare l'ombelico che tocca la colonna vertebrale.",
+        "Una contrazione isometrica dura circa 20 secondi. Durante i 20 secondi di mantenimento, cerca di respirare normalmente. Poi inspira e riporta la pancia alla posizione di partenza.",
+        "Una volta acquisita la pratica di questo esercizio, prova a eseguirlo per più di 20 secondi. Suggerimento: puoi arrivare progressivamente fino a 40-60 secondi.",
+        "Ripeti per il numero di serie consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "isometria",
+      "controllo-motorio",
+      "respirazione"
+    ]
+  }
 }

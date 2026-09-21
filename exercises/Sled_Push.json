@@ -23,5 +23,23 @@
     "Sled_Push/0.jpg",
     "Sled_Push/1.jpg"
   ],
-  "id": "Sled_Push"
+  "id": "Sled_Push",
+  "translations": {
+    "it": {
+      "name": "Spinta della slitta",
+      "instructions": [
+        "Carica la slitta da spinta con il peso desiderato.",
+        "Assumi una postura atletica, inclinandoti verso la slitta con le braccia completamente estese e afferrando le maniglie. Spingi la slitta il più velocemente possibile, concentrandoti sull'estensione di anche e ginocchia per rinforzare la catena posteriore."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica",
+      "carico-progressivo"
+    ]
+  }
 }

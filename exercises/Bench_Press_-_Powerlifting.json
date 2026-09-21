@@ -24,5 +24,24 @@
     "Bench_Press_-_Powerlifting/0.jpg",
     "Bench_Press_-_Powerlifting/1.jpg"
   ],
-  "id": "Bench_Press_-_Powerlifting"
+  "id": "Bench_Press_-_Powerlifting",
+  "translations": {
+    "it": {
+      "name": "Panca piana - Powerlifting",
+      "instructions": [
+        "Inizia sdraiandoti sulla panca, portando la testa oltre il bilanciere se possibile. Porta i piedi sotto di te e inarca la schiena. Usando il bilanciere per sostenere il tuo peso, solleva le spalle dalla panca e retraile, stringendo le scapole tra loro. Usa i piedi per spingere i trapezi contro la panca. Mantieni questa posizione corporea compatta durante tutto il movimento.",
+        "Qualunque sia l'ampiezza della presa, deve coprire l'anello sul bilanciere. Estrai il bilanciere dal rack senza protrarre le spalle. Concentrati sullo stringere il bilanciere e sul cercare di tirarlo a parte.",
+        "Abbassa il bilanciere verso la parte bassa del petto o la parte alta dello stomaco. Bilanciere, polso e gomito devono rimanere allineati in ogni momento.",
+        "Fai una pausa quando il bilanciere tocca il busto, poi spingi il bilanciere verso l'alto con quanta più forza possibile. I gomiti devono rimanere vicini al busto fino al blocco."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza"
+    ]
+  }
 }

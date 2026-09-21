@@ -21,5 +21,24 @@
     "Drag_Curl/0.jpg",
     "Drag_Curl/1.jpg"
   ],
-  "id": "Drag_Curl"
+  "id": "Drag_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl a trascinamento",
+      "instructions": [
+        "Afferra un bilanciere con presa supina (palmi rivolti in avanti) e porta i gomiti vicini al busto e indietro. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, flette il bilanciere verso l'alto mantenendo i gomiti indietro e \"trascinando\" il bilanciere verso l'alto mantenendolo a contatto con il busto. Suggerimento: come puoi vedere, non manterrai i gomiti bloccati ai fianchi, ma li porterai indietro. Inoltre, non sollevare le spalle.",
+        "Torna lentamente alla posizione di partenza mantenendo il bilanciere sempre a contatto con il busto.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "bicipiti",
+      "concentrica"
+    ]
+  }
 }

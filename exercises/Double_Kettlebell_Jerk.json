@@ -26,5 +26,27 @@
     "Double_Kettlebell_Jerk/0.jpg",
     "Double_Kettlebell_Jerk/1.jpg"
   ],
-  "id": "Double_Kettlebell_Jerk"
+  "id": "Double_Kettlebell_Jerk",
+  "translations": {
+    "it": {
+      "name": "Jerk con doppio kettlebell",
+      "instructions": [
+        "Tieni un kettlebell per la maniglia in ciascuna mano.",
+        "Esegui il clean dei kettlebell fino alle spalle estendendo gambe e anche mentre tiri i kettlebell verso le spalle. Ruota i polsi durante il movimento, in modo che i palmi siano rivolti in avanti. Questa sarà la tua posizione di partenza.",
+        "Abbassa il corpo piegando le ginocchia, mantenendo il busto eretto.",
+        "Inverti immediatamente la direzione, spingendo attraverso i talloni, in pratica saltando per creare slancio.",
+        "Mentre lo fai, spingi i kettlebell sopra la testa fino al blocco estendendo le braccia, usando lo slancio del corpo per muovere i pesi.",
+        "Riporta i piedi a terra in posizione di split, con un piede avanti e uno indietro.",
+        "Mantenendo i pesi sopra la testa, torna alla posizione eretta unendo i piedi. Abbassa i pesi per eseguire la ripetizione successiva."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

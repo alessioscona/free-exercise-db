@@ -18,5 +18,22 @@
     "Triceps_Stretch/0.jpg",
     "Triceps_Stretch/1.jpg"
   ],
-  "id": "Triceps_Stretch"
+  "id": "Triceps_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento per tricipiti",
+      "instructions": [
+        "Porta la mano dietro la testa, afferra il gomito e tira delicatamente. Mantieni per 10-20 secondi, poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "gomito",
+      "spalla",
+      "mobilita"
+    ]
+  }
 }

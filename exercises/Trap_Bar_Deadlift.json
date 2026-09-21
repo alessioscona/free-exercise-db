@@ -22,5 +22,25 @@
     "Trap_Bar_Deadlift/0.jpg",
     "Trap_Bar_Deadlift/1.jpg"
   ],
-  "id": "Trap_Bar_Deadlift"
+  "id": "Trap_Bar_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco da terra con trap bar",
+      "instructions": [
+        "Per questo esercizio carica una trap bar, nota anche come hex bar, con un peso appropriato appoggiata a terra. Posizionati al centro dell'attrezzo e afferra entrambe le maniglie.",
+        "Abbassa le anche, guarda in avanti con la testa e mantieni il petto in alto.",
+        "Inizia il movimento spingendo attraverso i talloni ed estendi anche e ginocchia. Evita di curvare la schiena in ogni momento.",
+        "Al completamento del movimento, abbassa il peso di nuovo a terra in modo controllato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "anca",
+      "ginocchio",
+      "catena-cinetica"
+    ]
+  }
 }

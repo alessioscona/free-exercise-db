@@ -23,5 +23,26 @@
     "Stiff-Legged_Barbell_Deadlift/0.jpg",
     "Stiff-Legged_Barbell_Deadlift/1.jpg"
   ],
-  "id": "Stiff-Legged_Barbell_Deadlift"
+  "id": "Stiff-Legged_Barbell_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco a gambe tese con bilanciere",
+      "instructions": [
+        "Afferra il bilanciere con presa prona (palmi rivolti verso il basso). Potresti aver bisogno di fasce per i polsi se utilizzi un carico significativo.",
+        "Rimani in piedi con il busto dritto e le gambe distanziate alla larghezza delle spalle o meno. Le ginocchia devono essere leggermente piegate. Questa è la tua posizione di partenza.",
+        "Mantenendo le ginocchia ferme, abbassa il bilanciere fino sopra la punta dei piedi flettendo l'anca e mantenendo la schiena dritta. Continua a scendere come se dovessi raccogliere qualcosa dal pavimento finché non avverti un allungamento sui femorali. Inspira durante questo movimento.",
+        "Riporta il busto in posizione eretta estendendo l'anca fino a tornare alla posizione di partenza. Espira durante questo movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "eccentrica",
+      "allungamento",
+      "carico-progressivo"
+    ]
+  }
 }

@@ -26,5 +26,24 @@
     "Hang_Clean/0.jpg",
     "Hang_Clean/1.jpg"
   ],
-  "id": "Hang_Clean"
+  "id": "Hang_Clean",
+  "translations": {
+    "it": {
+      "name": "Girata da sospensione",
+      "instructions": [
+        "Inizia con una presa alla larghezza delle spalle, doppia presa prona o presa a uncino, con il bilanciere appeso a metà coscia. La schiena deve essere dritta e leggermente inclinata in avanti.",
+        "Inizia estendendo in modo aggressivo attraverso anche, ginocchia e caviglie, spingendo il peso verso l'alto. Mentre lo fai, solleva le spalle verso le orecchie.",
+        "Recupera immediatamente spingendo attraverso i talloni, mantenendo il busto eretto e i gomiti in alto. Continua finché non ti sei alzato in posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -24,5 +24,26 @@
     "Leg_Press/0.jpg",
     "Leg_Press/1.jpg"
   ],
-  "id": "Leg_Press"
+  "id": "Leg_Press",
+  "translations": {
+    "it": {
+      "name": "Leg press",
+      "instructions": [
+        "Usando una macchina per la leg press, siediti e posiziona le gambe sulla pedana direttamente davanti a te con un'appoggio dei piedi medio (larghezza delle spalle). (Nota: ai fini di questa trattazione utilizzeremo l'appoggio medio descritto sopra, che mira a uno sviluppo complessivo; tuttavia puoi scegliere una qualsiasi delle tre posizioni dei piedi descritte nella sezione dedicata).",
+        "Abbassa le barre di sicurezza che tengono ferma la pedana caricata e spingi la pedana fino in fondo finché le gambe non sono completamente estese davanti a te. Consiglio: assicurati di non bloccare le ginocchia. Il busto e le gambe devono formare un angolo perfetto di 90 gradi. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, abbassa lentamente la pedana finché la parte superiore e inferiore delle gambe non formano un angolo di 90 gradi.",
+        "Spingendo principalmente con i talloni e usando i quadricipiti, torna alla posizione di partenza mentre espiri.",
+        "Ripeti per il numero di ripetizioni consigliato e assicurati di bloccare correttamente i perni di sicurezza una volta terminato. Non vuoi che la pedana ti cada addosso a pieno carico."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -23,5 +23,24 @@
     "Dumbbell_One-Arm_Upright_Row/0.jpg",
     "Dumbbell_One-Arm_Upright_Row/1.jpg"
   ],
-  "id": "Dumbbell_One-Arm_Upright_Row"
+  "id": "Dumbbell_One-Arm_Upright_Row",
+  "translations": {
+    "it": {
+      "name": "Tirata verticale a un braccio con manubrio",
+      "instructions": [
+        "Afferra un manubrio e resta in piedi con la schiena dritta, il braccio esteso davanti a te con una leggera flessione dei gomiti. Questa sarà la tua posizione di partenza. Consiglio: il manubrio deve appoggiare sulla coscia con il palmo della mano rivolto verso la coscia.",
+        "L'altra mano può restare completamente estesa di lato, all'altezza della vita, oppure afferrare una superficie fissa. Questa sarà la tua posizione di partenza.",
+        "Solleva il manubrio usando le spalle laterali mentre espiri. Il manubrio deve restare vicino al corpo durante la salita. Continua a sollevarlo finché non è quasi in linea con il mento. Consiglio: il movimento deve essere guidato dai gomiti. Mentre sollevi il manubrio, il gomito deve essere sempre più alto dell'avambraccio. Inoltre, mantieni il busto fermo e fermati un secondo in cima al movimento.",
+        "Abbassa lentamente il manubrio fino alla posizione di partenza. Inspira durante questa parte del movimento.",
+        "Ripeti per il numero di ripetizioni consigliato e cambia braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

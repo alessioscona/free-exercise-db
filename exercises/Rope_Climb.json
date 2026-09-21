@@ -25,5 +25,25 @@
     "Rope_Climb/0.jpg",
     "Rope_Climb/1.jpg"
   ],
-  "id": "Rope_Climb"
+  "id": "Rope_Climb",
+  "translations": {
+    "it": {
+      "name": "Arrampicata sulla corda",
+      "instructions": [
+        "Afferra la corda con entrambe le mani sopra la testa. Tira verso il basso la corda mentre fai un piccolo salto.",
+        "Avvolgi la corda attorno a una gamba, usando i piedi per bloccarla. Allunga le braccia verso l'alto il più possibile, stringendo saldamente la corda.",
+        "Rilascia la corda dai piedi mentre ti tiri su con le braccia, portando le ginocchia verso il petto.",
+        "Fissa di nuovo i piedi sulla corda, poi sollevati in piedi per prendere un'altra presa alta sulla corda. Continua finché non raggiungi la cima della corda.",
+        "Per scendere, allenta la presa dei piedi sulla corda mentre scivoli verso il basso con un movimento alternato delle mani."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

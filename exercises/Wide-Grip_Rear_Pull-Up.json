@@ -24,5 +24,25 @@
     "Wide-Grip_Rear_Pull-Up/0.jpg",
     "Wide-Grip_Rear_Pull-Up/1.jpg"
   ],
-  "id": "Wide-Grip_Rear_Pull-Up"
+  "id": "Wide-Grip_Rear_Pull-Up",
+  "translations": {
+    "it": {
+      "name": "Trazione Presa Larga Dietro la Nuca",
+      "instructions": [
+        "Afferra la sbarra per trazioni con i palmi rivolti in avanti usando una presa larga.",
+        "Con entrambe le braccia estese davanti a te mentre tieni la sbarra, porta il busto e la testa in avanti in modo che vi sia una linea immaginaria dalla sbarra per trazioni fino alla parte posteriore del collo. Questa è la tua posizione di partenza.",
+        "Tira il busto verso l'alto finché la sbarra non è vicina alla parte posteriore del collo. Per fare ciò, abbassa e porta indietro le spalle e le braccia, inclinando leggermente la testa in avanti. Espira mentre esegui questa parte del movimento. Consiglio: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione. Il busto superiore deve rimanere fermo mentre si sposta nello spazio e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro se non tenere la sbarra.",
+        "Dopo un secondo nella posizione di contrazione, inizia a inspirare e abbassa lentamente il busto tornando alla posizione di partenza, quando le braccia sono completamente estese e i dorsali completamente allungati.",
+        "Ripeti questo movimento per il numero prescritto di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "collo",
+      "forza"
+    ]
+  }
 }

@@ -22,5 +22,23 @@
     "Overhead_Stretch/0.jpg",
     "Overhead_Stretch/1.jpg"
   ],
-  "id": "Overhead_Stretch"
+  "id": "Overhead_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento sopra la testa",
+      "instructions": [
+        "In piedi, dritto, intreccia le dita e apri i palmi verso il soffitto. Mantieni le spalle abbassate mentre estendi le braccia verso l'alto.",
+        "Per creare un allungamento completo del tronco, tira il coccige verso il basso e stabilizza il tronco mentre lo fai. Allunga i muscoli sia sulla parte anteriore che su quella posteriore del tronco."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "mobilita",
+      "spalla",
+      "postura"
+    ]
+  }
 }

@@ -23,5 +23,26 @@
     "Seated_Dumbbell_Press/0.jpg",
     "Seated_Dumbbell_Press/1.jpg"
   ],
-  "id": "Seated_Dumbbell_Press"
+  "id": "Seated_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione con Manubri da Seduto",
+      "instructions": [
+        "Afferra un paio di manubri e siediti su una panca per military press o su una panca con schienale, posizionando i manubri in verticale sopra le cosce.",
+        "Solleva i manubri uno alla volta usando le cosce per portarli all'altezza delle spalle su ciascun lato.",
+        "Ruota i polsi in modo che i palmi delle mani siano rivolti in avanti. Questa è la tua posizione di partenza.",
+        "Mentre espiri, spingi i manubri verso l'alto finché non si toccano in cima.",
+        "Dopo una pausa di un secondo, torna lentamente alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -27,5 +27,25 @@
     "Power_Stairs/0.jpg",
     "Power_Stairs/1.jpg"
   ],
-  "id": "Power_Stairs"
+  "id": "Power_Stairs",
+  "translations": {
+    "it": {
+      "name": "Scale di potenza",
+      "instructions": [
+        "Nelle scale di potenza, gli attrezzi vengono spostati su per una scala. A scopo di allenamento, questi possono essere eseguiti con un copertone o una cassa.",
+        "Inizia prendendo l'attrezzo con entrambe le mani. Posiziona i piedi larghi, con testa e petto in alto. Spingi attraverso il terreno con i talloni, estendendo ginocchia e anche per sollevare il peso da terra.",
+        "Mentre ti inclini indietro, cerca di far oscillare il peso sulla scala, che di solito è alta circa 16-18 pollici. Puoi usare le gambe per aiutarti a spingere il peso sul gradino.",
+        "Ripeti per 3-5 ripetizioni, e continua con un peso più pesante, muovendoti il più velocemente possibile."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

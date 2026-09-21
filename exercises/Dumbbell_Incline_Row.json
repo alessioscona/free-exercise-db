@@ -24,5 +24,25 @@
     "Dumbbell_Incline_Row/0.jpg",
     "Dumbbell_Incline_Row/1.jpg"
   ],
-  "id": "Dumbbell_Incline_Row"
+  "id": "Dumbbell_Incline_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore su panca inclinata con manubri",
+      "instructions": [
+        "Con una presa neutra, appoggiati a una panca inclinata.",
+        "Prendi un manubrio in ciascuna mano con presa neutra, iniziando con le braccia distese. Questa sarà la tua posizione di partenza.",
+        "Retrai le scapole e fletti i gomiti per tirare i manubri verso il fianco.",
+        "Fai una pausa in cima al movimento, poi riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "postura",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

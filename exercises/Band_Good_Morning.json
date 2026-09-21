@@ -21,5 +21,23 @@
     "Band_Good_Morning/0.jpg",
     "Band_Good_Morning/1.jpg"
   ],
-  "id": "Band_Good_Morning"
+  "id": "Band_Good_Morning",
+  "translations": {
+    "it": {
+      "name": "Good morning con elastico",
+      "instructions": [
+        "Usando un elastico da 41 pollici, mettiti in piedi su un'estremità, con i piedi leggermente divaricati. Piega le anche per far passare l'altra estremità dell'elastico dietro il collo. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le gambe dritte, estendi le anche per raggiungere una posizione quasi verticale.",
+        "Assicurati di non incurvare la schiena mentre torni alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

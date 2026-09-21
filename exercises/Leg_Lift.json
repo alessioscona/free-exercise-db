@@ -22,5 +22,26 @@
     "Leg_Lift/0.jpg",
     "Leg_Lift/1.jpg"
   ],
-  "id": "Leg_Lift"
+  "id": "Leg_Lift",
+  "translations": {
+    "it": {
+      "name": "Sollevamento della gamba",
+      "instructions": [
+        "In piedi, ben dritto, con entrambi i piedi vicini alla larghezza delle spalle, afferra una superficie stabile come i lati di un rack per squat o lo schienale di una sedia per sostenerti e mantenere l'equilibrio.",
+        "Con o senza un peso alla caviglia, solleva una gamba dietro di te come se eseguissi un leg curl ma in piedi, mantenendo l'altra gamba distesa. Espira mentre esegui questo movimento.",
+        "Riporta lentamente la gamba sollevata verso il pavimento mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Ripeti il movimento con la gamba opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "equilibrio",
+      "stabilizzazione"
+    ]
+  }
 }

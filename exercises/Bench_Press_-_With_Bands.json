@@ -25,5 +25,28 @@
     "Bench_Press_-_With_Bands/0.jpg",
     "Bench_Press_-_With_Bands/1.jpg"
   ],
-  "id": "Bench_Press_-_With_Bands"
+  "id": "Bench_Press_-_With_Bands",
+  "translations": {
+    "it": {
+      "name": "Panca piana con elastici",
+      "instructions": [
+        "Usando una panca piana, fissa un elastico sotto la gamba della panca più vicina alla tua testa.",
+        "Una volta fissato l'elastico, afferralo per entrambe le maniglie e sdraiati sulla panca.",
+        "Estendi le braccia in modo da tenere le maniglie dell'elastico davanti a te alla larghezza delle spalle.",
+        "Una volta alla larghezza delle spalle, ruota i polsi in avanti in modo che i palmi delle mani siano rivolti in direzione opposta a te. Questa sarà la tua posizione di partenza.",
+        "Abbassa le maniglie lentamente finché il gomito non forma un angolo di 90 gradi. Mantieni sempre il pieno controllo.",
+        "Mentre espiri, solleva le maniglie usando i muscoli pettorali. Blocca le braccia nella posizione contratta, contrai il petto, mantieni per un secondo e poi inizia a scendere lentamente. Consiglio: la fase di discesa deve durare almeno il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto dal tuo programma di allenamento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

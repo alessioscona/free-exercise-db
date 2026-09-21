@@ -23,5 +23,26 @@
     "Smith_Machine_One-Arm_Upright_Row/0.jpg",
     "Smith_Machine_One-Arm_Upright_Row/1.jpg"
   ],
-  "id": "Smith_Machine_One-Arm_Upright_Row"
+  "id": "Smith_Machine_One-Arm_Upright_Row",
+  "translations": {
+    "it": {
+      "name": "Tirata al mento a un braccio alla Smith Machine",
+      "instructions": [
+        "Con il bilanciere all'altezza delle cosce, carica un peso adeguato.",
+        "Impugna il bilanciere con presa ampia e sgancia il peso, rimuovendo la mano libera dal bilanciere. Il braccio deve essere esteso mentre stai in piedi dritto con testa e petto in alto. Questa sarà la posizione di partenza.",
+        "Inizia il movimento flettendo il gomito, sollevando il braccio con il gomito rivolto verso l'esterno. Continua finché il braccio non è parallelo al pavimento.",
+        "Dopo una breve pausa, riporta il peso alla posizione di partenza.",
+        "Ripeti per il numero desiderato di ripetizioni prima di agganciare i ganci per riporre il peso nel rack."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

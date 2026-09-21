@@ -20,5 +20,23 @@
     "Seated_Glute/0.jpg",
     "Seated_Glute/1.jpg"
   ],
-  "id": "Seated_Glute"
+  "id": "Seated_Glute",
+  "translations": {
+    "it": {
+      "name": "Gluteo da seduto",
+      "instructions": [
+        "In posizione seduta con le ginocchia piegate, incrocia una caviglia sopra il ginocchio opposto. Il partner si posizionerà in piedi dietro di te. Ora inclina il busto in avanti mentre il partner ti sostiene le spalle con le mani. Questa sarà la tua posizione di partenza.",
+        "Cerca di spingere il busto indietro per 10-20 secondi, mentre il partner impedisce qualsiasi movimento reale del busto.",
+        "Ora rilascia i muscoli mentre il partner aumenta l'allungamento spingendo delicatamente il busto in avanti per 10-20 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "isometria"
+    ]
+  }
 }

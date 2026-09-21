@@ -22,5 +22,26 @@
     "Inverted_Row/0.jpg",
     "Inverted_Row/1.jpg"
   ],
-  "id": "Inverted_Row"
+  "id": "Inverted_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore invertito",
+      "instructions": [
+        "Posiziona una barra su un rack a circa l'altezza della vita. Puoi usare anche una Smith machine.",
+        "Afferra la barra con una presa più larga della larghezza delle spalle e posizionati appeso sotto la barra. Il corpo deve essere dritto con i talloni a terra e le braccia completamente estese. Questa sarà la tua posizione di partenza.",
+        "Inizia flettendo il gomito, tirando il petto verso la barra. Retrai le scapole durante l'esecuzione del movimento.",
+        "Fai una pausa in cima al movimento e riportati alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "postura",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

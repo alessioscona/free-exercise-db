@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lay flat on the floor with your arms next to your sides.",
     "Now bend your knees at around a 75 degree angle and lift your feet off the floor by around 2 inches.",
@@ -22,5 +20,26 @@
     "Bent-Knee_Hip_Raise/0.jpg",
     "Bent-Knee_Hip_Raise/1.jpg"
   ],
-  "id": "Bent-Knee_Hip_Raise"
+  "id": "Bent-Knee_Hip_Raise",
+  "translations": {
+    "it": {
+      "name": "Sollevamento dell'Anca a Ginocchia Piegate",
+      "instructions": [
+        "Sdraiati supino a terra con le braccia lungo i fianchi.",
+        "Ora piega le ginocchia a circa 75 gradi e solleva i piedi da terra di circa 5 centimetri.",
+        "Usando gli addominali bassi, porta le ginocchia verso di te mantenendo l'angolo di 75 gradi nelle gambe. Continua questo movimento finché non sollevi i fianchi da terra ruotando il bacino indietro. Espira durante questa parte del movimento. Suggerimento: al termine del movimento le ginocchia saranno sopra il petto.",
+        "Contrai gli addominali nella fase alta del movimento per un secondo, poi riporta lentamente alla posizione di partenza inspirando. Suggerimento: mantieni sempre un movimento controllato.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "lombare",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -22,5 +22,24 @@
     "Side_Standing_Long_Jump/0.jpg",
     "Side_Standing_Long_Jump/1.jpg"
   ],
-  "id": "Side_Standing_Long_Jump"
+  "id": "Side_Standing_Long_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto in lungo laterale da fermo",
+      "instructions": [
+        "Inizia in piedi con i piedi alla larghezza dei fianchi in posizione atletica. Testa e torace sollevati, ginocchia e anche leggermente piegate. Questa sarà la tua posizione di partenza.",
+        "Inclinati verso destra ed estendi anche, ginocchia e caviglie per saltare in aria. Usa le braccia per guidare il movimento, saltando il più lontano possibile verso destra.",
+        "Atterra rivolto nella stessa direzione con i piedi alla larghezza dei fianchi, assorbendo l'impatto con la parte inferiore del corpo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

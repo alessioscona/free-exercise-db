@@ -21,5 +21,22 @@
     "Running_Treadmill/0.jpg",
     "Running_Treadmill/1.jpg"
   ],
-  "id": "Running_Treadmill"
+  "id": "Running_Treadmill",
+  "translations": {
+    "it": {
+      "name": "Corsa su tapis roulant",
+      "instructions": [
+        "Per iniziare, sali sul tapis roulant e seleziona l'opzione desiderata dal menu. La maggior parte dei tapis roulant ha un'impostazione manuale, oppure puoi selezionare un programma di corsa. In genere, puoi inserire età e peso per stimare le calorie bruciate durante l'esercizio. L'inclinazione può essere regolata per modificare l'intensità dell'allenamento.",
+        "I tapis roulant offrono praticità, benefici cardiovascolari e di solito hanno un impatto minore rispetto alla corsa all'aperto. Una persona di 68 kg brucerà oltre 450 calorie correndo a 8 miglia orarie per 30 minuti. Mantieni una postura corretta mentre corri e afferrati alle maniglie solo quando necessario, ad esempio quando scendi o controlli la frequenza cardiaca."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "deambulazione",
+      "catena-cinetica",
+      "controllo-motorio"
+    ]
+  }
 }

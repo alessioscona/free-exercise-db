@@ -24,5 +24,25 @@
     "Landmine_180s/0.jpg",
     "Landmine_180s/1.jpg"
   ],
-  "id": "Landmine_180s"
+  "id": "Landmine_180s",
+  "translations": {
+    "it": {
+      "name": "Landmine 180",
+      "instructions": [
+        "Posiziona un bilanciere in un landmine oppure fissalo saldamente in un angolo. Carica il bilanciere con un peso adeguato.",
+        "Solleva il bilanciere da terra portandolo all'altezza delle spalle con entrambe le mani e le braccia estese davanti a te. Assumi una posizione con i piedi divaricati. Questa sarà la tua posizione di partenza.",
+        "Esegui il movimento ruotando il tronco e le anche mentre fai oscillare il peso fino in basso su un lato. Mantieni le braccia estese per tutta la durata dell'esercizio.",
+        "Inverti il movimento facendo oscillare il peso fino in basso sul lato opposto.",
+        "Continua alternando il movimento fino al completamento della serie."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

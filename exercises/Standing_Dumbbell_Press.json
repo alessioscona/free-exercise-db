@@ -20,5 +20,23 @@
     "Standing_Dumbbell_Press/0.jpg",
     "Standing_Dumbbell_Press/1.jpg"
   ],
-  "id": "Standing_Dumbbell_Press"
+  "id": "Standing_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Spinta in piedi con manubri",
+      "instructions": [
+        "In piedi con i piedi alla larghezza delle spalle, prendi un manubrio in ciascuna mano. Solleva i manubri all'altezza della testa, con i gomiti verso l'esterno e circa a 90 gradi. Questa sarà la posizione di partenza.",
+        "Mantenendo una tecnica rigorosa, senza slancio delle gambe né inclinazione all'indietro, estendi il gomito per sollevare i pesi insieme direttamente sopra la testa.",
+        "Fai una pausa e riporta lentamente il peso alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -20,5 +20,23 @@
     "Arm_Circles/0.jpg",
     "Arm_Circles/1.jpg"
   ],
-  "id": "Arm_Circles"
+  "id": "Arm_Circles",
+  "translations": {
+    "it": {
+      "name": "Circonduzioni delle braccia",
+      "instructions": [
+        "In piedi, estendi le braccia distese ai lati. Le braccia devono essere parallele al suolo e perpendicolari (angolo di 90 gradi) al busto. Questa sarà la tua posizione di partenza.",
+        "Inizia lentamente a disegnare cerchi di circa 30 cm di diametro con ciascun braccio disteso. Respira normalmente durante il movimento.",
+        "Continua il movimento circolare delle braccia distese per circa dieci secondi. Poi inverti il movimento, andando nella direzione opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "mobilita",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -25,5 +25,24 @@
     "Sledgehammer_Swings/0.jpg",
     "Sledgehammer_Swings/1.jpg"
   ],
-  "id": "Sledgehammer_Swings"
+  "id": "Sledgehammer_Swings",
+  "translations": {
+    "it": {
+      "name": "Swing con la mazza",
+      "instructions": [
+        "Per questo esercizio ti servono un copertone e una mazza. Posizionati di fronte al copertone a circa sessanta centimetri di distanza, con una posizione dei piedi sfalsata. Impugna la mazza.",
+        "Se sei destrorso, la mano sinistra deve trovarsi all'estremità inferiore del manico e la mano destra più in alto, vicino alla testa.",
+        "Mentre sollevi la mazza, la mano destra scorre verso la testa; mentre scendi con lo swing, la mano destra scorre verso il basso per unirsi alla sinistra. Colpisci il copertone con tutta la forza possibile. Controlla il rimbalzo della mazza sul copertone.",
+        "Ripeti dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

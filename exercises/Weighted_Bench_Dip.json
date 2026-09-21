@@ -23,5 +23,26 @@
     "Weighted_Bench_Dip/0.jpg",
     "Weighted_Bench_Dip/1.jpg"
   ],
-  "id": "Weighted_Bench_Dip"
+  "id": "Weighted_Bench_Dip",
+  "translations": {
+    "it": {
+      "name": "Dip su panca con peso",
+      "instructions": [
+        "Per questo esercizio devi posizionare una panca dietro la schiena e un'altra davanti a te. Con le panche perpendicolari al corpo, afferra il bordo di una panca con le mani vicine al corpo, distanziate alla larghezza delle spalle. Le braccia devono essere completamente estese.",
+        "Le gambe saranno estese in avanti sopra l'altra panca. Le gambe devono essere parallele al pavimento mentre il busto è perpendicolare al pavimento. Fai posizionare il manubrio sulle tue cosce dal partner. Nota: questo esercizio si esegue al meglio con un partner, poiché posizionare il peso sulle cosce può essere difficoltoso e causare infortuni senza assistenza. Questa sarà la tua posizione di partenza.",
+        "Abbassa lentamente il corpo inspirando, piegando i gomiti, finché non scendi abbastanza da creare un angolo leggermente inferiore a 90 gradi tra braccio e avambraccio. Suggerimento: mantieni i gomiti il più vicini possibile durante tutto il movimento. Gli avambracci devono sempre puntare verso il basso.",
+        "Usando i tricipiti per riportare su il busto, sollevati di nuovo alla posizione di partenza espirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

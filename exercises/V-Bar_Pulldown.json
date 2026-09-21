@@ -25,5 +25,27 @@
     "V-Bar_Pulldown/0.jpg",
     "V-Bar_Pulldown/1.jpg"
   ],
-  "id": "V-Bar_Pulldown"
+  "id": "V-Bar_Pulldown",
+  "translations": {
+    "it": {
+      "name": "Lat machine con V-Bar",
+      "instructions": [
+        "Siediti sulla macchina per la lat machine con una V-Bar agganciata alla carrucola superiore.",
+        "Regola il cuscinetto per le ginocchia della macchina in base alla tua altezza. Questi cuscinetti impediscono che il tuo corpo venga sollevato dalla resistenza applicata alla barra.",
+        "Afferra la V-bar con i palmi rivolti l'uno verso l'altro (presa neutra). Spingi in fuori il petto e inclinati leggermente indietro (circa 30 gradi) per attivare meglio i dorsali. Questa sarà la tua posizione di partenza.",
+        "Usando i dorsali, tira la barra verso il basso mentre contri le scapole. Continua finché il petto non tocca quasi la V-bar. Espira mentre esegui questo movimento. Suggerimento: mantieni il busto fermo per tutta la durata del movimento.",
+        "Dopo aver mantenuto per un secondo la posizione di contrazione, riporta lentamente la barra alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "schiena",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

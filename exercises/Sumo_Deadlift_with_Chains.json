@@ -29,5 +29,25 @@
     "Sumo_Deadlift_with_Chains/0.jpg",
     "Sumo_Deadlift_with_Chains/1.jpg"
   ],
-  "id": "Sumo_Deadlift_with_Chains"
+  "id": "Sumo_Deadlift_with_Chains",
+  "translations": {
+    "it": {
+      "name": "Stacco Sumo con Catene",
+      "instructions": [
+        "Puoi fissare le catene ai manicotti del bilanciere, oppure appoggiare semplicemente la parte centrale sopra il bilanciere in modo che il carico aumenti maggiormente durante il sollevamento. Cerca di tenere le estremità delle catene lontane dai dischi per non colpirli quando abbassi il peso.",
+        "Inizia con un bilanciere caricato a terra. Avvicinati al bilanciere in modo che intersechi il centro dei piedi. I piedi devono essere molto divaricati, vicino ai collarini. Piega le anche per afferrare il bilanciere. Le braccia devono essere direttamente sotto le spalle, all'interno delle gambe, e puoi usare una presa prona, una presa mista o una presa a uncino. Rilascia le spalle, il che di fatto allunga le braccia.",
+        "Fai un respiro, poi abbassa le anche, guardando avanti con la testa e il petto in alto. Spingi attraverso il pavimento, allargando i piedi, con il peso sulla metà posteriore dei piedi. Estendi attraverso anche e ginocchia.",
+        "Quando il bilanciere supera le ginocchia, inclinati indietro e spingi le anche verso il bilanciere, avvicinando le scapole.",
+        "Riporta il peso a terra piegando le anche e controllando il peso durante la discesa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }

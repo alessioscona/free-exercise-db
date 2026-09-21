@@ -21,5 +21,22 @@
     "Trail_Running_Walking/0.jpg",
     "Trail_Running_Walking/1.jpg"
   ],
-  "id": "Trail_Running_Walking"
+  "id": "Trail_Running_Walking",
+  "translations": {
+    "it": {
+      "name": "Corsa/Camminata su sentiero",
+      "instructions": [
+        "Correre o camminare su sentieri farà pompare il sangue e battere il cuore quasi immediatamente. Assicurati di avere scarpe adeguate. Mentre usi i muscoli di polpacci e glutei per tirarti su per una salita, ginocchia, articolazioni e caviglie assorbono la maggior parte dell'impatto nella discesa. Fai passi più piccoli quando cammini in discesa, mantieni le ginocchia piegate per ridurre l'impatto e rallenta per evitare di cadere.",
+        "Una persona di 150 libbre può bruciare oltre 200 calorie in 30 minuti camminando in salita, rispetto a 175 su una superficie piana. Se corre sul sentiero, una persona di 150 libbre può bruciare ben oltre 500 calorie in 30 minuti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "deambulazione",
+      "ginocchio",
+      "caviglia"
+    ]
+  }
 }

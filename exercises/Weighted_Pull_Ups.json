@@ -22,5 +22,25 @@
     "Weighted_Pull_Ups/0.jpg",
     "Weighted_Pull_Ups/1.jpg"
   ],
-  "id": "Weighted_Pull_Ups"
+  "id": "Weighted_Pull_Ups",
+  "translations": {
+    "it": {
+      "name": "Trazioni con peso",
+      "instructions": [
+        "Fissa un peso a una cintura da dip e assicurala intorno alla vita. Afferra la sbarra per trazioni con i palmi delle mani rivolti in avanti. Per una presa media, le mani devono essere distanziate alla larghezza delle spalle. Entrambe le braccia devono essere estese davanti a te mentre tengono la sbarra con la presa scelta.",
+        "Porta il busto indietro di circa 30 gradi creando una curvatura nella zona lombare e spingendo il petto in fuori. Questa sarà la tua posizione di partenza.",
+        "Ora espira e tira il busto verso l'alto finché la testa non è sopra le mani. Concentrati sul contrarre le scapole indietro e verso il basso mentre raggiungi la posizione di massima contrazione.",
+        "Dopo un breve momento nella posizione di massima contrazione, inspira e abbassa lentamente il busto tornando alla posizione di partenza con le braccia estese e i dorsali completamente allungati."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

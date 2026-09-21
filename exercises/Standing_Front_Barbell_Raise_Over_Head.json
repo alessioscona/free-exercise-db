@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "To begin, stand straight with a barbell in your hands. You should grip the bar with palms facing down and a closer than shoulder width grip apart from each other.",
     "Your feet should be shoulder width apart from each other. Your elbows should be slightly bent. This is the starting position.",
@@ -22,5 +20,25 @@
     "Standing_Front_Barbell_Raise_Over_Head/0.jpg",
     "Standing_Front_Barbell_Raise_Over_Head/1.jpg"
   ],
-  "id": "Standing_Front_Barbell_Raise_Over_Head"
+  "id": "Standing_Front_Barbell_Raise_Over_Head",
+  "translations": {
+    "it": {
+      "name": "Sollevamento Frontale con Bilanciere Sopra la Testa in Piedi",
+      "instructions": [
+        "Per iniziare, mettiti in piedi con un bilanciere tra le mani. Afferra la barra con i palmi rivolti verso il basso e una presa più stretta della larghezza delle spalle.",
+        "I piedi devono essere alla larghezza delle spalle. I gomiti devono essere leggermente flessi. Questa è la posizione di partenza.",
+        "Solleva il bilanciere finché non si trova direttamente sopra la testa mentre espiri. Assicurati di mantenere i gomiti leggermente flessi durante ogni ripetizione.",
+        "Una volta avvertita la contrazione, inizia ad abbassare il bilanciere riportandolo alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -21,5 +21,24 @@
     "Cross_Body_Hammer_Curl/0.jpg",
     "Cross_Body_Hammer_Curl/1.jpg"
   ],
-  "id": "Cross_Body_Hammer_Curl"
+  "id": "Cross_Body_Hammer_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl a martello incrociato",
+      "instructions": [
+        "Stai in piedi dritto con un manubrio in ciascuna mano. Le mani devono essere lungo i fianchi con i palmi rivolti verso l'interno.",
+        "Mantenendo i palmi rivolti verso l'interno e senza ruotare il braccio, fletti il manubrio del braccio destro verso la spalla sinistra mentre espiri. Tocca la spalla con la parte superiore del manubrio e mantieni la contrazione per un secondo.",
+        "Abbassa lentamente il manubrio lungo lo stesso percorso mentre inspiri, poi ripeti lo stesso movimento con il braccio sinistro.",
+        "Continua ad alternare in questo modo finché non hai eseguito il numero di ripetizioni consigliato per ciascun braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -22,5 +22,24 @@
     "One-Arm_Medicine_Ball_Slam/0.jpg",
     "One-Arm_Medicine_Ball_Slam/1.jpg"
   ],
-  "id": "One-Arm_Medicine_Ball_Slam"
+  "id": "One-Arm_Medicine_Ball_Slam",
+  "translations": {
+    "it": {
+      "name": "Slam unilaterale con palla medica",
+      "instructions": [
+        "Inizia in posizione eretta con un appoggio sfalsato e atletico. Tieni una palla medica in una mano, dallo stesso lato della gamba posteriore. Questa sarà la tua posizione di partenza.",
+        "Inizia caricando il braccio, sollevando la palla medica sopra la testa. Nel farlo, estendi anche, ginocchia e caviglie per caricare lo slam.",
+        "Al massimo dell'estensione, fletti spalle, colonna e anche per scagliare con forza la palla al suolo direttamente davanti a te.",
+        "Riprendi la palla al rimbalzo e continua per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

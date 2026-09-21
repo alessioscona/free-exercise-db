@@ -21,5 +21,25 @@
     "Standing_Alternating_Dumbbell_Press/0.jpg",
     "Standing_Alternating_Dumbbell_Press/1.jpg"
   ],
-  "id": "Standing_Alternating_Dumbbell_Press"
+  "id": "Standing_Alternating_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni alternate con manubri in piedi",
+      "instructions": [
+        "Stai in piedi con un manubrio in ciascuna mano. Solleva i manubri all'altezza delle spalle con i palmi rivolti in avanti e i gomiti rivolti verso l'esterno. Questa sarà la posizione di partenza.",
+        "Estendi un braccio per spingere il manubrio verso l'alto, mantenendo l'altro braccio fermo. Non inclinarti e non dare strattoni al peso durante il movimento.",
+        "Dopo una breve pausa, riporta il peso alla posizione di partenza.",
+        "Ripeti dal lato opposto, continuando ad alternare le braccia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione",
+      "carico-progressivo"
+    ]
+  }
 }

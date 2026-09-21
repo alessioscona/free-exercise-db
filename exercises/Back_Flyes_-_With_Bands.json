@@ -24,5 +24,27 @@
     "Back_Flyes_-_With_Bands/0.jpg",
     "Back_Flyes_-_With_Bands/1.jpg"
   ],
-  "id": "Back_Flyes_-_With_Bands"
+  "id": "Back_Flyes_-_With_Bands",
+  "translations": {
+    "it": {
+      "name": "Croci inverse con elastici",
+      "instructions": [
+        "Fai passare un elastico attorno a un supporto fisso, come quello di un rack per squat.",
+        "Afferra l'elastico dalle maniglie e allontanati in modo che la tensione dell'elastico aumenti.",
+        "Estendi e solleva le braccia distese davanti a te. Suggerimento: le braccia devono essere distese e parallele al pavimento, perpendicolari al busto. I piedi devono essere ben saldi a terra, alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, porta le braccia ai lati e indietro. Mantieni le braccia distese e parallele al pavimento. Continua il movimento finché le braccia non sono distese ai lati.",
+        "Dopo una pausa, torna alla posizione originale mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "postura",
+      "forza"
+    ]
+  }
 }

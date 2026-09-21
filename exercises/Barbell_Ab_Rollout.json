@@ -22,5 +22,25 @@
     "Barbell_Ab_Rollout/0.jpg",
     "Barbell_Ab_Rollout/1.jpg"
   ],
-  "id": "Barbell_Ab_Rollout"
+  "id": "Barbell_Ab_Rollout",
+  "translations": {
+    "it": {
+      "name": "Ab Rollout con Bilanciere",
+      "instructions": [
+        "Per questo esercizio devi assumere la posizione di push-up, ma invece di appoggiare le mani a terra, afferrerai un bilanciere olimpico (caricato con 5-10 libbre per lato). Questa sarà la tua posizione di partenza.",
+        "Mantenendo una leggera curva nella schiena, solleva le anche e fai rotolare il bilanciere verso i piedi mentre espiri. Suggerimento: durante l'esecuzione del movimento, i glutei devono sollevarsi, devi mantenere gli addominali contratti e conservare la postura della schiena in ogni momento. Inoltre le braccia devono rimanere perpendicolari al pavimento per tutta la durata del movimento. In caso contrario, solleciterai le spalle e la schiena più degli addominali.",
+        "Dopo una seconda contrazione in alto, inizia a far rotolare il bilanciere in avanti verso la posizione di partenza lentamente mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

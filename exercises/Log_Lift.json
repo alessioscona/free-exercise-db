@@ -28,5 +28,23 @@
     "Log_Lift/0.jpg",
     "Log_Lift/1.jpg"
   ],
-  "id": "Log_Lift"
+  "id": "Log_Lift",
+  "translations": {
+    "it": {
+      "name": "Sollevamento del log",
+      "instructions": [
+        "Inizia in piedi con il log davanti a te. Afferra le maniglie e inizia il clean del log. Mentre sei piegato in avanti per iniziare il clean, cerca di portare il log il più in alto possibile, tirandolo verso il petto. Estendi anche e ginocchia per sollevarlo e completare il clean.",
+        "Spingi la testa indietro e guarda in alto, creando un appoggio sul petto per sostenere il log. Inizia la spinta con un piccolo affondo, flettendo leggermente le ginocchia e invertendo il movimento. Questo push press genererà lo slancio per far muovere il log verticalmente. Continua estendendo i gomiti per spingere il log sopra la testa. Non ci sono regole rigide sulla tecnica, quindi usa le tecniche con cui sei più efficiente. Mentre il log viene spinto, assicurati di portare la testa in avanti a ogni ripetizione, guardando davanti a te.",
+        "Ripeti il maggior numero di volte possibile. Cerca di controllare la discesa del log mentre viene riportato a terra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "forza"
+    ]
+  }
 }

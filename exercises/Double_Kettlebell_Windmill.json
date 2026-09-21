@@ -24,5 +24,25 @@
     "Double_Kettlebell_Windmill/0.jpg",
     "Double_Kettlebell_Windmill/1.jpg"
   ],
-  "id": "Double_Kettlebell_Windmill"
+  "id": "Double_Kettlebell_Windmill",
+  "translations": {
+    "it": {
+      "name": "Windmill con due kettlebell",
+      "instructions": [
+        "Posiziona una kettlebell davanti al piede anteriore ed esegui un clean e un press con una kettlebell sopra la testa con il braccio opposto. Porta la kettlebell alla spalla estendendo gambe e anche mentre tiri la kettlebell verso le spalle. Ruota il polso durante il movimento, in modo che il palmo sia rivolto in avanti.",
+        "Mantenendo la kettlebell bloccata sopra la testa in ogni momento, spingi il bacino in fuori nella direzione della kettlebell bloccata. Ruota i piedi verso l'esterno con un angolo di quarantacinque gradi rispetto al braccio con la kettlebell bloccata.",
+        "Piegandoti sull'anca da un lato, con il bacino spinto in fuori, inclinati lentamente finché non riesci a raccogliere la kettlebell dal pavimento. Mantieni sempre lo sguardo sulla kettlebell che tieni sopra la testa.",
+        "Fai una pausa di un secondo dopo aver raccolto la kettlebell da terra e inverti il movimento tornando alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "spalla",
+      "anca",
+      "stabilizzazione"
+    ]
+  }
 }

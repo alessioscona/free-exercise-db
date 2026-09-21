@@ -24,5 +24,24 @@
     "Smith_Machine_Upright_Row/0.jpg",
     "Smith_Machine_Upright_Row/1.jpg"
   ],
-  "id": "Smith_Machine_Upright_Row"
+  "id": "Smith_Machine_Upright_Row",
+  "translations": {
+    "it": {
+      "name": "Tirate al mento alla Smith Machine",
+      "instructions": [
+        "Per iniziare, imposta il bilanciere sulla Smith Machine a un'altezza che sia circa a metà delle cosce. Una volta scelta l'altezza corretta e caricato il bilanciere, afferra la barra con una presa prona (palmi in avanti) alla larghezza delle spalle. Potresti aver bisogno di fasce per i polsi se usi un carico significativo.",
+        "Solleva il bilanciere ed estendi completamente le braccia con la schiena dritta. Ci deve essere una leggera piega ai gomiti. Questa è la posizione di partenza.",
+        "Usa le spalle laterali per sollevare il bilanciere mentre espiri. Il bilanciere deve essere vicino al corpo mentre lo muovi verso l'alto. Continua a sollevarlo finché non tocca quasi il mento. Suggerimento: i gomiti devono guidare il movimento. Mentre sollevi il bilanciere, i gomiti devono essere sempre più alti degli avambracci. Inoltre, mantieni il busto fermo e fai una pausa di un secondo nella parte alta del movimento.",
+        "Abbassa il bilanciere lentamente di nuovo alla posizione di partenza. Inspira mentre esegui questa parte del movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

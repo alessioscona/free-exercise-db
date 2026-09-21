@@ -20,5 +20,22 @@
     "Upper_Back-Leg_Grab/0.jpg",
     "Upper_Back-Leg_Grab/1.jpg"
   ],
-  "id": "Upper_Back-Leg_Grab"
+  "id": "Upper_Back-Leg_Grab",
+  "translations": {
+    "it": {
+      "name": "Allungamento schiena alta e gambe",
+      "instructions": [
+        "Da seduto, piegati in avanti per abbracciare le cosce dal basso con entrambe le braccia.",
+        "Mantieni le ginocchia unite e le gambe estese mentre porti il petto verso le ginocchia. Puoi anche allungare i dorsali medi allontanando la schiena dalle ginocchia mentre le abbracci."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "schiena",
+      "lombare"
+    ]
+  }
 }

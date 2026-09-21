@@ -29,5 +29,29 @@
     "Squat_with_Plate_Movers/0.jpg",
     "Squat_with_Plate_Movers/1.jpg"
   ],
-  "id": "Squat_with_Plate_Movers"
+  "id": "Squat_with_Plate_Movers",
+  "translations": {
+    "it": {
+      "name": "Squat con Spostamento del Disco",
+      "instructions": [
+        "Per iniziare, posiziona prima il bilanciere su un rack appena sotto il livello delle spalle. Colloca un disco sul terreno a un paio di piedi dietro il rack. Una volta caricato il bilanciere, portati sotto di esso e appoggia la parte posteriore delle spalle sulla barra.",
+        "Afferra il bilanciere con entrambe le mani e sollevalo dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack e assumi una stance ampia con le punte dei piedi leggermente rivolte verso l'esterno, con un piede sul disco. Mantieni sempre la testa in alto. Questa sarà la tua posizione di partenza.",
+        "Inizia ad abbassare lentamente il bilanciere piegando ginocchia e anche. Continua a scendere finché l'angolo tra la coscia e i polpacci diventa leggermente inferiore a 90 gradi.",
+        "Solleva il bilanciere espirando, spingendo il pavimento con i talloni mentre estendi anche e ginocchia.",
+        "Nella parte alta del movimento, fai un passo laterale, portando i piedi insieme sul lato opposto del disco.",
+        "Con il piede interno, spingi il disco facendolo scivolare sul pavimento fino al punto in cui eri appena posizionato.",
+        "Posiziona il piede interno sul disco, assumendo una stance ampia per la ripetizione successiva."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

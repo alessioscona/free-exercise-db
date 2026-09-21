@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Grab a straight bar or E-Z bar attachment that is attached to the low pulley with both hands, using an underhand (palms facing up) shoulder-width grip.",
     "Lie flat on your back on top of an exercise mat in front of the weight stack with your feet flat against the frame of the pulley machine and your legs straight.",
@@ -23,5 +21,26 @@
     "Lying_Cable_Curl/0.jpg",
     "Lying_Cable_Curl/1.jpg"
   ],
-  "id": "Lying_Cable_Curl"
+  "id": "Lying_Cable_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl ai cavi da supino",
+      "instructions": [
+        "Afferra con entrambe le mani un attacco a barra dritta o bilanciere EZ collegato alla puleggia bassa, con presa supina (palmi rivolti verso l'alto) alla larghezza delle spalle.",
+        "Sdraiati supino su un tappetino davanti al pacco pesi con i piedi appoggiati contro il telaio della macchina a pulegge e le gambe distese.",
+        "Con le braccia estese e i gomiti vicini al busto, piega leggermente le braccia. Questa sarà la tua posizione di partenza.",
+        "Mantenendo fermi i bracci superiori e i gomiti vicini al busto, flette la barra lentamente verso il petto mentre espiri e contrai i bicipiti.",
+        "Dopo una contrazione di un secondo nella parte alta del movimento, riporta lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

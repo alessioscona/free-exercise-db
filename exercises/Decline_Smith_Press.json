@@ -23,5 +23,25 @@
     "Decline_Smith_Press/0.jpg",
     "Decline_Smith_Press/1.jpg"
   ],
-  "id": "Decline_Smith_Press"
+  "id": "Decline_Smith_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni declinate alla Smith machine",
+      "instructions": [
+        "Posiziona una panca declinata sotto la Smith machine. Ora posiziona il bilanciere a un'altezza che puoi raggiungere sdraiato con le braccia quasi completamente estese. Con una presa prona più ampia della larghezza delle spalle, sblocca il bilanciere dal supporto e tienilo dritto sopra di te con le braccia estese. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, abbassa il bilanciere in modo controllato flettendo i gomiti, sfiorando leggermente il busto.",
+        "Dopo una breve pausa, riporta il bilanciere alla posizione di partenza estendendo i gomiti, espirando mentre lo fai.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Al termine della serie, blocca di nuovo il bilanciere nel supporto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

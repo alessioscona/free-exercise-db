@@ -25,5 +25,22 @@
     "Conans_Wheel/0.jpg",
     "Conans_Wheel/1.jpg"
   ],
-  "id": "Conans_Wheel"
+  "id": "Conans_Wheel",
+  "translations": {
+    "it": {
+      "name": "Ruota di Conan",
+      "instructions": [
+        "Con il peso caricato, esegui una presa zurcher sull'estremità dell'attrezzo. Posiziona la barra nell'incavo del gomito e afferra il polso. Cerca di mantenere il peso sollevato dagli avambracci.",
+        "Inizia sollevando il peso da terra. Mantieni una postura compatta ed eretta mentre inizi a camminare, con passi brevi e rapidi. Guarda in alto e lontano mentre ruoti in cerchio. Non trattenere il respiro durante la prova. Continua a camminare finché non completi uno o più giri completi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "postura"
+    ]
+  }
 }

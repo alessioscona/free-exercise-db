@@ -30,5 +30,24 @@
     "Keg_Load/0.jpg",
     "Keg_Load/1.jpg"
   ],
-  "id": "Keg_Load"
+  "id": "Keg_Load",
+  "translations": {
+    "it": {
+      "name": "Caricamento del fusto",
+      "instructions": [
+        "Per caricare i fusti, posiziona il numero desiderato a una distanza dalla piattaforma di carico, tipicamente 30-50 piedi.",
+        "Inizia afferrando la maniglia vicina del primo fusto, inclinandolo su un lato per afferrare il bordo opposto del fondo del fusto. Solleva il fusto fino al petto.",
+        "Più in alto riesci a posizionare il fusto, più velocemente dovresti riuscire a muoverti verso la piattaforma. Di solito non è consentito appoggiarlo sulla spalla. Assicurati di mantenere una presa salda sul fusto. Muoviti il più rapidamente possibile verso la piattaforma e caricalo, estendendo attraverso anche, ginocchia e caviglie per portarlo il più in alto possibile.",
+        "Riporta alla posizione di partenza per recuperare il fusto successivo e ripeti fino al completamento dell'evento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

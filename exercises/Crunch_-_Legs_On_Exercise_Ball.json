@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie flat on your back with your feet resting on an exercise ball and your knees bent at a 90 degree angle.",
     "Place your feet three to four inches apart and point your toes inward so they touch.",
@@ -24,5 +22,27 @@
     "Crunch_-_Legs_On_Exercise_Ball/0.jpg",
     "Crunch_-_Legs_On_Exercise_Ball/1.jpg"
   ],
-  "id": "Crunch_-_Legs_On_Exercise_Ball"
+  "id": "Crunch_-_Legs_On_Exercise_Ball",
+  "translations": {
+    "it": {
+      "name": "Crunch con gambe su fitball",
+      "instructions": [
+        "Sdraiati supino con i piedi appoggiati su una fitball e le ginocchia flesse a 90 gradi.",
+        "Posiziona i piedi a una distanza di 8-10 cm e ruota le punte verso l'interno in modo che si tocchino.",
+        "Appoggia le mani leggermente ai lati della testa mantenendo i gomiti vicini al busto. Consiglio: non intrecciare le dita dietro la testa.",
+        "Premi la zona lombare verso il pavimento per isolare meglio gli addominali. Questa sarà la tua posizione di partenza.",
+        "Inizia a sollevare le spalle da terra e continua a premere verso il basso con la zona lombare il più possibile. Le spalle devono sollevarsi da terra solo di circa 10 cm e la zona lombare deve rimanere a contatto con il pavimento. Espira durante questa fase del movimento. Contrai con forza gli addominali al culmine della contrazione e mantieni per un secondo. Consiglio: concentrati su un movimento lento e controllato. Evita di usare lo slancio in qualsiasi momento.",
+        "Torna lentamente alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

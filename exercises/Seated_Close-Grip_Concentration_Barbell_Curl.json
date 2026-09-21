@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit down on a flat bench with a barbell or E-Z Bar in front of you in between your legs. Your legs should be spread with the knees bent and the feet on the floor.",
     "Use your arms to pick the barbell up and place the back of your upper arms on top of your inner thighs (around three and a half inches away from the front of the knee). A supinated grip closer than shoulder width is needed to perform this exercise. Tip: Your arm should be extended at arms length and the barbell should be above the floor. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Seated_Close-Grip_Concentration_Barbell_Curl/0.jpg",
     "Seated_Close-Grip_Concentration_Barbell_Curl/1.jpg"
   ],
-  "id": "Seated_Close-Grip_Concentration_Barbell_Curl"
+  "id": "Seated_Close-Grip_Concentration_Barbell_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl di concentrazione con bilanciere a presa stretta da seduto",
+      "instructions": [
+        "Siediti su una panca piana con un bilanciere o un bilanciere EZ davanti a te, tra le gambe. Le gambe devono essere divaricate, con le ginocchia piegate e i piedi a terra.",
+        "Usa le braccia per sollevare il bilanciere e appoggia il retro della parte superiore delle braccia sulla parte interna delle cosce (a circa nove centimetri dalla parte anteriore del ginocchio). Per eseguire questo esercizio è necessaria una presa supina più stretta della larghezza delle spalle. Consiglio: il braccio deve essere esteso completamente e il bilanciere deve trovarsi sopra il pavimento. Questa sarà la posizione di partenza.",
+        "Mantenendo ferma la parte superiore delle braccia, flette i pesi in avanti contraendo i bicipiti mentre espiri. Solo gli avambracci devono muoversi. Continua il movimento fino a quando i bicipiti sono completamente contratti e i manubri sono all'altezza delle spalle. Mantieni la posizione contratta per un secondo contraendo i bicipiti.",
+        "Inizia lentamente a riportare il bilanciere alla posizione di partenza mentre inspiri. Consiglio: evita movimenti oscillatori in qualsiasi momento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

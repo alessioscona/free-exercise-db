@@ -30,5 +30,24 @@
     "Sandbag_Load/0.jpg",
     "Sandbag_Load/1.jpg"
   ],
-  "id": "Sandbag_Load"
+  "id": "Sandbag_Load",
+  "translations": {
+    "it": {
+      "name": "Carico di sacchi di sabbia",
+      "instructions": [
+        "Per caricare sacchi di sabbia o altri oggetti, inizia con gli attrezzi posizionati a una certa distanza dalla piattaforma di carico, tipicamente 50 piedi.",
+        "Inizia sollevando il sacco di sabbia. I sacchi di sabbia sono estremamente scomodi e il modo di sollevarli può variare a seconda del particolare sacco utilizzato. Afferra il più possibile attorno ad esso, estendendo anche e ginocchia per tirarlo in alto. Di solito non è consentito portarlo sulla spalla.",
+        "Muoviti il più rapidamente possibile verso la piattaforma e caricalo, estendendo anche, ginocchia e caviglie per portarlo il più in alto possibile. Posizionalo sulla piattaforma, assicurandoti che non cada.",
+        "Torna alla posizione di partenza per prendere il sacco di sabbia successivo e ripeti fino al completamento dell'evento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "carico-progressivo"
+    ]
+  }
 }

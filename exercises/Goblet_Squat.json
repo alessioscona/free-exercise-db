@@ -23,5 +23,24 @@
     "Goblet_Squat/0.jpg",
     "Goblet_Squat/1.jpg"
   ],
-  "id": "Goblet_Squat"
+  "id": "Goblet_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat a Coppa",
+      "instructions": [
+        "In piedi, tieni un kettlebell leggero per le corna vicino al petto. Questa sarà la tua posizione di partenza.",
+        "Accovacciati tra le gambe finché i femorali non toccano i polpacci. Mantieni petto e testa in alto e la schiena dritta.",
+        "Nella posizione bassa, fai una pausa e usa i gomiti per spingere le ginocchia verso l'esterno. Riporta alla posizione di partenza e ripeti per 10-20 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

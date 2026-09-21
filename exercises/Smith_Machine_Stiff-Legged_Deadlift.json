@@ -23,5 +23,26 @@
     "Smith_Machine_Stiff-Legged_Deadlift/0.jpg",
     "Smith_Machine_Stiff-Legged_Deadlift/1.jpg"
   ],
-  "id": "Smith_Machine_Stiff-Legged_Deadlift"
+  "id": "Smith_Machine_Stiff-Legged_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco a gambe tese alla Smith Machine",
+      "instructions": [
+        "Per iniziare, imposta il bilanciere sulla Smith Machine a un'altezza che sia circa a metà delle cosce. Una volta scelta l'altezza corretta e caricato il bilanciere, afferra la barra con una presa prona (palmi in avanti) alla larghezza delle spalle. Potresti aver bisogno di fasce per i polsi se usi un carico significativo.",
+        "Solleva il bilanciere estendendo completamente le braccia mantenendo la schiena dritta. Stai in piedi con il busto dritto e le gambe distanziate con una stance alla larghezza delle spalle o più stretta. Le ginocchia devono essere leggermente piegate. Questa è la tua posizione di partenza.",
+        "Mantenendo le ginocchia ferme, abbassa il bilanciere sopra la parte superiore dei piedi piegandoti in vita mentre mantieni la schiena dritta. Continua a muoverti in avanti come se dovessi raccogliere qualcosa dal pavimento finché non senti un allungamento sui femorali. Espira mentre esegui questo movimento.",
+        "Inizia a riportare il busto dritto verso l'alto non appena senti l'allungamento dei femorali, estendendo le anche e la vita finché non torni alla posizione di partenza. Inspira mentre esegui questo movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "schiena",
+      "allungamento",
+      "eccentrica"
+    ]
+  }
 }

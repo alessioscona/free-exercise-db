@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit down on an incline bench with the incline set anywhere between 30 to 60 degrees while holding a dumbbell on each hand. Tip: You can change the angle to hit the muscle a little differently each time.",
     "Extend your arms straight in front of you and have your palms facing down with the dumbbells raised about 1 inch above your thighs. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Front_Incline_Dumbbell_Raise/0.jpg",
     "Front_Incline_Dumbbell_Raise/1.jpg"
   ],
-  "id": "Front_Incline_Dumbbell_Raise"
+  "id": "Front_Incline_Dumbbell_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzata Frontale Inclinata con Manubri",
+      "instructions": [
+        "Siediti su una panca inclinata con l'inclinazione impostata tra 30 e 60 gradi, tenendo un manubrio in ciascuna mano. Suggerimento: puoi cambiare l'angolo per stimolare il muscolo in modo leggermente diverso ogni volta.",
+        "Estendi le braccia dritte davanti a te e tieni i palmi rivolti verso il basso con i manubri sollevati di circa 2,5 cm sopra le cosce. Questa sarà la tua posizione di partenza.",
+        "Solleva lentamente i manubri dritti verso l'alto finché non sono leggermente sopra le spalle, mantenendo i gomiti bloccati. Contrai in alto per un secondo e assicurati di espirare durante questa parte del movimento. Suggerimento: mantieni la testa appoggiata alla panca e le gambe a terra in ogni momento.",
+        "Abbassa le braccia fino alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

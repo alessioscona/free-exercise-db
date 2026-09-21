@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "forearms"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start by kneeling on a mat with your palms flat and your fingers pointing back toward your knees.",
     "Slowly lean back keeping your palms flat on the floor until you feel a stretch in your wrists and forearms. Hold for 20-30 seconds."
@@ -19,5 +17,22 @@
     "Kneeling_Forearm_Stretch/0.jpg",
     "Kneeling_Forearm_Stretch/1.jpg"
   ],
-  "id": "Kneeling_Forearm_Stretch"
+  "id": "Kneeling_Forearm_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento degli avambracci in ginocchio",
+      "instructions": [
+        "Inizia inginocchiandoti su un tappetino con i palmi piatti e le dita rivolte all'indietro verso le ginocchia.",
+        "Inclina lentamente il busto all'indietro mantenendo i palmi piatti sul pavimento finché non senti un allungamento nei polsi e negli avambracci. Mantieni per 20-30 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "polso",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

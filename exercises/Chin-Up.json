@@ -24,5 +24,26 @@
     "Chin-Up/0.jpg",
     "Chin-Up/1.jpg"
   ],
-  "id": "Chin-Up"
+  "id": "Chin-Up",
+  "translations": {
+    "it": {
+      "name": "Trazione a presa supina",
+      "instructions": [
+        "Afferra la sbarra per trazioni con i palmi rivolti verso il busto e una presa più stretta della larghezza delle spalle.",
+        "Con entrambe le braccia estese davanti a te mentre tieni la sbarra alla larghezza di presa scelta, mantieni il busto il più dritto possibile creando una curvatura a livello lombare e spingendo il petto in fuori. Questa è la posizione di partenza. Suggerimento: mantenere il busto il più dritto possibile massimizza la stimolazione dei bicipiti riducendo al minimo il coinvolgimento della schiena.",
+        "Mentre espiri, tira il busto verso l'alto finché la testa non si trova circa al livello della sbarra. Concentrati sull'uso dei bicipiti per eseguire il movimento. Mantieni i gomiti vicini al busto. Suggerimento: la parte superiore del busto deve rimanere ferma mentre si sposta nello spazio e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro oltre a tenere la sbarra.",
+        "Dopo un secondo di contrazione dei bicipiti nella posizione contratta, abbassa lentamente il busto tornando alla posizione di partenza, quando le braccia sono completamente estese. Inspira durante questa porzione del movimento.",
+        "Ripeti questo movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "spalla",
+      "gomito",
+      "catena-cinetica"
+    ]
+  }
 }

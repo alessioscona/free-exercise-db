@@ -24,5 +24,26 @@
     "Decline_Dumbbell_Bench_Press/0.jpg",
     "Decline_Dumbbell_Bench_Press/1.jpg"
   ],
-  "id": "Decline_Dumbbell_Bench_Press"
+  "id": "Decline_Dumbbell_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni con manubri su panca declinata",
+      "instructions": [
+        "Fissa le gambe all'estremità della panca declinata e sdraiati con un manubrio in ciascuna mano appoggiato sopra le cosce. I palmi delle mani saranno rivolti l'uno verso l'altro.",
+        "Una volta sdraiato, porta i manubri davanti a te alla larghezza delle spalle.",
+        "Una volta alla larghezza delle spalle, ruota i polsi in avanti in modo che i palmi delle mani siano rivolti in avanti. Questa sarà la tua posizione di partenza.",
+        "Abbassa i pesi lentamente ai lati mentre espiri. Mantieni sempre il pieno controllo dei manubri. Consiglio: durante tutto il movimento, gli avambracci devono rimanere sempre perpendicolari al pavimento.",
+        "Mentre espiri, spingi i manubri verso l'alto usando i pettorali. Blocca le braccia nella posizione di contrazione, contrai il petto, mantieni per un secondo e poi inizia a scendere lentamente. Consiglio: la fase di discesa deve durare almeno il doppio rispetto a quella di salita.",
+        "Ripeti il movimento per il numero di ripetizioni previsto dal tuo programma di allenamento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

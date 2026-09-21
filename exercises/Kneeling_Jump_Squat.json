@@ -23,5 +23,23 @@
     "Kneeling_Jump_Squat/0.jpg",
     "Kneeling_Jump_Squat/1.jpg"
   ],
-  "id": "Kneeling_Jump_Squat"
+  "id": "Kneeling_Jump_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat con salto in ginocchio",
+      "instructions": [
+        "Inizia in ginocchio sul pavimento con un bilanciere appoggiato sulla parte posteriore delle spalle, oppure puoi usare il peso corporeo per questo esercizio. Può essere eseguito all'interno di un power rack per facilitare lo sbloccaggio del bilanciere.",
+        "Porta indietro le anche finché i glutei non toccano i piedi, mantenendo la testa e il petto sollevati.",
+        "Esplodi verso l'alto con le anche, generando potenza sufficiente per atterrare con i piedi piatti sul pavimento.",
+        "Continua con lo squat spingendo attraverso i talloni ed estendendo le ginocchia fino a raggiungere la posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit up straight on an exercise mat.",
     "Touch the soles of your feet together with your feet six to eight inches in front of your hips.",
@@ -21,5 +19,25 @@
     "Seated_Overhead_Stretch/0.jpg",
     "Seated_Overhead_Stretch/1.jpg"
   ],
-  "id": "Seated_Overhead_Stretch"
+  "id": "Seated_Overhead_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento sopra la testa da seduto",
+      "instructions": [
+        "Siediti con la schiena dritta su un tappetino per esercizi.",
+        "Unisci le piante dei piedi con i piedi a circa 15-20 cm davanti alle anche.",
+        "Appoggia una mano sul pavimento accanto a te e l'altra dietro la testa.",
+        "Solleva il gomito verso il soffitto inclinando il busto dal lato opposto. Mantieni per 10-20 secondi, poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "mobilita",
+      "schiena",
+      "respirazione"
+    ]
+  }
 }

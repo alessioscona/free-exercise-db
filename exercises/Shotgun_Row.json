@@ -22,5 +22,25 @@
     "Shotgun_Row/0.jpg",
     "Shotgun_Row/1.jpg"
   ],
-  "id": "Shotgun_Row"
+  "id": "Shotgun_Row",
+  "translations": {
+    "it": {
+      "name": "Shotgun Row (Rematore Shotgun)",
+      "instructions": [
+        "Aggancia una singola maniglia a un cavo basso.",
+        "Dopo aver selezionato il peso corretto, posizionati a un paio di passi di distanza con una stance ampia e divaricata. Il braccio deve essere esteso e la spalla portata in avanti. Questa sarà la tua posizione di partenza.",
+        "Esegui il movimento retraendo la spalla e flettendo il gomito. Mentre tiri, supina il polso, ruotando il palmo verso l'alto.",
+        "Dopo una breve pausa, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "schiena",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

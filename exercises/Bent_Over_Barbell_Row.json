@@ -23,5 +23,24 @@
     "Bent_Over_Barbell_Row/0.jpg",
     "Bent_Over_Barbell_Row/1.jpg"
   ],
-  "id": "Bent_Over_Barbell_Row"
+  "id": "Bent_Over_Barbell_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore con Bilanciere a Busto Flesso",
+      "instructions": [
+        "Impugnando un bilanciere con presa prona (palmi rivolti verso il basso), piega leggermente le ginocchia e porta il busto in avanti flettendoti dalla vita, mantenendo la schiena dritta finché non è quasi parallela al pavimento. Suggerimento: assicurati di tenere la testa alta. Il bilanciere deve pendere direttamente davanti a te, con le braccia perpendicolari al pavimento e al busto. Questa è la tua posizione di partenza.",
+        "Ora, mantenendo il busto fermo, espira e solleva il bilanciere verso di te. Mantieni i gomiti vicini al busto e usa solo gli avambracci per sostenere il peso. Nella posizione alta di contrazione, contrai i muscoli della schiena e mantieni una breve pausa.",
+        "Poi inspira e abbassa lentamente il bilanciere alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "postura"
+    ]
+  }
 }

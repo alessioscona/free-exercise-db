@@ -28,5 +28,25 @@
     "Kipping_Muscle_Up/0.jpg",
     "Kipping_Muscle_Up/1.jpg"
   ],
-  "id": "Kipping_Muscle_Up"
+  "id": "Kipping_Muscle_Up",
+  "translations": {
+    "it": {
+      "name": "Muscle up con kipping",
+      "instructions": [
+        "Afferra gli anelli usando una presa falsa, con la base dei palmi sopra gli anelli.",
+        "Inizia con un movimento oscillando leggermente le gambe all'indietro.",
+        "Contrasta quel movimento oscillando le gambe in avanti e in alto, portando mento e petto indietro con uno scatto, tirandoti su con entrambe le braccia mentre lo fai. Quando raggiungi la posizione alta della trazione, tira gli anelli verso le ascelle mentre ruoti le spalle in avanti, permettendo ai gomiti di muoversi dritti all'indietro dietro di te. Questo ti mette nella posizione corretta per continuare nella fase di dip del movimento.",
+        "Mantenendo controllo e stabilità, estendi attraverso il gomito per completare il movimento.",
+        "Fai attenzione quando ti abbassi verso il terreno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

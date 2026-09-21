@@ -22,5 +22,25 @@
     "Band_Pull_Apart/0.jpg",
     "Band_Pull_Apart/1.jpg"
   ],
-  "id": "Band_Pull_Apart"
+  "id": "Band_Pull_Apart",
+  "translations": {
+    "it": {
+      "name": "Apertura con Banda",
+      "instructions": [
+        "Inizia con le braccia estese dritte davanti a te, tenendo la banda con entrambe le mani.",
+        "Inizia il movimento eseguendo un movimento di reverse fly, spostando le mani lateralmente ai lati.",
+        "Mantieni i gomiti estesi durante l'esecuzione del movimento, portando la banda al petto. Assicurati di mantenere le spalle indietro durante l'esercizio.",
+        "Fai una pausa al completamento del movimento, riportando alla posizione di partenza in modo controllato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "forza",
+      "postura"
+    ]
+  }
 }

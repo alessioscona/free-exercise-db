@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Kneel below a high pulley that contains a rope attachment.",
     "Grasp cable rope attachment and lower the rope until your hands are placed next to your face.",
@@ -23,5 +21,26 @@
     "Cable_Crunch/0.jpg",
     "Cable_Crunch/1.jpg"
   ],
-  "id": "Cable_Crunch"
+  "id": "Cable_Crunch",
+  "translations": {
+    "it": {
+      "name": "Crunch ai cavi",
+      "instructions": [
+        "Inginocchiati sotto una carrucola alta dotata di attacco a corda.",
+        "Afferra l'attacco a corda e abbassa la corda finché le mani non si trovano accanto al viso.",
+        "Fletti leggermente le anche e lascia che il peso iperestenda i lombari. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le anche ferme, fletti il busto contraendo gli addominali in modo che i gomiti si avvicinino al centro delle cosce. Espira durante questa fase del movimento e mantieni la contrazione per un secondo.",
+        "Riporta lentamente alla posizione di partenza inspirando. Consiglio: assicurati di mantenere una tensione costante sugli addominali per tutto il movimento. Inoltre, non scegliere un peso così pesante che i lombari sostengano la maggior parte del lavoro.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

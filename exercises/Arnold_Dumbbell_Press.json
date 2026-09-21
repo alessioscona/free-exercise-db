@@ -22,5 +22,25 @@
     "Arnold_Dumbbell_Press/0.jpg",
     "Arnold_Dumbbell_Press/1.jpg"
   ],
-  "id": "Arnold_Dumbbell_Press"
+  "id": "Arnold_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione Arnold con manubri",
+      "instructions": [
+        "Siediti su una panca con schienale e tieni due manubri davanti a te all'altezza della parte superiore del petto, con i palmi rivolti verso il corpo e i gomiti piegati. Suggerimento: le braccia devono essere vicine al busto. La posizione di partenza deve somigliare alla fase di contrazione di un curl con manubri.",
+        "Ora, per eseguire il movimento, solleva i manubri ruotando i palmi delle mani finché non sono rivolti in avanti.",
+        "Continua a sollevare i manubri finché le braccia non sono estese sopra di te in posizione distesa. Espira durante questa fase del movimento.",
+        "Dopo una pausa di un secondo in alto, inizia ad abbassare i manubri alla posizione originale ruotando i palmi delle mani verso di te. Suggerimento: il braccio sinistro ruoterà in senso antiorario mentre il destro ruoterà in senso orario. Inspira durante questa fase del movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

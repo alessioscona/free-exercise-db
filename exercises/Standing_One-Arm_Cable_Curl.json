@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start out by grabbing single handle next to the low pulley machine. Make sure you are far enough from the machine so that your arm is supporting the weight.",
     "Make sure that your upper arm is stationary, perpendicular to the floor with elbows in and palms facing forward. Your non lifting arm should be grabbing your waist. This will allow you to keep your balance.",
@@ -23,5 +21,25 @@
     "Standing_One-Arm_Cable_Curl/0.jpg",
     "Standing_One-Arm_Cable_Curl/1.jpg"
   ],
-  "id": "Standing_One-Arm_Cable_Curl"
+  "id": "Standing_One-Arm_Cable_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl a un braccio al cavo in piedi",
+      "instructions": [
+        "Inizia afferrando una maniglia singola accanto alla macchina a cavo basso. Assicurati di essere abbastanza lontano dalla macchina in modo che il braccio sostenga il peso.",
+        "Assicurati che il braccio superiore sia fermo, perpendicolare al pavimento, con i gomiti in dentro e i palmi rivolti in avanti. Il braccio non in azione deve afferrare il fianco. Questo ti permetterà di mantenere l'equilibrio.",
+        "Inizia lentamente a flettere la maniglia singola verso l'alto mantenendo fermo il braccio superiore finché l'avambraccio non tocca il bicipite, espirando. Consiglio: solo l'avambraccio deve muoversi.",
+        "Mantieni la posizione di contrazione contraendo il bicipite, poi riabbassa la maniglia singola fino alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia braccio durante l'esecuzione di questo esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

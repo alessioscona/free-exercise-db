@@ -21,5 +21,24 @@
     "Incline_Cable_Chest_Press/0.jpg",
     "Incline_Cable_Chest_Press/1.jpg"
   ],
-  "id": "Incline_Cable_Chest_Press"
+  "id": "Incline_Cable_Chest_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione per i pettorali ai cavi su panca inclinata",
+      "instructions": [
+        "Regola il peso su un valore adeguato e siediti afferrando le maniglie. Le braccia superiori devono essere a circa 45 gradi rispetto al busto, con testa e petto sollevati. I gomiti devono essere piegati a circa 90 gradi. Questa sarà la posizione di partenza.",
+        "Inizia estendendo i gomiti, spingendo le maniglie una verso l'altra davanti a te. Mantieni le scapole addotte durante l'esecuzione del movimento.",
+        "Dopo una pausa a completa estensione, riporta alla posizione di partenza mantenendo la tensione sui cavi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica",
+      "stabilizzazione"
+    ]
+  }
 }

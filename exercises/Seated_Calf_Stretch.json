@@ -22,5 +22,24 @@
     "Seated_Calf_Stretch/0.jpg",
     "Seated_Calf_Stretch/1.jpg"
   ],
-  "id": "Seated_Calf_Stretch"
+  "id": "Seated_Calf_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei polpacci da seduto",
+      "instructions": [
+        "Siediti con la schiena dritta su un tappetino da esercizio.",
+        "Piega un ginocchio e appoggia quel piede sul pavimento per stabilizzare il busto.",
+        "Distendi l'altra gamba e fletti la caviglia.",
+        "Usando un elastico, un asciugamano o la mano se riesci a raggiungerla, tira le dita dei piedi verso di te. Mantieni per 10-20 secondi, poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "caviglia",
+      "mobilita"
+    ]
+  }
 }

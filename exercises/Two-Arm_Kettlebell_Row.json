@@ -20,5 +20,23 @@
     "Two-Arm_Kettlebell_Row/0.jpg",
     "Two-Arm_Kettlebell_Row/1.jpg"
   ],
-  "id": "Two-Arm_Kettlebell_Row"
+  "id": "Two-Arm_Kettlebell_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore con due kettlebell",
+      "instructions": [
+        "Posiziona due kettlebell davanti ai piedi. Piega leggermente le ginocchia e poi spingi il bacino il più possibile in fuori mentre ti pieghi in avanti per assumere la posizione di partenza.",
+        "Afferra entrambi i kettlebell e tirali verso l'addome, retraendo le scapole e flettendo i gomiti. Mantieni la schiena dritta. Abbassa e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "spalla",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

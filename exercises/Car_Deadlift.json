@@ -25,5 +25,25 @@
     "Car_Deadlift/0.jpg",
     "Car_Deadlift/1.jpg"
   ],
-  "id": "Car_Deadlift"
+  "id": "Car_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco da terra con auto",
+      "instructions": [
+        "L'attrezzatura di questa disciplina presenta di solito maniglie a presa neutra, ma alcune versioni hanno una barra dritta che si può affrontare come uno stacco da terra normale. L'attrezzatura può essere caricata con un veicolo o altri oggetti pesanti come pneumatici da trattore o fusti.",
+        "Posizionati al centro tra le maniglie se sei forte nello squat, oppure arretra di qualche centimetro se sei forte nello stacco da terra. I piedi devono essere alla larghezza delle anche. Piega l'anca per afferrare le maniglie. Una volta sistemati piedi e presa, fai un respiro profondo, poi abbassa le anche e flette le ginocchia.",
+        "Guarda avanti con la testa, mantieni il petto in alto e la schiena inarcata, e inizia a spingere attraverso i talloni per sollevare il peso. Mentre il peso sale, avvicina le scapole mentre spingi le anche in avanti.",
+        "Abbassa il peso piegando le anche e accompagnandolo verso il pavimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

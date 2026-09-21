@@ -21,5 +21,25 @@
     "Platform_Hamstring_Slides/0.jpg",
     "Platform_Hamstring_Slides/1.jpg"
   ],
-  "id": "Platform_Hamstring_Slides"
+  "id": "Platform_Hamstring_Slides",
+  "translations": {
+    "it": {
+      "name": "Scivolate dei femorali su piattaforma",
+      "instructions": [
+        "Per questo movimento è necessario un pavimento in legno o simile. Sdraiati sulla schiena con le gambe estese. Posiziona un asciugamano da palestra o un peso leggero sotto il tallone. Questa è la posizione di partenza.",
+        "Inizia il movimento flettendo il ginocchio, mantenendo l'altra gamba distesa.",
+        "Continua ad avvicinare il tallone a te, facendolo scivolare sul pavimento.",
+        "Alla massima flessione del ginocchio, inverti il movimento per tornare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "eccentrica",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -23,5 +23,27 @@
     "One-Legged_Cable_Kickback/0.jpg",
     "One-Legged_Cable_Kickback/1.jpg"
   ],
-  "id": "One-Legged_Cable_Kickback"
+  "id": "One-Legged_Cable_Kickback",
+  "translations": {
+    "it": {
+      "name": "Kickback ai cavi a una gamba",
+      "instructions": [
+        "Aggancia un cinturino in cuoio per caviglia a una carrucola bassa dei cavi e poi fissa il cinturino alla caviglia.",
+        "Posizionati di fronte al pacco pesi a una distanza di circa sessanta centimetri, afferrando il telaio in acciaio per sostenerti.",
+        "Mantenendo le ginocchia e le anche leggermente piegate e gli addominali contratti, contrai i glutei per \"calciare\" lentamente la gamba in lavoro all'indietro lungo un arco semicircolare, il più in alto possibile in modo confortevole, mentre espiri. Suggerimento: a completa estensione, contrai i glutei per un secondo per ottenere una contrazione di picco.",
+        "Ora riporta lentamente la gamba in lavoro in avanti, resistendo alla trazione del cavo, fino a raggiungere la posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia gamba e ripeti il movimento dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

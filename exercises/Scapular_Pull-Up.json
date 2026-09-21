@@ -21,5 +21,24 @@
     "Scapular_Pull-Up/0.jpg",
     "Scapular_Pull-Up/1.jpg"
   ],
-  "id": "Scapular_Pull-Up"
+  "id": "Scapular_Pull-Up",
+  "translations": {
+    "it": {
+      "name": "Trazione scapolare",
+      "instructions": [
+        "Afferra una sbarra per trazioni con presa prona.",
+        "Da una posizione di sospensione, sollevati di alcuni centimetri senza usare le braccia. Fallo deprimendo il cingolo scapolare con un movimento inverso di sollevamento delle spalle.",
+        "Fai una pausa al completamento del movimento, poi torna lentamente alla posizione di partenza prima di eseguire altre ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "controllo-motorio",
+      "catena-cinetica"
+    ]
+  }
 }

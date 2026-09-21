@@ -23,5 +23,25 @@
     "Barbell_Shoulder_Press/0.jpg",
     "Barbell_Shoulder_Press/1.jpg"
   ],
-  "id": "Barbell_Shoulder_Press"
+  "id": "Barbell_Shoulder_Press",
+  "translations": {
+    "it": {
+      "name": "Shoulder Press con bilanciere",
+      "instructions": [
+        "Siediti su una panca con schienale all'interno di un rack. Posiziona un bilanciere a un'altezza appena sopra la testa. Afferra il bilanciere con presa prona (palmi rivolti in avanti).",
+        "Una volta impugnato il bilanciere con l'ampiezza di presa corretta, solleva la barra sopra la testa bloccando le braccia. Mantienila all'altezza delle spalle e leggermente davanti alla testa. Questa è la tua posizione di partenza.",
+        "Abbassa lentamente la barra fino alle spalle mentre inspiri.",
+        "Solleva la barra di nuovo fino alla posizione di partenza mentre espiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

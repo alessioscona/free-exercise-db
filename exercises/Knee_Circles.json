@@ -21,5 +21,23 @@
     "Knee_Circles/0.jpg",
     "Knee_Circles/1.jpg"
   ],
-  "id": "Knee_Circles"
+  "id": "Knee_Circles",
+  "translations": {
+    "it": {
+      "name": "Cerchi con le ginocchia",
+      "instructions": [
+        "Stai in piedi con le gambe unite e le mani ai fianchi.",
+        "Ora muovi le ginocchia con un movimento circolare mentre respiri normalmente.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "mobilita",
+      "controllo-motorio"
+    ]
+  }
 }

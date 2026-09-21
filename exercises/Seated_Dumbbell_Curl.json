@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit on a flat bench with a dumbbell on each hand being held at arms length. The elbows should be close to the torso.",
     "Rotate the palms of the hands so that they are facing your torso. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Seated_Dumbbell_Curl/0.jpg",
     "Seated_Dumbbell_Curl/1.jpg"
   ],
-  "id": "Seated_Dumbbell_Curl"
+  "id": "Seated_Dumbbell_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl con Manubri da Seduto",
+      "instructions": [
+        "Siediti su una panca piana con un manubrio in ciascuna mano tenuto a braccia distese. I gomiti devono essere vicini al busto.",
+        "Ruota i palmi delle mani in modo che siano rivolti verso il busto. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il braccio fermo, flette i pesi e inizia a ruotare i polsi una volta che i manubri superano le cosce, in modo che i palmi delle mani siano rivolti in avanti al termine del movimento. Assicurati di contrarre i bicipiti mentre espiri e che si muovano solo gli avambracci. Continua il movimento finché i bicipiti sono completamente contratti e i manubri sono all'altezza delle spalle. Mantieni la posizione contratta per un secondo contraendo i bicipiti.",
+        "Inizia lentamente a riportare i manubri alla posizione di partenza mentre inspiri e ruoti i polsi di nuovo verso una presa neutra.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

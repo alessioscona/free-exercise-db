@@ -24,5 +24,25 @@
     "Single-Leg_Hop_Progression/0.jpg",
     "Single-Leg_Hop_Progression/1.jpg"
   ],
-  "id": "Single-Leg_Hop_Progression"
+  "id": "Single-Leg_Hop_Progression",
+  "translations": {
+    "it": {
+      "name": "Progressione di saltelli su una gamba",
+      "instructions": [
+        "Disponi una fila di coni davanti a te. Assumi una posizione eretta rilassata, in equilibrio su una gamba. Solleva il ginocchio della gamba opposta. Questa sarà la tua posizione di partenza.",
+        "Salta in avanti, saltando e atterrando con la stessa gamba oltre il cono.",
+        "Usa un salto con contromovimento per saltare da un cono all'altro.",
+        "Alla fine, girati e torna indietro sull'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "equilibrio",
+      "propriocezione",
+      "catena-cinetica"
+    ]
+  }
 }

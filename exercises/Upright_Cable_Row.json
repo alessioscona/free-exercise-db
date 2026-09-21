@@ -21,5 +21,24 @@
     "Upright_Cable_Row/0.jpg",
     "Upright_Cable_Row/1.jpg"
   ],
-  "id": "Upright_Cable_Row"
+  "id": "Upright_Cable_Row",
+  "translations": {
+    "it": {
+      "name": "Tirata al mento ai cavi",
+      "instructions": [
+        "Afferra un accessorio a barra dritta collegato a una carrucola bassa con presa prona (palmi rivolti verso le cosce) a una larghezza leggermente inferiore a quella delle spalle. La barra deve appoggiarsi sulla parte superiore delle cosce. Le braccia devono essere estese con una leggera flessione dei gomiti e la schiena deve essere dritta. Questa sarà la tua posizione di partenza.",
+        "Usa i lati delle spalle per sollevare la barra dei cavi mentre espiri. La barra deve rimanere vicina al corpo mentre la muovi verso l'alto. Continua a sollevarla finché non sfiora il mento. Consiglio: i gomiti devono guidare il movimento. Mentre sollevi la barra, i gomiti devono essere sempre più alti degli avambracci. Inoltre, mantieni il busto fermo e fermati per un secondo in cima al movimento.",
+        "Abbassa lentamente la barra riportandola alla posizione di partenza. Inspira mentre esegui questa parte del movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

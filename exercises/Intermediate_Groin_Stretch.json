@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "hamstrings"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on your back with your legs extended. Loop a belt, rope, or band around one of your feet, and swing that leg as far to the side as you can. This will be your starting position.",
     "Pull gently on the belt to create tension in your groin and hamstring muscles. Hold for 10-20 seconds, and repeat on the other side."
@@ -19,5 +17,23 @@
     "Intermediate_Groin_Stretch/0.jpg",
     "Intermediate_Groin_Stretch/1.jpg"
   ],
-  "id": "Intermediate_Groin_Stretch"
+  "id": "Intermediate_Groin_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento intermedio per l'interno coscia",
+      "instructions": [
+        "Sdraiati supino con le gambe estese. Fai passare una cintura, una corda o un elastico attorno a un piede e porta quella gamba il più possibile di lato. Questa sarà la tua posizione di partenza.",
+        "Tira delicatamente la cintura per creare tensione nei muscoli dell'interno coscia e nei femorali. Mantieni per 10-20 secondi e ripeti dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "mobilita",
+      "bassa-intensita"
+    ]
+  }
 }

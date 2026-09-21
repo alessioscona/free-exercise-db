@@ -22,5 +22,24 @@
     "Windmills/0.jpg",
     "Windmills/1.jpg"
   ],
-  "id": "Windmills"
+  "id": "Windmills",
+  "translations": {
+    "it": {
+      "name": "Mulini a vento",
+      "instructions": [
+        "Sdraiati sulla schiena con le braccia estese ai lati e le gambe dritte. Questa sarà la tua posizione di partenza.",
+        "Solleva una gamba e incrociala rapidamente sopra il corpo, cercando di toccare il terreno vicino alla mano opposta.",
+        "Riporta alla posizione di partenza e ripeti con la gamba opposta. Continua ad alternare per 10-20 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "anca",
+      "mobilita",
+      "allungamento"
+    ]
+  }
 }

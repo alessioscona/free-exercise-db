@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Connect a rope attachment to a high pulley cable and position a mat on the floor in front of it.",
     "Grab the rope with both hands and kneel approximately two feet back from the tower.",
@@ -26,5 +24,29 @@
     "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/0.jpg",
     "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists/1.jpg"
   ],
-  "id": "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists"
+  "id": "Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists",
+  "translations": {
+    "it": {
+      "name": "Crunch ai cavi in ginocchio con torsioni oblique alternate",
+      "instructions": [
+        "Collega un'impugnatura a corda a un cavo con carrucola alta e posiziona un tappetino sul pavimento davanti ad essa.",
+        "Afferra la corda con entrambe le mani e inginocchiati a circa sessanta centimetri dalla torre.",
+        "Posiziona la corda dietro la testa con le mani all'altezza delle orecchie.",
+        "Mantieni le mani nella stessa posizione, contrai gli addominali e tira la corda verso il basso con un movimento di crunch fino a portare i gomiti alle ginocchia.",
+        "Fermati brevemente in basso e risali in modo lento e controllato fino a raggiungere la posizione di partenza.",
+        "Ripeti lo stesso movimento verso il basso fino a metà discesa, momento in cui inizierai a ruotare uno dei gomiti verso il ginocchio opposto.",
+        "Ancora una volta, fermati brevemente in basso e risali in modo lento e controllato fino a raggiungere la posizione di partenza.",
+        "Ripeti lo stesso movimento di prima, ma alterna l'altro gomito verso il ginocchio opposto.",
+        "Continua questa serie di movimenti fino all'esaurimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

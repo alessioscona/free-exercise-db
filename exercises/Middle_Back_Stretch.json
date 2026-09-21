@@ -21,5 +21,22 @@
     "Middle_Back_Stretch/0.jpg",
     "Middle_Back_Stretch/1.jpg"
   ],
-  "id": "Middle_Back_Stretch"
+  "id": "Middle_Back_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento per dorsali medi",
+      "instructions": [
+        "Stai in piedi con i piedi alla larghezza delle spalle e le mani sui fianchi.",
+        "Ruota il busto in vita fino a sentire un allungamento. Mantieni per 10-15 secondi, poi ruota dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Secure a set of suspension straps with the handles hanging about a foot off of the ground. Move yourself into a pushup plank position facing away from the rack.",
     "Place your feet into the handles. You should maintain a straight posture, not allowing the hips to sag. This will be your starting position.",
@@ -21,5 +19,25 @@
     "Suspended_Reverse_Crunch/0.jpg",
     "Suspended_Reverse_Crunch/1.jpg"
   ],
-  "id": "Suspended_Reverse_Crunch"
+  "id": "Suspended_Reverse_Crunch",
+  "translations": {
+    "it": {
+      "name": "Crunch inverso sospeso",
+      "instructions": [
+        "Fissa un paio di cinghie di sospensione con le maniglie appese a circa 30 cm da terra. Portati in una posizione di plank per push-up rivolta lontano dal rack.",
+        "Inserisci i piedi nelle maniglie. Mantieni una postura dritta, senza permettere alle anche di abbassarsi. Questa sarà la posizione di partenza.",
+        "Inizia il movimento flettendo le ginocchia e le anche, portando le ginocchia verso il busto. Mentre lo fai, inclina anteriormente il bacino, permettendo alla colonna di flettersi.",
+        "Al culmine del movimento controllato, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "lombare"
+    ]
+  }
 }

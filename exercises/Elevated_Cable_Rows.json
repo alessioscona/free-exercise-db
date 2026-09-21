@@ -25,5 +25,28 @@
     "Elevated_Cable_Rows/0.jpg",
     "Elevated_Cable_Rows/1.jpg"
   ],
-  "id": "Elevated_Cable_Rows"
+  "id": "Elevated_Cable_Rows",
+  "translations": {
+    "it": {
+      "name": "Rematore ai cavi su rialzo",
+      "instructions": [
+        "Procurati una piattaforma di qualsiasi tipo (può essere una pedana per aerobica o per il sollevamento dei polpacci) alta circa 10-15 cm.",
+        "Mettila sul sedile della macchina per il rematore ai cavi.",
+        "Siediti sulla macchina e appoggia i piedi sulla piattaforma o sulla barra trasversale anteriore, assicurandoti che le ginocchia siano leggermente piegate e non bloccate.",
+        "Piegati in avanti mantenendo l'allineamento naturale della schiena e afferra le maniglie della barra a V.",
+        "Con le braccia estese tira indietro finché il busto forma un angolo di 90 gradi rispetto alle gambe. La schiena deve essere leggermente inarcata e il petto in fuori. Devi sentire un buon allungamento sui dorsali mentre tieni la barra davanti a te. Questa è la posizione di partenza dell'esercizio.",
+        "Mantenendo il busto fermo, tira le maniglie verso il busto tenendo le braccia vicine ad esso finché tocchi gli addominali. Espira mentre esegui questo movimento. A quel punto devi contrarre con forza i muscoli della schiena. Mantieni quella contrazione per un secondo e torna lentamente alla posizione originale inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "stabilizzazione",
+      "forza",
+      "postura"
+    ]
+  }
 }

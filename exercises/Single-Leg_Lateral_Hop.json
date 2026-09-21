@@ -24,5 +24,24 @@
     "Single-Leg_Lateral_Hop/0.jpg",
     "Single-Leg_Lateral_Hop/1.jpg"
   ],
-  "id": "Single-Leg_Lateral_Hop"
+  "id": "Single-Leg_Lateral_Hop",
+  "translations": {
+    "it": {
+      "name": "Saltello laterale su una gamba",
+      "instructions": [
+        "Posizionati di lato a un cono o a un ostacolo. Per assumere la posizione di partenza, stai in appoggio su una gamba con il ginocchio leggermente piegato.",
+        "Per iniziare, esegui un controsalto per saltare lateralmente oltre il cono.",
+        "Atterra sulla gamba di salto e rimbalza immediatamente saltando di nuovo verso la posizione di partenza.",
+        "Continua a saltare avanti e indietro."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "equilibrio",
+      "propriocezione"
+    ]
+  }
 }

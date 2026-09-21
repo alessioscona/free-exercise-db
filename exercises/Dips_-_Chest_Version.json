@@ -22,5 +22,23 @@
     "Dips_-_Chest_Version/0.jpg",
     "Dips_-_Chest_Version/1.jpg"
   ],
-  "id": "Dips_-_Chest_Version"
+  "id": "Dips_-_Chest_Version",
+  "translations": {
+    "it": {
+      "name": "Dip - Versione per i pettorali",
+      "instructions": [
+        "Per questo esercizio è necessario avere accesso alle parallele. Per portarti nella posizione di partenza, mantieni il corpo a braccia distese (braccia bloccate) sopra le parallele.",
+        "Inspirando, abbassati lentamente con il busto inclinato in avanti di circa 30 gradi e i gomiti leggermente aperti verso l'esterno, finché non avverti un leggero allungamento nei pettorali.",
+        "Una volta avvertito l'allungamento, usa i pettorali per riportare il corpo alla posizione di partenza mentre espiri. Suggerimento: ricorda di contrarre i pettorali per un secondo nella parte alta del movimento.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

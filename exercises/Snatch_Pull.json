@@ -25,5 +25,23 @@
     "Snatch_Pull/0.jpg",
     "Snatch_Pull/1.jpg"
   ],
-  "id": "Snatch_Pull"
+  "id": "Snatch_Pull",
+  "translations": {
+    "it": {
+      "name": "Tirata snatch",
+      "instructions": [
+        "Con un bilanciere a terra vicino agli stinchi, prendi una presa ampia da snatch. Abbassa le anche con il peso concentrato sui talloni, schiena dritta, testa rivolta in avanti, petto in alto e spalle appena davanti al bilanciere. Questa sarà la tua posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso i talloni ed estendendo le ginocchia. L'angolo della schiena deve rimanere invariato e le braccia devono restare distese. Muovi il carico con controllo continuando fino a sopra le ginocchia.",
+        "Poi viene la seconda tirata, la principale fonte di accelerazione della tirata. Quando il bilanciere si avvicina alla posizione di metà coscia, inizia a estendere attraverso le anche. Con un movimento simile a un salto, accelera estendendo anche, ginocchia e caviglie, usando la velocità per spostare il bilanciere verso l'alto.",
+        "Non dovrebbe essere necessario tirare attivamente con le braccia per accelerare il carico; al termine della seconda tirata il corpo deve essere completamente esteso, leggermente inclinato indietro. L'estensione completa deve essere violenta e brusca, e assicurati di non prolungarla più del necessario."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

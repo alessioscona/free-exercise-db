@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "While holding a barbell or EZ Curl bar with a pronated grip (palms facing forward), lie on your back on a flat bench with your head off the end of the bench. Tip: If you are holding a barbell grab it using a shoulder-width grip and if you are using an E-Z Bar grab it on the inner handles.",
     "Extend your arms in front of you as you hold the barbell over your chest. The arms should be perpendicular to your torso (90-degree angle). This will be your starting position.",
@@ -22,5 +20,24 @@
     "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin/0.jpg",
     "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin/1.jpg"
   ],
-  "id": "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin"
+  "id": "Lying_Close-Grip_Barbell_Triceps_Press_To_Chin",
+  "translations": {
+    "it": {
+      "name": "Distensione dei tricipiti con bilanciere EZ a presa stretta da sdraiato verso il mento",
+      "instructions": [
+        "Mentre tieni un bilanciere o un bilanciere EZ con presa prona (palmi rivolti in avanti), sdraiati sulla schiena su una panca piana con la testa fuori dall'estremità della panca. Suggerimento: se usi un bilanciere afferralo con presa alla larghezza delle spalle, mentre se usi un bilanciere EZ afferralo sulle impugnature interne.",
+        "Estendi le braccia davanti a te tenendo il bilanciere sopra il petto. Le braccia devono essere perpendicolari al busto (angolo di 90 gradi). Questa sarà la tua posizione di partenza.",
+        "Inspirando, abbassa il bilanciere con un movimento semicircolare flettendo i gomiti, mantenendo il braccio superiore fermo e i gomiti vicini al busto. Continua ad abbassare il bilanciere finché tocca leggermente il mento.",
+        "Espirando, riporta il bilanciere alla posizione di partenza spingendolo verso l'alto con un movimento semicircolare. Contrai con forza i tricipiti nella parte alta del movimento per un secondo. Suggerimento: anche in questo caso devono muoversi solo gli avambracci. I bracci superiori devono rimanere fermi in ogni momento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

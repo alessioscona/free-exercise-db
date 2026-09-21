@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "quadriceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand up straight with the spine vertical, the left foot slightly in front of the right.",
     "Bend both knees and lift the back heel off the floor as you press the right hip forward. You can't get a thorough, deep stretch in this position, however, because it's hard to relax the hip flexor and stand on it at the same time. Switch sides."
@@ -19,5 +17,22 @@
     "Standing_Hip_Flexors/0.jpg",
     "Standing_Hip_Flexors/1.jpg"
   ],
-  "id": "Standing_Hip_Flexors"
+  "id": "Standing_Hip_Flexors",
+  "translations": {
+    "it": {
+      "name": "Allungamento in piedi dei flessori dell'anca",
+      "instructions": [
+        "Stai in piedi dritto con la colonna verticale, il piede sinistro leggermente davanti al destro.",
+        "Piega entrambe le ginocchia e solleva il tallone posteriore da terra mentre spingi l'anca destra in avanti. In questa posizione, tuttavia, non è possibile ottenere un allungamento profondo e completo, perché è difficile rilassare il flessore dell'anca e allo stesso tempo starci in appoggio. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

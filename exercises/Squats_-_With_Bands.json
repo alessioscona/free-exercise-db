@@ -25,5 +25,26 @@
     "Squats_-_With_Bands/0.jpg",
     "Squats_-_With_Bands/1.jpg"
   ],
-  "id": "Squats_-_With_Bands"
+  "id": "Squats_-_With_Bands",
+  "translations": {
+    "it": {
+      "name": "Squat con elastici",
+      "instructions": [
+        "Per iniziare, assicurati che l'elastico sia diviso in modo uniforme tra il lato sinistro e il lato destro del corpo. Per farlo, afferra con le mani entrambi i lati dell'elastico e posiziona entrambi i piedi al centro dell'elastico. I piedi devono essere alla larghezza delle spalle.",
+        "Quando tieni gli elastici, questi devono essere alla stessa altezza su entrambi i lati. Devi usare una presa prona (palmi rivolti in avanti) e tenere le maniglie degli elastici accanto al viso per questo esercizio. Questa è la posizione di partenza.",
+        "Inizia lentamente a piegare le ginocchia e abbassa le gambe in modo che le cosce siano parallele al pavimento, espirando.",
+        "Usa i talloni per spingere il corpo verso l'alto fino alla posizione di partenza, espirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

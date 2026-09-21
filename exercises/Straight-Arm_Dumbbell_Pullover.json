@@ -25,5 +25,26 @@
     "Straight-Arm_Dumbbell_Pullover/0.jpg",
     "Straight-Arm_Dumbbell_Pullover/1.jpg"
   ],
-  "id": "Straight-Arm_Dumbbell_Pullover"
+  "id": "Straight-Arm_Dumbbell_Pullover",
+  "translations": {
+    "it": {
+      "name": "Pullover con manubrio a braccia distese",
+      "instructions": [
+        "Posiziona un manubrio in verticale su una panca piana.",
+        "Assicurandoti che il manubrio resti saldamente appoggiato sulla parte superiore della panca, sdraiati perpendicolarmente alla panca (busto attraverso di essa, come a formare una croce) con solo le spalle appoggiate sulla superficie. I fianchi devono essere sotto la panca e le gambe piegate con i piedi ben saldi a terra. Anche la testa sarà fuori dalla panca.",
+        "Afferra il manubrio con entrambe le mani e tienilo dritto sopra il petto a braccia distese. Entrambi i palmi devono premere contro la parte inferiore di uno dei lati del manubrio. Questa sarà la tua posizione di partenza.\nAttenzione: assicurati sempre che il manubrio utilizzato per questo esercizio sia sicuro. L'uso di un manubrio con dischi allentati può causare la separazione del manubrio e la sua caduta sul viso.",
+        "Mantenendo le braccia distese, abbassa il peso lentamente con un movimento ad arco dietro la testa inspirando, fino a sentire un allungamento ai pettorali.",
+        "A quel punto, riporta il manubrio alla posizione di partenza seguendo l'arco con cui il peso è stato abbassato ed espira mentre esegui questo movimento.",
+        "Mantieni il peso nella posizione iniziale per un secondo e ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

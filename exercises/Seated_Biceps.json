@@ -21,5 +21,23 @@
     "Seated_Biceps/0.jpg",
     "Seated_Biceps/1.jpg"
   ],
-  "id": "Seated_Biceps"
+  "id": "Seated_Biceps",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei bicipiti da seduto",
+      "instructions": [
+        "Siediti sul pavimento con le ginocchia piegate e il partner in piedi dietro di te. Estendi le braccia dritte dietro di te con i palmi rivolti l'uno verso l'altro. Il partner ti terrà i polsi. Questa sarà la posizione di partenza.",
+        "Cerca di flettere i gomiti, mentre il partner impedisce qualsiasi movimento effettivo.",
+        "Dopo 10-20 secondi, rilascia le braccia mentre il partner tira delicatamente i polsi verso l'alto per allungare i bicipiti. Assicurati di avvisare il partner quando l'allungamento è adeguato per prevenire infortuni o allungamenti eccessivi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "gomito",
+      "isometria"
+    ]
+  }
 }

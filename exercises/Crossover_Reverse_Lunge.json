@@ -24,5 +24,24 @@
     "Crossover_Reverse_Lunge/0.jpg",
     "Crossover_Reverse_Lunge/1.jpg"
   ],
-  "id": "Crossover_Reverse_Lunge"
+  "id": "Crossover_Reverse_Lunge",
+  "translations": {
+    "it": {
+      "name": "Affondo inverso incrociato",
+      "instructions": [
+        "In piedi con i piedi alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Esegui un affondo indietro portando un piede dietro e flettendo l'anca e il ginocchio anteriore. Durante il movimento, ruota il busto sopra la gamba anteriore.",
+        "Dopo una breve pausa, riporta alla posizione di partenza e ripeti dall'altro lato, proseguendo in modo alternato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "mobilita",
+      "allungamento",
+      "equilibrio"
+    ]
+  }
 }

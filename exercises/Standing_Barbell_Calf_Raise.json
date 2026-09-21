@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place the bar on the back of your shoulders (slightly below the neck).",
     "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
@@ -23,5 +21,27 @@
     "Standing_Barbell_Calf_Raise/0.jpg",
     "Standing_Barbell_Calf_Raise/1.jpg"
   ],
-  "id": "Standing_Barbell_Calf_Raise"
+  "id": "Standing_Barbell_Calf_Raise",
+  "translations": {
+    "it": {
+      "name": "Sollevamento dei polpacci con bilanciere in piedi",
+      "instructions": [
+        "Per motivi di sicurezza, questo esercizio va eseguito preferibilmente all'interno di un rack per squat. Per iniziare, posiziona il bilanciere sul rack all'altezza più adatta a te. Una volta scelta l'altezza corretta e caricato il bilanciere, entra sotto la barra e appoggiala sulla parte posteriore delle spalle (poco sotto il collo).",
+        "Afferra la barra con entrambe le braccia ai lati e sollevala dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack e posiziona le gambe con una stance media alla larghezza delle spalle e le punte leggermente rivolte verso l'esterno. Mantieni sempre la testa alta, poiché guardare in basso ti farà perdere l'equilibrio, e mantieni la schiena dritta. Le ginocchia devono rimanere leggermente piegate, mai bloccate. Questa sarà la posizione di partenza. Consiglio: per un range di movimento migliore puoi anche appoggiare l'avampiede su un blocco di legno, ma fai attenzione perché questa opzione richiede più equilibrio e un blocco stabile.",
+        "Solleva i talloni espirando, estendendo le caviglie il più possibile e contraendo i polpacci. Assicurati che il ginocchio rimanga fermo in ogni momento. Non deve esserci alcuna flessione. Mantieni la posizione di contrazione per un secondo prima di iniziare a scendere.",
+        "Torna lentamente alla posizione di partenza inspirando, abbassando i talloni mentre fletti le caviglie fino ad allungare i polpacci.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "piede",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

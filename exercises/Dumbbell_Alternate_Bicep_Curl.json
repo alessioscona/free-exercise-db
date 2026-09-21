@@ -22,5 +22,25 @@
     "Dumbbell_Alternate_Bicep_Curl/0.jpg",
     "Dumbbell_Alternate_Bicep_Curl/1.jpg"
   ],
-  "id": "Dumbbell_Alternate_Bicep_Curl"
+  "id": "Dumbbell_Alternate_Bicep_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl alternato con manubri per bicipiti",
+      "instructions": [
+        "Stai in piedi (busto eretto) con un manubrio in ciascuna mano tenuto a braccia distese. I gomiti devono essere vicini al busto e i palmi delle mani rivolti verso le cosce.",
+        "Mantenendo fermo il braccio, flette il manubrio destro ruotando il palmo della mano fino a rivolgerlo in avanti. A questo punto continua a contrarre i bicipiti mentre espiri, fino a quando il bicipite è completamente contratto e i manubri sono all'altezza delle spalle. Mantieni la posizione contratta per un secondo contraendo i bicipiti. Suggerimento: solo gli avambracci devono muoversi.",
+        "Inizia lentamente a riportare il manubrio alla posizione di partenza mentre inspiri. Suggerimento: ricorda di ruotare i palmi di nuovo verso la posizione di partenza (rivolti verso le cosce) mentre scendi.",
+        "Ripeti il movimento con la mano sinistra. Questo equivale a una ripetizione.",
+        "Continua ad alternare in questo modo per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

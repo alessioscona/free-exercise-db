@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "To begin, stand up with both arms fully extended above the head holding one end of a towel with both hands. Your elbows should be in and the arms perpendicular to the floor with the palms facing each other while your feet should be shoulder width apart from each other. This is the starting position.",
     "Now communicate with your partner so that he/she can grip the other side of the towel to apply resistance. Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
@@ -21,5 +19,24 @@
     "Standing_Towel_Triceps_Extension/0.jpg",
     "Standing_Towel_Triceps_Extension/1.jpg"
   ],
-  "id": "Standing_Towel_Triceps_Extension"
+  "id": "Standing_Towel_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con asciugamano in piedi",
+      "instructions": [
+        "Per iniziare, mettiti in piedi con entrambe le braccia completamente estese sopra la testa, tenendo un'estremità di un asciugamano con entrambe le mani. I gomiti devono essere in dentro e le braccia perpendicolari al pavimento con i palmi rivolti l'uno verso l'altro, mentre i piedi devono essere alla distanza delle spalle. Questa è la posizione di partenza.",
+        "Ora coordina con il tuo partner affinché afferri l'altro lato dell'asciugamano per applicare resistenza. Mantenendo le braccia superiori vicine alla testa (gomiti in dentro) e perpendicolari al pavimento, abbassa la resistenza con un movimento semicircolare dietro la testa finché gli avambracci toccano i bicipiti. Suggerimento: le braccia superiori devono rimanere ferme e solo gli avambracci devono muoversi. Inspira mentre esegui questo passaggio.",
+        "Torna alla posizione di partenza usando i tricipiti per sollevare l'asciugamano. Espira mentre esegui questo passaggio.",
+        "Ripeti per il numero di ripetizioni raccomandato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

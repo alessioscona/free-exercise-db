@@ -23,5 +23,25 @@
     "Close-Grip_Dumbbell_Press/0.jpg",
     "Close-Grip_Dumbbell_Press/1.jpg"
   ],
-  "id": "Close-Grip_Dumbbell_Press"
+  "id": "Close-Grip_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione con manubri a presa stretta",
+      "instructions": [
+        "Posiziona un manubrio in verticale su una panca piana.",
+        "Assicurandoti che il manubrio resti saldamente posizionato sulla sommità della panca, sdraiati perpendicolarmente alla panca con solo le spalle appoggiate sulla superficie. I fianchi devono essere sotto la panca e le gambe piegate con i piedi ben saldi a terra.",
+        "Afferra il manubrio con entrambe le mani e tienilo dritto sopra il petto a braccia distese. Entrambi i palmi devono premere contro la parte inferiore dei lati del manubrio. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento abbassando il manubrio verso il petto.",
+        "Riporta alla posizione di partenza estendendo i gomiti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "spalla"
+    ]
+  }
 }

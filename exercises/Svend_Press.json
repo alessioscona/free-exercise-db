@@ -23,5 +23,24 @@
     "Svend_Press/0.jpg",
     "Svend_Press/1.jpg"
   ],
-  "id": "Svend_Press"
+  "id": "Svend_Press",
+  "translations": {
+    "it": {
+      "name": "Svend Press",
+      "instructions": [
+        "Inizia in posizione eretta.",
+        "Spingi due dischi leggeri l'uno contro l'altro con le mani. Mantieni i dischi uniti vicino al petto per creare una contrazione isometrica nei muscoli pettorali. Le dita devono essere rivolte in avanti. Questa è la posizione di partenza.",
+        "Contrai i dischi tra i palmi ed estendi le braccia direttamente davanti a te con un movimento controllato.",
+        "Fermati in cima al movimento, poi torna lentamente alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "isometria",
+      "forza"
+    ]
+  }
 }

@@ -20,5 +20,23 @@
     "Side_Lying_Groin_Stretch/0.jpg",
     "Side_Lying_Groin_Stretch/1.jpg"
   ],
-  "id": "Side_Lying_Groin_Stretch"
+  "id": "Side_Lying_Groin_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento dell'inguine in decubito laterale",
+      "instructions": [
+        "Inizia sdraiato sul fianco destro e piega il ginocchio destro davanti a te per stabilizzare il busto.",
+        "Appoggia la testa sulla mano destra o sulla spalla. Solleva la gamba sinistra verso l'alto e afferrala dietro il ginocchio (più facile) o per il piede (più difficile).",
+        "Tira il ginocchio sinistro verso la spalla sinistra e contemporaneamente spingi il piede o il ginocchio verso il pavimento. Per intensificare questo allungamento, estendi la gamba sinistra. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

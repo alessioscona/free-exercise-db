@@ -23,5 +23,25 @@
     "Close-Grip_Push-Up_off_of_a_Dumbbell/0.jpg",
     "Close-Grip_Push-Up_off_of_a_Dumbbell/1.jpg"
   ],
-  "id": "Close-Grip_Push-Up_off_of_a_Dumbbell"
+  "id": "Close-Grip_Push-Up_off_of_a_Dumbbell",
+  "translations": {
+    "it": {
+      "name": "Piegamenti a presa stretta su manubrio",
+      "instructions": [
+        "Sdraiati a terra e posiziona le mani su un manubrio in verticale. Sostenendo il tuo peso sulle punte dei piedi e sulle mani, mantieni il busto rigido e i gomiti vicini al corpo con le braccia distese. Questa sarà la tua posizione di partenza.",
+        "Abbassa il corpo, permettendo ai gomiti di flettersi mentre inspiri. Mantieni il corpo dritto, senza permettere ai fianchi di sollevarsi o di abbassarsi.",
+        "Spingi il corpo verso l'alto tornando alla posizione di partenza estendendo i gomiti. Espira mentre esegui questo passaggio.",
+        "Dopo una pausa nella posizione contratta, ripeti il movimento per il numero di ripetizioni indicato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "gomito",
+      "core",
+      "catena-cinetica"
+    ]
+  }
 }

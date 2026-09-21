@@ -24,5 +24,27 @@
     "Cable_Rope_Rear-Delt_Rows/0.jpg",
     "Cable_Rope_Rear-Delt_Rows/1.jpg"
   ],
-  "id": "Cable_Rope_Rear-Delt_Rows"
+  "id": "Cable_Rope_Rear-Delt_Rows",
+  "translations": {
+    "it": {
+      "name": "Rematore ai cavi con corda per deltoidi posteriori",
+      "instructions": [
+        "Siediti nella stessa posizione su una stazione per rematore basso ai cavi come faresti se eseguissi rematori seduto ai cavi per la schiena.",
+        "Collega una corda alla carrucola e afferrala con una presa prona. Le braccia devono essere distese e parallele al pavimento con i gomiti aperti verso l'esterno.",
+        "Mantieni la parte bassa della schiena eretta e fai scivolare i fianchi indietro in modo che le ginocchia siano leggermente piegate. Questa sarà la tua posizione di partenza.",
+        "Tira l'accessorio del cavo verso la parte superiore del petto, appena sotto il collo, mantenendo i gomiti in alto e verso l'esterno. Continua questo movimento mentre espiri finché i gomiti non superano leggermente la schiena. Suggerimento: mantieni i bracci superiori orizzontali, perpendicolari al busto e paralleli al pavimento durante tutto il movimento.",
+        "Torna alla posizione iniziale in cui le braccia sono distese e le spalle sono protratte in avanti. Inspira mentre esegui questa parte del movimento.",
+        "Ripeti per il numero di ripetizioni raccomandato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "postura",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

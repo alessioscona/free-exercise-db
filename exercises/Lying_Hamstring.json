@@ -20,5 +20,23 @@
     "Lying_Hamstring/0.jpg",
     "Lying_Hamstring/1.jpg"
   ],
-  "id": "Lying_Hamstring"
+  "id": "Lying_Hamstring",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei femorali da sdraiato",
+      "instructions": [
+        "Sdraiati sulla schiena con le gambe estese. Il partner deve essere in ginocchio accanto a te. Solleva una gamba verso il soffitto e fai tenere la caviglia al partner. Il partner può usare la spalla per sostenere la gamba, se necessario. Questa sarà la tua posizione di partenza.",
+        "Con il partner che tiene la gamba in posizione, prova a flettere il ginocchio, contraendo i femorali per 10-20 secondi.",
+        "Poi rilassa la gamba, permettendo al partner di spingere delicatamente la gamba verso la testa. Assicurati di informare chi ti assiste quando l'allungamento è adeguato per prevenire infortuni o allungamento eccessivo. Cambia lato una volta completato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

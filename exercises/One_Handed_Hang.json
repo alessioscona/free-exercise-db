@@ -18,5 +18,21 @@
     "One_Handed_Hang/0.jpg",
     "One_Handed_Hang/1.jpg"
   ],
-  "id": "One_Handed_Hang"
+  "id": "One_Handed_Hang",
+  "translations": {
+    "it": {
+      "name": "Sospensione a una mano",
+      "instructions": [
+        "Afferra una sbarra per trazioni con una mano, usando una presa prona. Mantieni i piedi a terra o su un gradino. Lascia che la maggior parte del tuo peso penda da quella mano, mantenendo i piedi a terra. Mantieni per 10-20 secondi e cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "spalla",
+      "mobilita"
+    ]
+  }
 }

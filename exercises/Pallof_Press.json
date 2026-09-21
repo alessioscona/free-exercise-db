@@ -25,5 +25,27 @@
     "Pallof_Press/0.jpg",
     "Pallof_Press/1.jpg"
   ],
-  "id": "Pallof_Press"
+  "id": "Pallof_Press",
+  "translations": {
+    "it": {
+      "name": "Pallof Press",
+      "instructions": [
+        "Collega una maniglia standard a una torre e, se possibile, posiziona il cavo all'altezza delle spalle. In caso contrario, una puleggia bassa è sufficiente.",
+        "Con il fianco rivolto verso il cavo, afferra la maniglia con entrambe le mani e allontanati dalla torre. Devi trovarti a circa la distanza di un braccio dalla puleggia, con la tensione del peso sul cavo.",
+        "Con i piedi alla larghezza dei fianchi e le ginocchia leggermente piegate, tieni il cavo al centro del petto. Questa sarà la tua posizione di partenza.",
+        "Spingi il cavo lontano dal petto, estendendo completamente entrambe le braccia. Il core deve essere contratto e attivo.",
+        "Mantieni la ripetizione per alcuni secondi prima di riportarti alla posizione di partenza.",
+        "Al termine della serie, ripeti girato nella direzione opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

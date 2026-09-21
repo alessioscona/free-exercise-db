@@ -21,5 +21,23 @@
     "Wide_Stance_Stiff_Legs/0.jpg",
     "Wide_Stance_Stiff_Legs/1.jpg"
   ],
-  "id": "Wide_Stance_Stiff_Legs"
+  "id": "Wide_Stance_Stiff_Legs",
+  "translations": {
+    "it": {
+      "name": "Stacco a Gambe Semidistese a Stance Larga",
+      "instructions": [
+        "Inizia con un bilanciere caricato a terra. Assumi una stance larga, poi piega le anche per afferrare la barra. Le anche devono essere il più indietro possibile e le gambe quasi dritte. Mantieni la schiena dritta e la testa e il petto in alto. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento attivando le anche, spingendole in avanti mentre lasci che le braccia pendano dritte. Continua finché non sei in piedi completamente eretto, poi riporta lentamente il peso alla posizione di partenza. Per le ripetizioni successive, il peso non deve necessariamente toccare il pavimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "schiena",
+      "forza",
+      "eccentrica"
+    ]
+  }
 }

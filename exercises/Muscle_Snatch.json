@@ -24,5 +24,23 @@
     "Muscle_Snatch/0.jpg",
     "Muscle_Snatch/1.jpg"
   ],
-  "id": "Muscle_Snatch"
+  "id": "Muscle_Snatch",
+  "translations": {
+    "it": {
+      "name": "Strappo di forza",
+      "instructions": [
+        "Inizia con un bilanciere carico tenuto all'altezza della metà coscia con una presa ampia. I piedi devono essere direttamente sotto le anche, con i piedi ruotati verso l'esterno secondo necessità. Abbassa le anche, con il petto in alto e la testa rivolta in avanti. Le spalle devono essere appena davanti al bilanciere. Questa sarà la posizione di partenza.",
+        "Inizia la tirata spingendo attraverso la parte anteriore dei talloni, sollevando il bilanciere. Passa alla seconda tirata estendendo attraverso anche, ginocchia e caviglie, spingendo il bilanciere verso l'alto il più rapidamente possibile. Il bilanciere deve rimanere vicino al corpo.",
+        "Continua a sollevare il bilanciere fino alla posizione sopra la testa, senza ri-piegare le ginocchia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }

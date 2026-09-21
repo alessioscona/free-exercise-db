@@ -20,5 +20,21 @@
     "Snatch_Shrug/0.jpg",
     "Snatch_Shrug/1.jpg"
   ],
-  "id": "Snatch_Shrug"
+  "id": "Snatch_Shrug",
+  "translations": {
+    "it": {
+      "name": "Scrollata snatch",
+      "instructions": [
+        "Inizia con una presa ampia, con il bilanciere sospeso all'altezza di metà coscia. Puoi usare una presa a gancio o prona. La schiena deve essere dritta e leggermente inclinata in avanti.",
+        "Solleva le spalle verso le orecchie. Sebbene questo esercizio possa di solito essere caricato con un peso maggiore rispetto allo snatch, evita di sovraccaricare fino al punto da rallentare l'esecuzione."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "postura"
+    ]
+  }
 }

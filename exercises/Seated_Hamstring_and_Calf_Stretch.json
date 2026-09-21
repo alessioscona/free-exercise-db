@@ -19,5 +19,22 @@
     "Seated_Hamstring_and_Calf_Stretch/0.jpg",
     "Seated_Hamstring_and_Calf_Stretch/1.jpg"
   ],
-  "id": "Seated_Hamstring_and_Calf_Stretch"
+  "id": "Seated_Hamstring_and_Calf_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento femorali e polpacci da seduto",
+      "instructions": [
+        "Fai passare una cintura, una corda o un elastico attorno a un piede. Siediti con entrambe le gambe estese. Questa sarà la tua posizione di partenza.",
+        "Inclinando leggermente il busto in avanti, tira la cintura per portare le dita del piede verso di te. Mantieni questa posizione per 10-20 secondi, poi ripeti con l'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "caviglia",
+      "bassa-intensita"
+    ]
+  }
 }

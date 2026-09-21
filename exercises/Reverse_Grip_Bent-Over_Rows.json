@@ -24,5 +24,26 @@
     "Reverse_Grip_Bent-Over_Rows/0.jpg",
     "Reverse_Grip_Bent-Over_Rows/1.jpg"
   ],
-  "id": "Reverse_Grip_Bent-Over_Rows"
+  "id": "Reverse_Grip_Bent-Over_Rows",
+  "translations": {
+    "it": {
+      "name": "Rematore a busto flesso con presa inversa",
+      "instructions": [
+        "Stai in piedi eretto tenendo un bilanciere con presa supina (palmi rivolti verso l'alto).",
+        "Piega leggermente le ginocchia e porta il busto in avanti, flettendoti a livello della vita, mantenendo la schiena dritta fino a quando è quasi parallela al pavimento. Consiglio: assicurati di mantenere la testa sollevata. Il bilanciere deve pendere direttamente davanti a te mentre le braccia pendono perpendicolari al pavimento e al busto. Questa è la posizione di partenza.",
+        "Mantenendo il busto fermo, solleva il bilanciere mentre espiri, mantenendo i gomiti vicini al busto e non applicando alcuna forza con l'avambraccio oltre a tenere i pesi. Nella posizione di massima contrazione, contrai i muscoli della schiena e mantieni per un secondo.",
+        "Abbassa lentamente il peso di nuovo alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "catena-cinetica",
+      "postura"
+    ]
+  }
 }

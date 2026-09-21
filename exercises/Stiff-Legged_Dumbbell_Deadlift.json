@@ -23,5 +23,26 @@
     "Stiff-Legged_Dumbbell_Deadlift/0.jpg",
     "Stiff-Legged_Dumbbell_Deadlift/1.jpg"
   ],
-  "id": "Stiff-Legged_Dumbbell_Deadlift"
+  "id": "Stiff-Legged_Dumbbell_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco a gambe tese con manubri",
+      "instructions": [
+        "Afferra un paio di manubri tenendoli ai lati del corpo a braccia distese.",
+        "Rimani in piedi con il busto dritto e le gambe distanziate alla larghezza delle spalle o meno. Le ginocchia devono essere leggermente piegate. Questa è la tua posizione di partenza.",
+        "Mantenendo le ginocchia ferme, abbassa i manubri fino sopra la punta dei piedi flettendo il busto e mantenendo la schiena dritta. Continua a scendere come se dovessi raccogliere qualcosa dal pavimento finché non avverti un allungamento sui femorali. Espira durante questo movimento.",
+        "Riporta il busto in posizione eretta estendendo l'anca e il busto fino a tornare alla posizione di partenza. Inspira durante questo movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "eccentrica",
+      "allungamento",
+      "carico-progressivo"
+    ]
+  }
 }

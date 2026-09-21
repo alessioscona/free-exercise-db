@@ -23,5 +23,25 @@
     "Dip_Machine/0.jpg",
     "Dip_Machine/1.jpg"
   ],
-  "id": "Dip_Machine"
+  "id": "Dip_Machine",
+  "translations": {
+    "it": {
+      "name": "Dip alla macchina",
+      "instructions": [
+        "Siediti saldamente sulla dip machine, seleziona il carico e afferra saldamente le maniglie.",
+        "Ora mantieni i gomiti vicini ai fianchi per enfatizzare il lavoro sui tricipiti. I gomiti devono essere piegati a un angolo di 90 gradi.",
+        "Contraendo i tricipiti, estendi le braccia verso il basso mentre espiri. Suggerimento: nel punto più basso del movimento, mantieni una leggera piega nelle braccia per conservare la tensione sul muscolo tricipite.",
+        "Ora lascia risalire lentamente le braccia fino alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza"
+    ]
+  }
 }

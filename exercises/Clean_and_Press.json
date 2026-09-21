@@ -33,5 +33,27 @@
     "Clean_and_Press/0.jpg",
     "Clean_and_Press/1.jpg"
   ],
-  "id": "Clean_and_Press"
+  "id": "Clean_and_Press",
+  "translations": {
+    "it": {
+      "name": "Girata e distensione",
+      "instructions": [
+        "Assumi una posizione con i piedi alla larghezza delle spalle, con le ginocchia all'interno delle braccia. Ora, mantenendo la schiena piatta, piega ginocchia e anche in modo da afferrare il bilanciere con le braccia completamente distese e una presa prona leggermente più ampia della larghezza delle spalle. Orienta i gomiti verso l'esterno. Il bilanciere deve essere vicino agli stinchi. Posiziona le spalle sopra o leggermente davanti al bilanciere. Assumi una postura con schiena piatta. Questa sarà la tua posizione di partenza.",
+        "Inizia a tirare il bilanciere estendendo le ginocchia. Sposta le anche in avanti e solleva le spalle allo stesso ritmo mantenendo costante l'angolo della schiena; continua a sollevare il bilanciere verticalmente mantenendolo vicino al corpo.",
+        "Quando il bilanciere supera il ginocchio, estendi con forza caviglie, ginocchia e anche, in modo simile a un salto. Nel farlo, continua a guidare il bilanciere con le mani, sollevando le spalle e sfruttando lo slancio del movimento per tirare il bilanciere il più in alto possibile. Il bilanciere deve viaggiare vicino al corpo e devi mantenere i gomiti verso l'esterno.",
+        "Alla massima elevazione, i piedi devono staccarsi dal pavimento e devi iniziare a tirare il corpo sotto il bilanciere. La meccanica può variare leggermente in base al peso utilizzato. Devi scendere in posizione di accosciata mentre ti tiri sotto il bilanciere.",
+        "Quando il bilanciere raggiunge l'altezza massima, ruota i gomiti attorno e sotto il bilanciere. Appoggia il bilanciere sulla parte anteriore delle spalle mantenendo il busto eretto e flettendo anche e ginocchia per assorbire il peso del bilanciere.",
+        "Alzati completamente in piedi, mantenendo il bilanciere nella posizione di girata.",
+        "Senza spostare i piedi, spingi il bilanciere sopra la testa mentre espiri. Abbassa il bilanciere con controllo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -24,5 +24,26 @@
     "Cable_Preacher_Curl/0.jpg",
     "Cable_Preacher_Curl/1.jpg"
   ],
-  "id": "Cable_Preacher_Curl"
+  "id": "Cable_Preacher_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl alla panca Scott ai cavi",
+      "instructions": [
+        "Posiziona una panca Scott a circa 60 cm davanti a una macchina a pulegge.",
+        "Collega una barra dritta alla puleggia bassa.",
+        "Siediti alla panca Scott con gomito e braccia superiori saldamente sopra il cuscinetto della panca e fatti porgere la barra dalla puleggia bassa da qualcuno.",
+        "Afferra la barra ed estendi completamente le braccia sopra il cuscinetto della panca Scott. Questa sarà la posizione di partenza.",
+        "Ora inizia a tirare il peso verso le spalle e contrai forte i bicipiti nella parte alta del movimento. Espira mentre esegui questo movimento. Inoltre, mantieni per un secondo in alto.",
+        "Ora abbassa lentamente il peso alla posizione di partenza.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

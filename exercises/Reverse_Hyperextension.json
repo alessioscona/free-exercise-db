@@ -23,5 +23,26 @@
     "Reverse_Hyperextension/0.jpg",
     "Reverse_Hyperextension/1.jpg"
   ],
-  "id": "Reverse_Hyperextension"
+  "id": "Reverse_Hyperextension",
+  "translations": {
+    "it": {
+      "name": "Iperestensione inversa",
+      "instructions": [
+        "Posiziona i piedi tra i cuscinetti dopo aver caricato un peso adeguato. Sdraiati sul cuscinetto superiore, lasciando che le anche pendano oltre il bordo posteriore, afferrando le maniglie per mantenere la posizione.",
+        "Per iniziare il movimento, fletti le anche portando le gambe in avanti.",
+        "Inverti il movimento estendendo le anche, spingendo le gambe indietro. È molto importante non iperestendere l'anca in questo movimento, fermandosi prima del range di movimento completo.",
+        "Riporta flettendo nuovamente l'anca, tirando il carrello in avanti il più possibile.",
+        "Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "schiena",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

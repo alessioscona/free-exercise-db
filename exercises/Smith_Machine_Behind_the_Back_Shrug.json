@@ -22,5 +22,25 @@
     "Smith_Machine_Behind_the_Back_Shrug/0.jpg",
     "Smith_Machine_Behind_the_Back_Shrug/1.jpg"
   ],
-  "id": "Smith_Machine_Behind_the_Back_Shrug"
+  "id": "Smith_Machine_Behind_the_Back_Shrug",
+  "translations": {
+    "it": {
+      "name": "Scrollata di spalle dietro la schiena alla Smith",
+      "instructions": [
+        "Con il bilanciere all'altezza delle cosce, carica un peso appropriato.",
+        "Posizionati in piedi con il bilanciere dietro di te, impugna il bilanciere con presa prona alla larghezza delle spalle e sgancia il peso. Dovresti essere in piedi dritto con testa e petto in alto e le braccia estese. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento sollevando le spalle dritte verso l'alto. Non flettere le braccia o il polso durante il movimento.",
+        "Dopo una breve pausa riporta il peso alla posizione di partenza.",
+        "Ripeti per il numero desiderato di ripetizioni prima di agganciare i ganci per riporre il peso."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "collo",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

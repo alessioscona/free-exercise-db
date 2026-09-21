@@ -25,5 +25,24 @@
     "One-Arm_Open_Palm_Kettlebell_Clean/0.jpg",
     "One-Arm_Open_Palm_Kettlebell_Clean/1.jpg"
   ],
-  "id": "One-Arm_Open_Palm_Kettlebell_Clean"
+  "id": "One-Arm_Open_Palm_Kettlebell_Clean",
+  "translations": {
+    "it": {
+      "name": "Clean unilaterale con kettlebell a palmo aperto",
+      "instructions": [
+        "Posiziona un kettlebell tra i piedi.",
+        "Afferra la maniglia con una mano e solleva rapidamente il kettlebell, lascia che ruoti in modo che la sfera del kettlebell atterri nel palmo della tua mano.",
+        "Lancia il kettlebell davanti a te e riprendi la maniglia con una mano.",
+        "Riporta il kettlebell a terra e ripeti. Assicurati di lavorare con entrambe le braccia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

@@ -20,5 +20,23 @@
     "Kettlebell_Arnold_Press/0.jpg",
     "Kettlebell_Arnold_Press/1.jpg"
   ],
-  "id": "Kettlebell_Arnold_Press"
+  "id": "Kettlebell_Arnold_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni Arnold con kettlebell",
+      "instructions": [
+        "Porta un kettlebell alla spalla con un clean. Esegui il clean del kettlebell alla spalla estendendo attraverso gambe e anche mentre sollevi il kettlebell verso la spalla. Il palmo deve essere rivolto verso l'interno.",
+        "Guardando dritto davanti a te, spingi il kettlebell in fuori e sopra la testa, ruotando il polso in modo che il palmo sia rivolto in avanti nella parte alta del movimento.",
+        "Riporta il kettlebell alla posizione di partenza, con il palmo rivolto verso l'interno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

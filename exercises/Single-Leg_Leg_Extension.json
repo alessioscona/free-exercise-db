@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "quadriceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Seat yourself in the machine and adjust it so that you are positioned properly. The pad should be against the lower part of the shin but not in contact with the ankle. Adjust the seat so that the pivot point is in line with your knee. Select a weight appropriate for your abilities.",
     "Maintaining good posture, fully extend one leg, pausing at the top of the motion.",
@@ -21,5 +19,25 @@
     "Single-Leg_Leg_Extension/0.jpg",
     "Single-Leg_Leg_Extension/1.jpg"
   ],
-  "id": "Single-Leg_Leg_Extension"
+  "id": "Single-Leg_Leg_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione monolaterale della gamba",
+      "instructions": [
+        "Siediti nella macchina e regolala in modo da essere posizionato correttamente. Il cuscinetto deve essere contro la parte inferiore della tibia ma non a contatto con la caviglia. Regola il sedile in modo che il punto di rotazione sia allineato con il ginocchio. Seleziona un carico adeguato alle tue capacità.",
+        "Mantenendo una buona postura, estendi completamente una gamba, con una pausa al culmine del movimento.",
+        "Riporta alla posizione di partenza senza lasciare che il carico si fermi, mantenendo la tensione sul muscolo.",
+        "Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "concentrica",
+      "riabilitazione-post-operatoria"
+    ]
+  }
 }

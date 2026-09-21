@@ -19,5 +19,22 @@
     "Chin_To_Chest_Stretch/0.jpg",
     "Chin_To_Chest_Stretch/1.jpg"
   ],
-  "id": "Chin_To_Chest_Stretch"
+  "id": "Chin_To_Chest_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento mento al petto",
+      "instructions": [
+        "Assumi una posizione seduta sul pavimento.",
+        "Posiziona entrambe le mani dietro la testa, con le dita intrecciate, i pollici rivolti verso il basso e i gomiti rivolti in avanti. Tira lentamente la testa verso il basso fino al petto. Mantieni per 20-30 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "collo",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

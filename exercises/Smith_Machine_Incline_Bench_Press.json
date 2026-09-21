@@ -23,5 +23,25 @@
     "Smith_Machine_Incline_Bench_Press/0.jpg",
     "Smith_Machine_Incline_Bench_Press/1.jpg"
   ],
-  "id": "Smith_Machine_Incline_Bench_Press"
+  "id": "Smith_Machine_Incline_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni su panca inclinata alla Smith Machine",
+      "instructions": [
+        "Posiziona una panca inclinata sotto la Smith Machine. Metti il bilanciere a un'altezza che puoi raggiungere quando sei sdraiato e le braccia sono quasi completamente estese. Una volta selezionato il peso necessario, sdraiati sulla panca inclinata e assicurati che la parte superiore del petto sia allineata con il bilanciere. Usando una presa prona (palmi rivolti in avanti) più ampia della larghezza delle spalle, sblocca il bilanciere dal rack e tienilo dritto sopra di te con le braccia bloccate. Questa sarà la posizione di partenza.",
+        "Mentre inspiri, scendi lentamente finché non senti il bilanciere sulla parte superiore del petto.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza mentre espiri e spingi il bilanciere usando i muscoli del petto. Blocca le braccia nella posizione contratta, mantieni per un secondo e poi inizia a scendere lentamente di nuovo. Suggerimento: dovresti impiegare almeno il doppio del tempo per scendere rispetto a salire.",
+        "Ripeti il movimento per il numero prescritto di ripetizioni.",
+        "Quando hai finito, riponi il bilanciere nel rack."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

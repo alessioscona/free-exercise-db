@@ -19,5 +19,22 @@
     "Kneeling_Hip_Flexor/0.jpg",
     "Kneeling_Hip_Flexor/1.jpg"
   ],
-  "id": "Kneeling_Hip_Flexor"
+  "id": "Kneeling_Hip_Flexor",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei flessori dell'anca in ginocchio",
+      "instructions": [
+        "Inginocchiati su un tappetino e porta il ginocchio destro in avanti in modo che la pianta del piede sia appoggiata al pavimento, poi estendi la gamba sinistra dietro di te in modo che il dorso del piede sia appoggiato al pavimento.",
+        "Sposta il peso in avanti finché non avverti un allungamento nell'anca. Mantieni per 15 secondi, poi ripeti dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

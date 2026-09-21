@@ -25,5 +25,23 @@
     "Carioca_Quick_Step/0.jpg",
     "Carioca_Quick_Step/1.jpg"
   ],
-  "id": "Carioca_Quick_Step"
+  "id": "Carioca_Quick_Step",
+  "translations": {
+    "it": {
+      "name": "Passo rapido carioca",
+      "instructions": [
+        "Inizia con i piedi a qualche centimetro di distanza e il braccio sinistro in alto in una posizione atletica e rilassata.",
+        "Con il piede destro, fai un passo rapido dietro e solleva il ginocchio.",
+        "Riporta rapidamente le braccia in alto quando sollevi il ginocchio destro, assicurandoti che il ginocchio salga e scenda dritto. Evita di ruotare i piedi mentre ti muovi e continua a guardare avanti mentre ti sposti lateralmente."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "equilibrio",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -20,5 +20,24 @@
     "All_Fours_Quad_Stretch/0.jpg",
     "All_Fours_Quad_Stretch/1.jpg"
   ],
-  "id": "All_Fours_Quad_Stretch"
+  "id": "All_Fours_Quad_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento del quadricipite a quattro zampe",
+      "instructions": [
+        "Parti in appoggio su mani e ginocchia, poi solleva una gamba da terra e afferra il piede con la mano.",
+        "Usa la mano per tenere il piede o la caviglia, mantenendo il ginocchio completamente flesso, allungando i quadricipiti e i flessori dell'anca.",
+        "Concentrati sull'estensione dell'anca, spingendo il bacino verso il pavimento. Mantieni per 10-20 secondi, poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "ginocchio",
+      "mobilita"
+    ]
+  }
 }

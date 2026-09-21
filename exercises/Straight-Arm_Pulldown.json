@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "lats"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "You will start by grabbing the wide bar from the top pulley of a pulldown machine and using a wider than shoulder-width pronated (palms down) grip. Step backwards two feet or so.",
     "Bend your torso forward at the waist by around 30-degrees with your arms fully extended in front of you and a slight bend at the elbows. If your arms are not fully extended then you need to step a bit more backwards until they are. Once your arms are fully extended and your torso is slightly bent at the waist, tighten the lats and then you are ready to begin.",
@@ -22,5 +20,25 @@
     "Straight-Arm_Pulldown/0.jpg",
     "Straight-Arm_Pulldown/1.jpg"
   ],
-  "id": "Straight-Arm_Pulldown"
+  "id": "Straight-Arm_Pulldown",
+  "translations": {
+    "it": {
+      "name": "Pulldown a braccia distese",
+      "instructions": [
+        "Inizia afferrando la barra larga dalla carrucola superiore di una macchina per pulldown e usando una presa prona (palmi verso il basso) più ampia della larghezza delle spalle. Fai un passo indietro di circa due piedi.",
+        "Piega il busto in avanti a livello della vita di circa 30 gradi con le braccia completamente estese davanti a te e una leggera flessione dei gomiti. Se le braccia non sono completamente estese, devi fare un passo indietro ancora un po' finché non lo sono. Una volta che le braccia sono completamente estese e il busto è leggermente piegato a livello della vita, contrai i dorsali e sei pronto per iniziare.",
+        "Mantenendo le braccia distese, tira la barra verso il basso contraendo i dorsali finché le mani non sono accanto ai lati delle cosce. Espira mentre esegui questo passaggio.",
+        "Mantenendo le braccia distese, torna alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

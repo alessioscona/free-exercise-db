@@ -27,5 +27,25 @@
     "Reverse_Band_Deadlift/0.jpg",
     "Reverse_Band_Deadlift/1.jpg"
   ],
-  "id": "Reverse_Band_Deadlift"
+  "id": "Reverse_Band_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco da terra con elastici inversi",
+      "instructions": [
+        "Posiziona il bilanciere in un power rack. Fissa gli elastici alla parte superiore del rack, usando i pioli per elastici o il telaio stesso. Fissa l'altra estremità degli elastici al bilanciere.",
+        "Avvicinati al bilanciere in modo che sia centrato sopra i piedi. I piedi devono essere alla larghezza delle anche. Piega l'anca per afferrare il bilanciere alla larghezza delle spalle, lasciando che le scapole si protraggano. Di solito, si usa una presa prona o una presa mista sulle serie più pesanti.",
+        "Con i piedi e la presa sistemati, fai un respiro profondo, poi abbassa le anche e piega le ginocchia finché gli stinchi toccano il bilanciere. Guarda avanti con la testa, mantieni il petto in alto e la schiena inarcata, e inizia a spingere con i talloni per sollevare il peso.",
+        "Dopo che il bilanciere supera le ginocchia, tira il bilanciere indietro con decisione, avvicinando le scapole tra loro mentre spingi le anche in avanti contro il bilanciere.",
+        "Abbassa il bilanciere piegando le anche e guidandolo fino al pavimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

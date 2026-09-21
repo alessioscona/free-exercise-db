@@ -24,5 +24,23 @@
     "Knee_Tuck_Jump/0.jpg",
     "Knee_Tuck_Jump/1.jpg"
   ],
-  "id": "Knee_Tuck_Jump"
+  "id": "Knee_Tuck_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto con ginocchia al petto",
+      "instructions": [
+        "Inizia in una comoda posizione eretta con le ginocchia leggermente piegate. Tieni le mani davanti a te, con i palmi rivolti verso il basso e le punte delle dita unite all'altezza del petto. Questa sarà la tua posizione di partenza.",
+        "Scendi rapidamente in un quarto di squat e spingi immediatamente verso l'alto in modo esplosivo. Porta le ginocchia verso il petto, cercando di toccarle con i palmi delle mani.",
+        "Salta il più in alto possibile sollevando le ginocchia, poi assicurati un buon atterraggio ries tendendo le gambe e assorbendo l'impatto permettendo alle ginocchia di ripiegarsi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

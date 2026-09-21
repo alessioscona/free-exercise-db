@@ -27,5 +27,27 @@
     "Pin_Presses/0.jpg",
     "Pin_Presses/1.jpg"
   ],
-  "id": "Pin_Presses"
+  "id": "Pin_Presses",
+  "translations": {
+    "it": {
+      "name": "Pin press",
+      "instructions": [
+        "I pin press eliminano la fase eccentrica della panca piana, sviluppando la forza di partenza. Permettono inoltre di allenare un range di movimento desiderato.",
+        "La panca deve essere sistemata in un power rack. Imposta i pin nel punto desiderato del tuo range di movimento, che sia solo il lockout o a un pollice dal petto. Il bilanciere deve essere spostato sui pin e preparato per il sollevamento.",
+        "Inizia sdraiandoti sulla panca, con il bilanciere direttamente sopra il punto di contatto della tua panca abituale. Porta i piedi sotto di te e inarca la schiena. Usando il bilanciere per sostenere il tuo peso, solleva le spalle dalla panca e retraile, contraendo le scapole tra loro. Usa i piedi per spingere i trapezi contro la panca. Mantieni questa posizione corporea compatta per tutto il movimento.",
+        "Puoi usare una presa standard da panca o alla larghezza delle spalle per concentrarti sui tricipiti. Bilanciere, polso e gomito devono rimanere allineati in ogni momento. Concentrati sul contrarre il bilanciere e sul cercare di separarlo.",
+        "Spingi il bilanciere verso l'alto con quanta più forza possibile. I gomiti devono rimanere vicini al busto fino al lockout.",
+        "Riporta il bilanciere sui pin, facendo una pausa prima di iniziare la ripetizione successiva."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "gomito",
+      "spalla",
+      "carico-progressivo"
+    ]
+  }
 }

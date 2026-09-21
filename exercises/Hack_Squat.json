@@ -26,5 +26,28 @@
     "Hack_Squat/0.jpg",
     "Hack_Squat/1.jpg"
   ],
-  "id": "Hack_Squat"
+  "id": "Hack_Squat",
+  "translations": {
+    "it": {
+      "name": "Hack Squat",
+      "instructions": [
+        "Appoggia la parte posteriore del busto contro lo schienale della macchina e incastra le spalle sotto gli appositi cuscinetti per le spalle.",
+        "Posiziona le gambe sulla pedana con una stance media alla larghezza delle spalle e le punte dei piedi leggermente rivolte verso l'esterno. Consiglio: Mantieni la testa alta in ogni momento e mantieni sempre la schiena a contatto con lo schienale.",
+        "Appoggia le braccia sulle maniglie laterali della macchina e sblocca le barre di sicurezza (nella maggior parte dei modelli ciò avviene spostando le maniglie laterali da una posizione frontale a una posizione diagonale).",
+        "Ora distendi le gambe senza bloccare le ginocchia. Questa sarà la tua posizione di partenza. (Nota: ai fini di questa descrizione utilizzeremo la stance media sopra descritta, che mira allo sviluppo complessivo; tuttavia puoi scegliere una qualsiasi delle tre stance descritte nella sezione sul posizionamento dei piedi).",
+        "Inizia ad abbassare lentamente il carrello piegando le ginocchia mentre mantieni una postura dritta con la testa alta (schiena sempre a contatto con lo schienale). Continua a scendere finché l'angolo tra la coscia e i polpacci non diventa leggermente inferiore a 90 gradi (punto in cui le cosce sono sotto il parallelo rispetto al pavimento). Inspira mentre esegui questa parte del movimento. Consiglio: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia dovrebbe formare una linea immaginaria retta con le punte dei piedi, perpendicolare al fronte. Se le ginocchia superano quella linea immaginaria (se vanno oltre le punte dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a sollevare il carrello mentre espiri, spingendo il pavimento principalmente con il tallone del piede, distendendo nuovamente le gambe e tornando alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

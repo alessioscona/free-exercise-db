@@ -25,5 +25,27 @@
     "Close-Grip_Front_Lat_Pulldown/0.jpg",
     "Close-Grip_Front_Lat_Pulldown/1.jpg"
   ],
-  "id": "Close-Grip_Front_Lat_Pulldown"
+  "id": "Close-Grip_Front_Lat_Pulldown",
+  "translations": {
+    "it": {
+      "name": "Lat pulldown frontale a presa stretta",
+      "instructions": [
+        "Siediti sulla macchina per lat pulldown con una barra larga fissata alla carrucola superiore. Assicurati di regolare il cuscinetto per le ginocchia della macchina in base alla tua altezza. Questi cuscinetti impediranno che il corpo venga sollevato dalla resistenza applicata alla barra.",
+        "Afferra la barra con i palmi rivolti in avanti usando la presa indicata. Nota sulle prese: per una presa larga, le mani devono essere distanziate a una distanza maggiore della larghezza delle spalle. Per una presa media, le mani devono essere distanziate a una distanza pari alla larghezza delle spalle e per una presa stretta a una distanza inferiore alla larghezza delle spalle.",
+        "Con entrambe le braccia estese davanti a te - mentre tieni la barra alla larghezza di presa scelta - porta il busto indietro di circa 30 gradi creando una curvatura nella zona lombare e spingendo il petto in fuori. Questa è la tua posizione di partenza.",
+        "Mentre espiri, porta la barra verso il basso finché non tocca la parte alta del petto, abbassando e portando indietro le spalle e le braccia superiori. Suggerimento: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione. Il busto superiore deve rimanere fermo (solo le braccia devono muoversi). Gli avambracci non devono svolgere altro lavoro se non tenere la barra; pertanto non cercare di tirare la barra verso il basso usando gli avambracci.",
+        "Dopo un secondo nella posizione contratta, mentre avvicini le scapole tra loro, solleva lentamente la barra tornando alla posizione di partenza, con le braccia completamente estese e i dorsali completamente allungati. Inspira durante questa fase del movimento.",
+        "Ripeti questo movimento per il numero di ripetizioni indicato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "dorsali",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

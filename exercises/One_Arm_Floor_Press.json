@@ -25,5 +25,28 @@
     "One_Arm_Floor_Press/0.jpg",
     "One_Arm_Floor_Press/1.jpg"
   ],
-  "id": "One_Arm_Floor_Press"
+  "id": "One_Arm_Floor_Press",
+  "translations": {
+    "it": {
+      "name": "Floor press a un braccio",
+      "instructions": [
+        "Sdraiati su una superficie piana con la schiena premuta contro il pavimento o un tappetino. Assicurati che le ginocchia siano piegate.",
+        "Fatti consegnare il bilanciere da un partner con una sola mano. All'inizio, il braccio deve essere quasi completamente esteso, simile alla posizione di partenza di una distensione su panca con bilanciere. Questa volta, però, la presa sarà neutra (palmi rivolti verso il busto).",
+        "Assicurati che la mano con cui non sollevi il peso sia appoggiata al fianco.",
+        "Inizia l'esercizio abbassando il bilanciere fino a quando il gomito tocca il terreno. Ricordati di inspirare, poiché questa è la fase eccentrica (di discesa dell'esercizio).",
+        "Poi inizia a sollevare il bilanciere riportandolo alla posizione di partenza originale. Ricordati di espirare durante la fase concentrica (di sollevamento dell'esercizio).",
+        "Ripeti fino a completare il numero di ripetizioni consigliato.",
+        "Cambia braccio e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

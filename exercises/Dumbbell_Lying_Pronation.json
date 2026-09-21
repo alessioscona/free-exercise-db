@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "forearms"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on a flat bench face down with one arm holding a dumbbell and the other hand on top of the bench folded so that you can rest your head on it.",
     "Bend the elbows of the arm holding the dumbbell so that it creates a 90-degree angle between the upper arm and the forearm.",
@@ -23,5 +21,27 @@
     "Dumbbell_Lying_Pronation/0.jpg",
     "Dumbbell_Lying_Pronation/1.jpg"
   ],
-  "id": "Dumbbell_Lying_Pronation"
+  "id": "Dumbbell_Lying_Pronation",
+  "translations": {
+    "it": {
+      "name": "Pronazione da sdraiato con manubrio",
+      "instructions": [
+        "Sdraiati prono su una panca piana con un braccio che impugna un manubrio e l'altra mano appoggiata sopra la panca, piegata in modo da potervi appoggiare la testa.",
+        "Piega il gomito del braccio che impugna il manubrio in modo da formare un angolo di 90 gradi tra braccio e avambraccio.",
+        "Ora solleva il braccio in modo che l'avambraccio sia perpendicolare al pavimento e il braccio sia perpendicolare al busto. Suggerimento: il braccio deve essere parallelo al pavimento e formare un angolo di 90 gradi con il busto. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, ruota esternamente l'avambraccio in modo che il manubrio venga sollevato in avanti mantenendo la piega di 90 gradi tra braccio e avambraccio. Prosegui questa rotazione esterna finché l'avambraccio è parallelo al pavimento. A questo punto mantieni la contrazione per un secondo.",
+        "Mentre inspiri, torna lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "polso",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

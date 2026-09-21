@@ -27,5 +27,25 @@
     "Landmine_Linear_Jammer/0.jpg",
     "Landmine_Linear_Jammer/1.jpg"
   ],
-  "id": "Landmine_Linear_Jammer"
+  "id": "Landmine_Linear_Jammer",
+  "translations": {
+    "it": {
+      "name": "Landmine linear jammer",
+      "instructions": [
+        "Posiziona un bilanciere in un landmine oppure, in mancanza, fissalo saldamente in un angolo. Carica il bilanciere con un peso adeguato e posiziona l'accessorio con le maniglie sul bilanciere.",
+        "Solleva il bilanciere da terra portando le maniglie alle spalle. Questa sarà la tua posizione di partenza.",
+        "In una posizione atletica, esegui lo squat flettendo le anche e portandole indietro, mantenendo le braccia flesse.",
+        "Inverti il movimento estendendo con potenza anche, ginocchia e caviglie, estendendo contemporaneamente i gomiti per raddrizzare le braccia. Questo movimento deve essere eseguito in modo esplosivo, uscendo dallo squat fino alla massima estensione nel modo più potente possibile.",
+        "Riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

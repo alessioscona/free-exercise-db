@@ -23,5 +23,24 @@
     "Kettlebell_Turkish_Get-Up_Lunge_style/0.jpg",
     "Kettlebell_Turkish_Get-Up_Lunge_style/1.jpg"
   ],
-  "id": "Kettlebell_Turkish_Get-Up_Lunge_style"
+  "id": "Kettlebell_Turkish_Get-Up_Lunge_style",
+  "translations": {
+    "it": {
+      "name": "Turkish get-up con kettlebell (stile affondo)",
+      "instructions": [
+        "Sdraiati supino a terra e spingi un kettlebell in posizione alta estendendo il gomito. Piega il ginocchio dallo stesso lato del kettlebell.",
+        "Mantenendo il kettlebell bloccato in alto in ogni momento, ruota verso il lato opposto e usa il braccio non attivo per aiutarti a spingerti in avanti verso la posizione di affondo. Con la mano libera, spingiti fino alla posizione seduta, poi progredisci su un ginocchio.",
+        "Guardando verso il kettlebell, alzati lentamente. Inverti il movimento tornando alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

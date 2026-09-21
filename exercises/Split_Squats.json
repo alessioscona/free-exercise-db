@@ -21,5 +21,22 @@
     "Split_Squats/0.jpg",
     "Split_Squats/1.jpg"
   ],
-  "id": "Split_Squats"
+  "id": "Split_Squats",
+  "translations": {
+    "it": {
+      "name": "Split Squat",
+      "instructions": [
+        "Parti in posizione eretta. Salta in una posizione a gambe divaricate, con una gamba avanti e una indietro, flettendo le ginocchia e abbassando leggermente le anche.",
+        "Mentre scendi, inverti immediatamente la direzione, risollevandoti e saltando, invertendo la posizione delle gambe. Ripeti 5-10 volte per ogni gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "catena-cinetica"
+    ]
+  }
 }

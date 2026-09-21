@@ -26,5 +26,25 @@
     "Lateral_Bound/0.jpg",
     "Lateral_Bound/1.jpg"
   ],
-  "id": "Lateral_Bound"
+  "id": "Lateral_Bound",
+  "translations": {
+    "it": {
+      "name": "Balzo laterale",
+      "instructions": [
+        "Assumi una posizione di mezzo squat con il corpo rivolto a 90 gradi rispetto alla direzione di spostamento. Questa sarà la tua posizione di partenza.",
+        "Lascia che la gamba di appoggio esegua un contromovimento verso l'interno mentre sposti il peso sulla gamba esterna.",
+        "Spingi immediatamente ed estendi, cercando di balzare lateralmente il più lontano possibile.",
+        "All'atterraggio, spingi immediatamente nella direzione opposta, tornando alla posizione di partenza originale.",
+        "Continua avanti e indietro per diverse ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

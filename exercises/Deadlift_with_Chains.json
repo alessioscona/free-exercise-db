@@ -26,5 +26,24 @@
     "Deadlift_with_Chains/0.jpg",
     "Deadlift_with_Chains/1.jpg"
   ],
-  "id": "Deadlift_with_Chains"
+  "id": "Deadlift_with_Chains",
+  "translations": {
+    "it": {
+      "name": "Stacco con catene",
+      "instructions": [
+        "Puoi fissare le catene ai manicotti del bilanciere oppure appoggiarne semplicemente la parte centrale sopra il bilanciere, in modo che il peso aumenti maggiormente durante il sollevamento.",
+        "Avvicinati al bilanciere in modo che sia centrato sopra i piedi. I piedi devono essere alla larghezza delle anche. Piegati alle anche per afferrare il bilanciere alla larghezza delle spalle, lasciando che le scapole si protraggano. Di norma si utilizza una presa prona oppure una presa mista nelle serie più pesanti. Una volta impostati piedi e presa, fai un respiro profondo, poi abbassa le anche e piega le ginocchia finché gli stinchi non toccano il bilanciere.",
+        "Guarda in avanti con la testa, mantieni il petto alto e la schiena inarcata, e inizia a spingere attraverso i talloni per sollevare il peso. Dopo che il bilanciere supera le ginocchia, tira con forza il bilanciere verso di te, avvicinando le scapole mentre spingi le anche in avanti contro il bilanciere.",
+        "Abbassa il bilanciere piegandoti alle anche e guidandolo fino al pavimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

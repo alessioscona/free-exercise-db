@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Hold a kettlebell by the handle.",
     "Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so, so that the palm faces forward.",
@@ -23,5 +21,26 @@
     "One-Arm_Kettlebell_Clean_and_Jerk/0.jpg",
     "One-Arm_Kettlebell_Clean_and_Jerk/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Clean_and_Jerk"
+  "id": "One-Arm_Kettlebell_Clean_and_Jerk",
+  "translations": {
+    "it": {
+      "name": "Clean and jerk con kettlebell a un braccio",
+      "instructions": [
+        "Tieni un kettlebell per la maniglia.",
+        "Porta il kettlebell alla spalla (clean) estendendo gambe e anche mentre tiri il kettlebell verso la spalla. Ruota il polso durante il movimento, in modo che il palmo sia rivolto in avanti.",
+        "Scendi flettendo le ginocchia, mantenendo il busto eretto.",
+        "Inverti immediatamente la direzione, spingendo attraverso i talloni, di fatto saltando per creare slancio. Mentre lo fai, spingi il kettlebell sopra la testa fino al blocco estendendo le braccia, usando lo slancio del corpo per muovere il peso.",
+        "Ricevi il peso sopra la testa tornando in posizione di squat sotto il peso.",
+        "Mantenendo il peso sopra la testa, torna in posizione eretta. Abbassa il peso a terra per eseguire la ripetizione successiva."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

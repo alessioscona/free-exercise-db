@@ -21,5 +21,23 @@
     "Round_The_World_Shoulder_Stretch/0.jpg",
     "Round_The_World_Shoulder_Stretch/1.jpg"
   ],
-  "id": "Round_The_World_Shoulder_Stretch"
+  "id": "Round_The_World_Shoulder_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento delle spalle Round The World",
+      "instructions": [
+        "Stai in piedi dritto con le gambe unite, tenendo un bodybar o un manico di scopa.",
+        "Tieni il bastone dietro i fianchi con una presa più ampia della larghezza delle spalle. I palmi devono essere rivolti verso il basso e i pollici verso l'esterno.",
+        "Solleva lentamente le braccia dietro la testa. Non forzare se diventa difficile sollevare ulteriormente."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "mobilita",
+      "allungamento"
+    ]
+  }
 }

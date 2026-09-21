@@ -21,5 +21,24 @@
     "Balance_Board/0.jpg",
     "Balance_Board/1.jpg"
   ],
-  "id": "Balance_Board"
+  "id": "Balance_Board",
+  "translations": {
+    "it": {
+      "name": "Tavola di equilibrio",
+      "instructions": [
+        "Posiziona una tavola di equilibrio davanti a te.",
+        "Sali in piedi sopra di essa e cerca di mantenere l'equilibrio.",
+        "Mantieni l'equilibrio per tutto il tempo desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "equilibrio",
+      "propriocezione",
+      "caviglia",
+      "controllo-motorio"
+    ]
+  }
 }

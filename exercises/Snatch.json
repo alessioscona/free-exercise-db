@@ -30,5 +30,26 @@
     "Snatch/0.jpg",
     "Snatch/1.jpg"
   ],
-  "id": "Snatch"
+  "id": "Snatch",
+  "translations": {
+    "it": {
+      "name": "Snatch",
+      "instructions": [
+        "Posiziona i piedi a una larghezza pari a quella delle spalle con il bilanciere appoggiato appena sopra la giunzione tra le dita e il resto del piede.",
+        "Con una presa a palmi rivolti verso il basso, piega le ginocchia e, mantenendo la schiena piatta, afferra il bilanciere con una presa più ampia della larghezza delle spalle. Abbassa le anche e assicurati che il corpo scenda come se dovessi sederti su una sedia. Questa sarà la tua posizione di partenza.",
+        "Inizia a spingere il pavimento con i piedi come se fosse una piattaforma mobile e contemporaneamente inizia a sollevare il bilanciere mantenendolo vicino alle gambe.",
+        "Quando il bilanciere raggiunge la metà delle cosce, spingi il pavimento con le gambe e solleva il corpo fino alla completa estensione con un movimento esplosivo.",
+        "Solleva le spalle indietro con un movimento di scrollata mentre porti il bilanciere in alto, sollevando i gomiti verso l'esterno e mantenendoli sopra il bilanciere il più a lungo possibile.",
+        "Ora, con un movimento molto rapido ma potente, devi portare il corpo sotto il bilanciere quando ha raggiunto un punto sufficientemente alto da poter essere controllato, e scendere bloccando le braccia e tenendo il bilanciere sopra la testa mentre assumi la posizione di squat.",
+        "Concludi il movimento risalendo dalla posizione di squat per terminare il sollevamento. Al termine del sollevamento entrambi i piedi devono essere sulla stessa linea e le braccia completamente estese a tenere il bilanciere sopra la testa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

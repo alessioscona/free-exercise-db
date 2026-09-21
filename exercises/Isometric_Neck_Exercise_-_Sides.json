@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "neck"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "With your head and neck in a neutral position (normal position with head erect facing forward), place your left hand on the left side of your head.",
     "Now gently push towards the left as you contract the left neck muscles but resisting any movement of your head. Start with slow tension and increase slowly. Keep breathing normally as you execute this contraction.",
@@ -22,5 +20,26 @@
     "Isometric_Neck_Exercise_-_Sides/0.jpg",
     "Isometric_Neck_Exercise_-_Sides/1.jpg"
   ],
-  "id": "Isometric_Neck_Exercise_-_Sides"
+  "id": "Isometric_Neck_Exercise_-_Sides",
+  "translations": {
+    "it": {
+      "name": "Esercizio isometrico per il collo - Lati",
+      "instructions": [
+        "Con la testa e il collo in posizione neutra (posizione normale con la testa eretta e rivolta in avanti), posiziona la mano sinistra sul lato sinistro della testa.",
+        "Ora spingi delicatamente verso sinistra mentre contrai i muscoli del collo sinistro, resistendo a qualsiasi movimento della testa. Inizia con una tensione lenta e aumentala gradualmente. Mantieni una respirazione normale mentre esegui questa contrazione.",
+        "Mantieni per il numero di secondi consigliato.",
+        "Ora rilascia la tensione lentamente.",
+        "Riposa per il tempo consigliato e ripeti con la mano destra posizionata sul lato destro della testa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "collo",
+      "isometria",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

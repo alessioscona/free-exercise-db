@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Place a block on the floor about 12 inches from a flat bench.",
     "Sit on a flat bench and place a dumbbell on your upper left thigh about 3 inches above your knee.",
@@ -23,5 +21,27 @@
     "Dumbbell_Seated_One-Leg_Calf_Raise/0.jpg",
     "Dumbbell_Seated_One-Leg_Calf_Raise/1.jpg"
   ],
-  "id": "Dumbbell_Seated_One-Leg_Calf_Raise"
+  "id": "Dumbbell_Seated_One-Leg_Calf_Raise",
+  "translations": {
+    "it": {
+      "name": "Sollevamento del polpaccio a una gamba da seduto con manubrio",
+      "instructions": [
+        "Posiziona un blocco sul pavimento a circa 30 cm da una panca piana.",
+        "Siediti su una panca piana e appoggia un manubrio sulla parte superiore della coscia sinistra, circa 7-8 cm sopra il ginocchio.",
+        "Ora appoggia l'avampiede sinistro sul blocco. Questa sarà la tua posizione di partenza.",
+        "Solleva le dita dei piedi il più in alto possibile mentre espiri e contrai il muscolo del polpaccio. Mantieni la contrazione per un secondo.",
+        "Torna lentamente alla posizione di partenza, allungando il più possibile verso il basso.",
+        "Ripeti per il numero di ripetizioni prescritto, poi ripeti con la gamba destra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "piede",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

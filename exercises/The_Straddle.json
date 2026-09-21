@@ -20,5 +20,22 @@
     "The_Straddle/0.jpg",
     "The_Straddle/1.jpg"
   ],
-  "id": "The_Straddle"
+  "id": "The_Straddle",
+  "translations": {
+    "it": {
+      "name": "Stretching a V seduto",
+      "instructions": [
+        "Inizia in posizione seduta, con il busto eretto. Comincia estendendo le gambe davanti a te a formare una V.",
+        "Con le mani a terra, inclinati in avanti il più possibile. Mantieni per 10-20 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "mobilita"
+    ]
+  }
 }

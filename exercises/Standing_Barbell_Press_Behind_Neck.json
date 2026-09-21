@@ -23,5 +23,25 @@
     "Standing_Barbell_Press_Behind_Neck/0.jpg",
     "Standing_Barbell_Press_Behind_Neck/1.jpg"
   ],
-  "id": "Standing_Barbell_Press_Behind_Neck"
+  "id": "Standing_Barbell_Press_Behind_Neck",
+  "translations": {
+    "it": {
+      "name": "Distensioni con bilanciere dietro la nuca in piedi",
+      "instructions": [
+        "Questo esercizio va eseguito preferibilmente all'interno di un rack per squat per prelevare più facilmente il bilanciere. Per iniziare, posiziona il bilanciere sul rack all'altezza più adatta a te. Una volta scelta l'altezza corretta e caricato il bilanciere, entra sotto la barra e appoggiala sulla parte posteriore delle spalle (poco sotto il collo).",
+        "Afferra la barra con entrambe le braccia ai lati e sollevala dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack e posiziona le gambe con una stance media alla larghezza delle spalle e le punte leggermente rivolte verso l'esterno. Durante l'esecuzione dell'esercizio mantieni la schiena dritta. Questa sarà la posizione di partenza.",
+        "Solleva il bilanciere sopra la testa estendendo completamente le braccia, espirando.",
+        "Mantieni la contrazione per un secondo e abbassa il bilanciere fino alla posizione di partenza, inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

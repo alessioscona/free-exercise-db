@@ -21,5 +21,23 @@
     "Drop_Push/0.jpg",
     "Drop_Push/1.jpg"
   ],
-  "id": "Drop_Push"
+  "id": "Drop_Push",
+  "translations": {
+    "it": {
+      "name": "Drop Push",
+      "instructions": [
+        "Posiziona dei box bassi o altre piattaforme a 60-90 cm di distanza l'uno dall'altro.",
+        "Portati in posizione di push-up tra di essi, sostenendoti appoggiando le mani sui box.",
+        "Mantenendo una buona postura, lascia le piattaforme spingendoti verso l'alto e portando le mani alla larghezza delle spalle, attutendo l'atterraggio assorbendo l'impatto con le braccia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

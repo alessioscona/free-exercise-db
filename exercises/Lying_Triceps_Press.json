@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on a flat bench with either an e-z bar (my preference) or a straight bar placed on the floor behind your head and your feet on the floor.",
     "Grab the bar behind you, using a medium overhand (pronated) grip, and raise the bar in front of you at arms length. Tip: The arms should be perpendicular to the torso and the floor. The elbows should be tucked in. This is the starting position.",
@@ -22,5 +20,25 @@
     "Lying_Triceps_Press/0.jpg",
     "Lying_Triceps_Press/1.jpg"
   ],
-  "id": "Lying_Triceps_Press"
+  "id": "Lying_Triceps_Press",
+  "translations": {
+    "it": {
+      "name": "Estensione per tricipiti da sdraiato",
+      "instructions": [
+        "Sdraiati su una panca piana con un bilanciere EZ (la mia preferenza) o un bilanciere dritto appoggiato a terra dietro la testa e i piedi a terra.",
+        "Afferra il bilanciere dietro di te con una presa media prona e solleva il bilanciere davanti a te a braccia distese. Suggerimento: le braccia devono essere perpendicolari al busto e al pavimento. I gomiti devono essere addotti. Questa è la posizione di partenza.",
+        "Mentre inspiri, abbassa lentamente il peso finché il bilanciere tocca leggermente la fronte, mantenendo le braccia superiori e i gomiti fermi.",
+        "A quel punto, usa i tricipiti per riportare il peso alla posizione di partenza mentre espiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

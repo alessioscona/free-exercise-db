@@ -24,5 +24,26 @@
     "Lunge_Pass_Through/0.jpg",
     "Lunge_Pass_Through/1.jpg"
   ],
-  "id": "Lunge_Pass_Through"
+  "id": "Lunge_Pass_Through",
+  "translations": {
+    "it": {
+      "name": "Affondo con passaggio del kettlebell",
+      "instructions": [
+        "Stai in piedi con il busto eretto tenendo un kettlebell nella mano destra. Questa sarà la tua posizione di partenza.",
+        "Fai un passo avanti con il piede sinistro e abbassa la parte superiore del corpo flettendo l'anca e il ginocchio, mantenendo il busto eretto. Abbassa il ginocchio posteriore finché non tocca quasi il terreno.",
+        "Mentre esegui l'affondo, passa il kettlebell sotto la gamba anteriore alla mano opposta.",
+        "Spingendo con il tallone del piede, riporta alla posizione di partenza.",
+        "Ripeti il movimento per il numero di ripetizioni consigliato, alternando le gambe."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

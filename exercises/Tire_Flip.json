@@ -28,5 +28,24 @@
     "Tire_Flip/0.jpg",
     "Tire_Flip/1.jpg"
   ],
-  "id": "Tire_Flip"
+  "id": "Tire_Flip",
+  "translations": {
+    "it": {
+      "name": "Ribaltamento del pneumatico",
+      "instructions": [
+        "Inizia afferrando la parte inferiore del pneumatico sul battistrada e posiziona i piedi leggermente indietro. Il petto deve spingere contro il pneumatico.",
+        "Per sollevare il pneumatico, estendi attraverso anche, ginocchia e caviglie, spingendo contro il pneumatico e verso l'alto.",
+        "Quando il pneumatico raggiunge un'angolazione di 45 gradi, fai un passo avanti e spingi un ginocchio contro il pneumatico. Nel frattempo regola la presa sulla parte superiore del pneumatico e spingilo in avanti con quanta più forza possibile per completare il ribaltamento. Ripeti quanto necessario."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

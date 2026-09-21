@@ -23,5 +23,24 @@
     "Return_Push_from_Stance/0.jpg",
     "Return_Push_from_Stance/1.jpg"
   ],
-  "id": "Return_Push_from_Stance"
+  "id": "Return_Push_from_Stance",
+  "translations": {
+    "it": {
+      "name": "Spinta di ritorno dalla posizione atletica",
+      "instructions": [
+        "Per questo esercizio avrai bisogno di un partner.",
+        "Inizia in una posizione atletica a 2 o 3 punti.",
+        "Al segnale, spostati in una posizione per ricevere il passaggio dal tuo partner.",
+        "Afferra la palla medica con entrambe le mani e lanciala immediatamente indietro al tuo partner.",
+        "Puoi modificare questo esercizio correndo percorsi diversi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

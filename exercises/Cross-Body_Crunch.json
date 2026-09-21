@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie flat on your back and bend your knees about 60 degrees.",
     "Keep your feet flat on the floor and place your hands loosely behind your head. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Cross-Body_Crunch/0.jpg",
     "Cross-Body_Crunch/1.jpg"
   ],
-  "id": "Cross-Body_Crunch"
+  "id": "Cross-Body_Crunch",
+  "translations": {
+    "it": {
+      "name": "Crunch incrociato",
+      "instructions": [
+        "Sdraiati supino e piega le ginocchia di circa 60 gradi.",
+        "Mantieni i piedi appoggiati a terra e posiziona le mani senza forzare dietro la testa. Questa sarà la tua posizione di partenza.",
+        "Ora sollevati e porta il gomito e la spalla destra attraverso il corpo mentre porti contemporaneamente il ginocchio sinistro verso la spalla sinistra. Allunga il gomito e cerca di toccare il ginocchio. Espira mentre esegui questo movimento. Consiglio: cerca di portare la spalla verso il ginocchio e non solo il gomito, e ricorda che la chiave è contrarre gli addominali durante il movimento, non solo muovere il gomito.",
+        "Ora torna alla posizione di partenza mentre inspiri e ripeti con il gomito sinistro e il ginocchio destro.",
+        "Continua ad alternare in questo modo finché non hai completato tutte le ripetizioni prescritte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

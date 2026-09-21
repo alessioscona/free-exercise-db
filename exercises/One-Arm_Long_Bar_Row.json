@@ -23,5 +23,26 @@
     "One-Arm_Long_Bar_Row/0.jpg",
     "One-Arm_Long_Bar_Row/1.jpg"
   ],
-  "id": "One-Arm_Long_Bar_Row"
+  "id": "One-Arm_Long_Bar_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore unilaterale con bilanciere in landmine",
+      "instructions": [
+        "Posiziona un bilanciere in un landmine o in un angolo per impedirne il movimento. Carica un peso adeguato sulla tua estremità.",
+        "Mettiti in piedi accanto al bilanciere e afferra con una mano vicino al collarino. Usando le anche e le gambe, sollevati fino alla posizione eretta.",
+        "Assumi una posizione a ginocchia piegate con le anche indietro e il petto in alto. Il braccio deve essere esteso. Questa sarà la tua posizione di partenza.",
+        "Tira il peso verso il fianco retraendo la spalla e flettendo il gomito. Non strattonare il peso e non barare durante il movimento.",
+        "Dopo una breve pausa, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "spalla",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

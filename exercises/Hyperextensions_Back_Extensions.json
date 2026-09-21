@@ -24,5 +24,27 @@
     "Hyperextensions_Back_Extensions/0.jpg",
     "Hyperextensions_Back_Extensions/1.jpg"
   ],
-  "id": "Hyperextensions_Back_Extensions"
+  "id": "Hyperextensions_Back_Extensions",
+  "translations": {
+    "it": {
+      "name": "Hyperextension (estensioni della schiena)",
+      "instructions": [
+        "Sdraiati prono sulla panca per hyperextension, inserendo saldamente le caviglie sotto i cuscinetti per i piedi.",
+        "Se possibile, regola il cuscinetto superiore in modo che la parte alta delle cosce appoggi piatta sul cuscinetto largo, lasciando spazio sufficiente per flettersi in vita senza restrizioni.",
+        "Con il corpo dritto, incrocia le braccia davanti a te (mia preferenza) o dietro la testa. Questa sarà la tua posizione di partenza. Suggerimento: puoi anche tenere un disco davanti a te, sotto le braccia incrociate, per una resistenza aggiuntiva.",
+        "Inizia a piegarti lentamente in avanti in vita il più possibile, mantenendo la schiena dritta. Inspira durante questo movimento. Continua ad avanzare finché non senti un buon allungamento sui femorali e non riesci più a proseguire senza incurvare la schiena. Suggerimento: non incurvare mai la schiena durante l'esecuzione di questo esercizio. Inoltre, alcune persone riescono ad andare più avanti di altre. L'aspetto fondamentale è che tu vada il più lontano che il tuo corpo ti consente senza incurvare la schiena.",
+        "Solleva lentamente il busto tornando alla posizione iniziale mentre inspiri. Suggerimento: evita la tentazione di inarcare la schiena oltre la linea retta. Inoltre, non oscillare mai il busto, per proteggere la schiena da infortuni.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "schiena",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

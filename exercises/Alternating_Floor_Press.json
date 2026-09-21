@@ -23,5 +23,24 @@
     "Alternating_Floor_Press/0.jpg",
     "Alternating_Floor_Press/1.jpg"
   ],
-  "id": "Alternating_Floor_Press"
+  "id": "Alternating_Floor_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione Alternata a Terra",
+      "instructions": [
+        "Sdraiati a terra con due kettlebell accanto alle spalle.",
+        "Posiziona un kettlebell sul petto e poi l'altro, afferrando i kettlebell per la maniglia con i palmi rivolti in avanti.",
+        "Estendi entrambe le braccia, in modo che i kettlebell siano tenuti sopra il petto. Abbassa un kettlebell portandolo al petto e ruota il polso in direzione del kettlebell disteso.",
+        "Solleva il kettlebell e ripeti sul lato opposto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

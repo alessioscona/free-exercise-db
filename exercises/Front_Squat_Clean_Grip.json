@@ -23,5 +23,25 @@
     "Front_Squat_Clean_Grip/0.jpg",
     "Front_Squat_Clean_Grip/1.jpg"
   ],
-  "id": "Front_Squat_Clean_Grip"
+  "id": "Front_Squat_Clean_Grip",
+  "translations": {
+    "it": {
+      "name": "Front squat (presa di girata)",
+      "instructions": [
+        "Per iniziare, posiziona il bilanciere su un rack leggermente al di sotto del livello delle spalle. Appoggia il bilanciere sopra i deltoidi, premendo contro le clavicole e toccando leggermente la gola. Le mani devono essere in presa di girata, toccando il bilanciere solo con le dita per aiutare a mantenerlo in posizione.",
+        "Solleva il bilanciere dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto. Allontanati dal rack e posiziona le gambe con una stance media alla larghezza delle spalle, con le punte dei piedi leggermente rivolte verso l'esterno. Mantieni sempre la testa e i gomiti sollevati. Questa sarà la tua posizione di partenza.",
+        "Piega le ginocchia, sedendoti tra le gambe. Continua a scendere finché i femorali non toccano i polpacci. Mantieni le ginocchia allineate con i piedi usando consapevolmente gli abduttori per spingere le ginocchia verso l'esterno mentre scendi in squat.",
+        "Inizia a sollevare il bilanciere mentre espiri, spingendo il pavimento principalmente con il tallone o la parte centrale del piede, raddrizzando nuovamente le gambe e tornando alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

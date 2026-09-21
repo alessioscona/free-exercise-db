@@ -29,5 +29,27 @@
     "Overhead_Squat/0.jpg",
     "Overhead_Squat/1.jpg"
   ],
-  "id": "Overhead_Squat"
+  "id": "Overhead_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat sopra la testa",
+      "instructions": [
+        "Inizia con un bilanciere davanti a te sul pavimento. I piedi devono essere più larghi della larghezza delle spalle.",
+        "Piega le ginocchia e afferra il bilanciere con una presa prona (palmi rivolti verso di te). Le mani devono essere più larghe della larghezza delle spalle prima di sollevare. Una volta posizionato, solleva il bilanciere fino a poterlo appoggiare sul petto.",
+        "Sposta il bilanciere sopra e leggermente dietro la testa e assicurati che le braccia siano completamente estese. Mantieni la testa alta in ogni momento e mantieni anche la schiena dritta. Retrai le scapole. Questa è la tua posizione di partenza.",
+        "Abbassa lentamente il peso piegando le ginocchia fino a quando le cosce sono parallele al terreno, inspirando. Consiglio: mantieni la schiena dritta durante l'esecuzione di questo esercizio per evitare infortuni e le braccia devono rimanere estese e sopra la testa in ogni momento.",
+        "Ora usa i piedi e le gambe per riportare il peso alla posizione di partenza, espirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

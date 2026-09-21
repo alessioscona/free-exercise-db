@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Connect an ankle strap attachment to a low pulley cable and position a mat on the floor in front of it.",
     "Sit down with your feet toward the pulley and attach the cable to your ankles.",
@@ -23,5 +21,27 @@
     "Cable_Reverse_Crunch/0.jpg",
     "Cable_Reverse_Crunch/1.jpg"
   ],
-  "id": "Cable_Reverse_Crunch"
+  "id": "Cable_Reverse_Crunch",
+  "translations": {
+    "it": {
+      "name": "Crunch inverso ai cavi",
+      "instructions": [
+        "Collega un accessorio a cinturino per caviglie a un cavo della carrucola bassa e posiziona un tappetino sul pavimento davanti ad essa.",
+        "Siediti con i piedi verso la carrucola e fissa il cavo alle caviglie.",
+        "Sdraiati, solleva le gambe e piega le ginocchia a un angolo di 90 gradi. Le gambe e il cavo devono essere allineati. In caso contrario, regola la carrucola verso l'alto o verso il basso finché non lo sono.",
+        "Con le mani dietro la testa, porta le ginocchia verso il busto e solleva i fianchi da terra.",
+        "Fermati per un momento e, in modo lento e controllato, abbassa i fianchi e riporta le gambe all'angolo di 90 gradi iniziale. Dovresti mantenere ancora tensione sugli addominali nella posizione di riposo.",
+        "Ripeti lo stesso movimento fino all'esaurimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "lombare",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

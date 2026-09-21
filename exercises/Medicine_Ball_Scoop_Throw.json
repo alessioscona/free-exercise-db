@@ -22,5 +22,23 @@
     "Medicine_Ball_Scoop_Throw/0.jpg",
     "Medicine_Ball_Scoop_Throw/1.jpg"
   ],
-  "id": "Medicine_Ball_Scoop_Throw"
+  "id": "Medicine_Ball_Scoop_Throw",
+  "translations": {
+    "it": {
+      "name": "Lancio a cucchiaio con palla medica",
+      "instructions": [
+        "Assumi una posizione di semisquat con una palla medica tra le mani. Le braccia devono pendere in modo che la palla sia vicino ai piedi.",
+        "Inizia spingendo le anche in avanti mentre estendi le gambe, saltando verso l'alto.",
+        "Mentre lo fai, fai oscillare le braccia verso l'alto e sopra la testa, mantenendole estese, rilasciando la palla al culmine del movimento. L'obiettivo è lanciare la palla alla massima distanza dietro di te."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica",
+      "concentrica"
+    ]
+  }
 }

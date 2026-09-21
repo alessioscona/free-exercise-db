@@ -23,5 +23,22 @@
     "Kettlebell_Sumo_High_Pull/0.jpg",
     "Kettlebell_Sumo_High_Pull/1.jpg"
   ],
-  "id": "Kettlebell_Sumo_High_Pull"
+  "id": "Kettlebell_Sumo_High_Pull",
+  "translations": {
+    "it": {
+      "name": "Tirata alta sumo con kettlebell",
+      "instructions": [
+        "Posiziona un kettlebell a terra tra i piedi. Assumi una posizione con i piedi divaricati e afferra il kettlebell con due mani. Porta le anche indietro il più possibile, con le ginocchia piegate. Mantieni petto e testa sollevati. Questa sarà la tua posizione di partenza.",
+        "Inizia estendendo anche e ginocchia, tirando contemporaneamente il kettlebell verso le spalle e sollevando i gomiti. Inverti il movimento per tornare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

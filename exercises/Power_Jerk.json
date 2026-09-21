@@ -27,5 +27,26 @@
     "Power_Jerk/0.jpg",
     "Power_Jerk/1.jpg"
   ],
-  "id": "Power_Jerk"
+  "id": "Power_Jerk",
+  "translations": {
+    "it": {
+      "name": "Slancio di potenza",
+      "instructions": [
+        "In piedi con il peso appoggiato sulla parte anteriore delle spalle, inizia con l'abbassamento. Con i piedi direttamente sotto le anche, fletti le ginocchia senza spostare le anche all'indietro. Scendi solo leggermente e inverti la direzione con la massima potenza possibile.",
+        "Spingi attraverso i talloni creando quanta più velocità e forza possibile e assicurati di spostare la testa fuori traiettoria mentre il bilanciere lascia le spalle.",
+        "In questo momento, mentre i piedi lasciano il pavimento, devono essere portati nella posizione di ricezione il più rapidamente possibile. Nel breve istante in cui i piedi non spingono attivamente contro la pedana, lo sforzo dell'atleta di spingere il bilanciere verso l'alto lo spingerà verso il basso. I piedi devono essere portati in un appoggio leggermente più largo, con le ginocchia parzialmente piegate.",
+        "Ricevi il bilanciere con le braccia bloccate sopra la testa.",
+        "Riporta alla posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "spalla",
+      "ginocchio"
+    ]
+  }
 }

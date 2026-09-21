@@ -23,5 +23,27 @@
     "Dumbbell_One-Arm_Shoulder_Press/0.jpg",
     "Dumbbell_One-Arm_Shoulder_Press/1.jpg"
   ],
-  "id": "Dumbbell_One-Arm_Shoulder_Press"
+  "id": "Dumbbell_One-Arm_Shoulder_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione per le spalle a un braccio con manubrio",
+      "instructions": [
+        "Afferra un manubrio e siediti su una panca per military press o su una panca con schienale, appoggiando il manubrio in verticale sopra la coscia, oppure resta in piedi ben eretto.",
+        "Porta il manubrio all'altezza della spalla. L'altra mano può restare completamente distesa di lato, lungo il fianco o aggrappata a una superficie fissa.",
+        "Ruota il polso in modo che il palmo della mano sia rivolto in avanti. Questa è la tua posizione di partenza.",
+        "Mentre espiri, spingi il manubrio verso l'alto finché il braccio è completamente esteso.",
+        "Dopo una pausa di un secondo, scendi lentamente tornando alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato, poi cambia braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione",
+      "carico-progressivo"
+    ]
+  }
 }

@@ -26,5 +26,27 @@
     "Barbell_Full_Squat/0.jpg",
     "Barbell_Full_Squat/1.jpg"
   ],
-  "id": "Barbell_Full_Squat"
+  "id": "Barbell_Full_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat completo con bilanciere",
+      "instructions": [
+        "Per motivi di sicurezza, questo esercizio va eseguito preferibilmente all'interno di un rack per squat. Per iniziare, posiziona il bilanciere sul rack appena sopra il livello delle spalle. Una volta scelta l'altezza corretta e caricato il bilanciere, entra sotto la barra e appoggia la parte posteriore delle spalle (poco sotto il collo) sotto di essa.",
+        "Afferra il bilanciere con entrambe le braccia ai lati e sollevalo dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack e posiziona le gambe con una stance media alla larghezza delle spalle, con le punte dei piedi leggermente rivolte verso l'esterno. Mantieni sempre la testa alta e la schiena dritta. Questa sarà la tua posizione di partenza.",
+        "Inizia ad abbassare lentamente il bilanciere piegando le ginocchia e portando indietro il bacino, mantenendo una postura eretta con la testa alta. Continua a scendere finché i femorali non toccano i polpacci. Inspira durante questa fase del movimento.",
+        "Inizia a sollevare il bilanciere espirando, spingendo il pavimento con il tallone o con la parte centrale del piede, raddrizzando le gambe ed estendendo le anche per tornare alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

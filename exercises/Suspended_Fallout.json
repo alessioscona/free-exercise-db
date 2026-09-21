@@ -24,5 +24,26 @@
     "Suspended_Fallout/0.jpg",
     "Suspended_Fallout/1.jpg"
   ],
-  "id": "Suspended_Fallout"
+  "id": "Suspended_Fallout",
+  "translations": {
+    "it": {
+      "name": "Fallout sospeso",
+      "instructions": [
+        "Regola le cinghie in modo che le maniglie siano a un'altezza appropriata, sotto il livello della vita.",
+        "Inizia in piedi e afferra le maniglie. Inclina il corpo verso le cinghie, portandoti in una posizione di push-up inclinato. Questa sarà la posizione di partenza.",
+        "Mantenendo le braccia dritte, inclina ulteriormente il corpo verso le cinghie di sospensione, avvicinando il corpo al suolo, permettendo alle spalle di estendersi, sollevando le braccia sopra la testa.",
+        "Mantieni una colonna neutra e mantieni il resto del corpo dritto, con le spalle come uniche articolazioni autorizzate a muoversi.",
+        "Fai una pausa durante la contrazione di picco, poi riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "spalla"
+    ]
+  }
 }

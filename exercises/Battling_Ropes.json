@@ -22,5 +22,24 @@
     "Battling_Ropes/0.jpg",
     "Battling_Ropes/1.jpg"
   ],
-  "id": "Battling_Ropes"
+  "id": "Battling_Ropes",
+  "translations": {
+    "it": {
+      "name": "Battling ropes",
+      "instructions": [
+        "Per questo esercizio ti serve una corda pesante ancorata al centro a 15-20 piedi (circa 4,5-6 metri) di distanza. In piedi davanti alla corda, afferra un'estremità in ciascuna mano con le braccia estese lungo i fianchi. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento sollevando rapidamente un braccio all'altezza delle spalle il più velocemente possibile.",
+        "Mentre lasci scendere quel braccio alla posizione di partenza, solleva il lato opposto.",
+        "Continua ad alternare il braccio sinistro e destro, facendo schioccare la corda su e giù il più velocemente possibile."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "forza"
+    ]
+  }
 }

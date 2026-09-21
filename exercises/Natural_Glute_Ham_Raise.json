@@ -23,5 +23,23 @@
     "Natural_Glute_Ham_Raise/0.jpg",
     "Natural_Glute_Ham_Raise/1.jpg"
   ],
-  "id": "Natural_Glute_Ham_Raise"
+  "id": "Natural_Glute_Ham_Raise",
+  "translations": {
+    "it": {
+      "name": "Glute Ham Raise Naturale",
+      "instructions": [
+        "Usando il cuscinetto per le gambe di una macchina lat pulldown o di una panca preacher, posizionati in modo che le caviglie siano sotto i cuscinetti, le ginocchia sul sedile e tu sia rivolto nella direzione opposta alla macchina. Devi essere in posizione eretta e mantenere una buona postura.",
+        "Questa sarà la tua posizione di partenza. Abbassati in modo controllato finché le ginocchia non sono quasi completamente estese.",
+        "Mantenendo il controllo, sollevati di nuovo fino alla posizione di partenza.",
+        "Se non riesci a completare una ripetizione, usa un elastico, un partner o spingiti da un box per aiutarti a completare la ripetizione."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "eccentrica"
+    ]
+  }
 }

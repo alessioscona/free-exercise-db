@@ -26,5 +26,28 @@
     "One-Arm_Dumbbell_Row/0.jpg",
     "One-Arm_Dumbbell_Row/1.jpg"
   ],
-  "id": "One-Arm_Dumbbell_Row"
+  "id": "One-Arm_Dumbbell_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore con manubrio a un braccio",
+      "instructions": [
+        "Scegli una panca piana e posiziona un manubrio su ciascun lato.",
+        "Appoggia la gamba destra sull'estremità della panca, piega il busto in avanti a partire dalla vita finché la parte superiore del corpo è parallela al pavimento e appoggia la mano destra sull'altra estremità della panca per sostenerti.",
+        "Con la mano sinistra raccogli il manubrio dal pavimento e mantieni il peso tenendo la zona lombare dritta. Il palmo della mano deve essere rivolto verso il busto. Questa sarà la tua posizione di partenza.",
+        "Tira il peso dritto verso il lato del petto, mantenendo il braccio superiore vicino al fianco e il busto fermo. Espira durante questa fase. Suggerimento: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione. Assicurati inoltre che la forza sia generata dai muscoli della schiena e non dalle braccia. Infine, la parte superiore del busto deve rimanere ferma e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro se non quello di tenere il manubrio; non cercare quindi di sollevare il manubrio usando gli avambracci.",
+        "Abbassa il peso dritto fino alla posizione di partenza. Inspira durante questa fase.",
+        "Ripeti il movimento per il numero di ripetizioni indicato.",
+        "Cambia lato e ripeti con l'altro braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "forza",
+      "stabilizzazione",
+      "carico-progressivo"
+    ]
+  }
 }

@@ -22,5 +22,23 @@
     "Heavy_Bag_Thrust/0.jpg",
     "Heavy_Bag_Thrust/1.jpg"
   ],
-  "id": "Heavy_Bag_Thrust"
+  "id": "Heavy_Bag_Thrust",
+  "translations": {
+    "it": {
+      "name": "Spinta del sacco pesante",
+      "instructions": [
+        "Utilizza un sacco pesante per questo esercizio. Assumi una posizione eretta accanto al sacco, con i piedi sfalsati e piuttosto divaricati. Posiziona la mano sul sacco all'altezza circa del petto. Questa sarà la tua posizione di partenza.",
+        "Inizia ruotando il busto, spingendo il sacco in avanti con la massima forza possibile. Esegui questo movimento rapidamente, allontanando il sacco dal corpo.",
+        "Ricevi il sacco mentre torna indietro invertendo questi passaggi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -21,5 +21,24 @@
     "Barbell_Side_Bend/0.jpg",
     "Barbell_Side_Bend/1.jpg"
   ],
-  "id": "Barbell_Side_Bend"
+  "id": "Barbell_Side_Bend",
+  "translations": {
+    "it": {
+      "name": "Flessione laterale del busto con bilanciere",
+      "instructions": [
+        "Stai in piedi dritto tenendo un bilanciere appoggiato sulla parte posteriore delle spalle (leggermente sotto il collo). I piedi devono essere alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Mantenendo la schiena dritta e la testa alta, piegati solo a livello della vita verso destra il più possibile. Inspira mentre ti pieghi di lato. Poi mantieni per un secondo e torna alla posizione di partenza mentre espiri. Consiglio: mantieni fermo il resto del corpo.",
+        "Ora ripeti il movimento piegandoti invece verso sinistra. Mantieni per un secondo e torna alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "core",
+      "mobilita"
+    ]
+  }
 }

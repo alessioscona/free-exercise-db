@@ -21,5 +21,24 @@
     "Car_Drivers/0.jpg",
     "Car_Drivers/1.jpg"
   ],
-  "id": "Car_Drivers"
+  "id": "Car_Drivers",
+  "translations": {
+    "it": {
+      "name": "Rotazioni del volante",
+      "instructions": [
+        "In piedi, tieni un disco da bilanciere con entrambe le mani nelle posizioni delle 3 e delle 9. I palmi devono essere rivolti l'uno verso l'altro e le braccia distese in avanti. Questa sarà la posizione di partenza.",
+        "Inizia il movimento ruotando il disco il più possibile verso un lato. Usa lo stesso tipo di movimento che useresti per girare un volante verso un lato.",
+        "Inverti il movimento, ruotandolo completamente verso il lato opposto.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

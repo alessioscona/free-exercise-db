@@ -25,5 +25,28 @@
     "Incline_Dumbbell_Bench_With_Palms_Facing_In/0.jpg",
     "Incline_Dumbbell_Bench_With_Palms_Facing_In/1.jpg"
   ],
-  "id": "Incline_Dumbbell_Bench_With_Palms_Facing_In"
+  "id": "Incline_Dumbbell_Bench_With_Palms_Facing_In",
+  "translations": {
+    "it": {
+      "name": "Panca inclinata con manubri e palmi rivolti verso l'interno",
+      "instructions": [
+        "Sdraiati su una panca inclinata con un manubrio in ciascuna mano appoggiato sopra le cosce. I palmi delle mani saranno rivolti l'uno verso l'altro.",
+        "Utilizzando le cosce per aiutarti a sollevare i manubri, porta i manubri in posizione con un braccio alla volta, in modo da poterli tenere alla larghezza delle spalle.",
+        "Una volta raggiunta la larghezza delle spalle, mantieni i palmi delle mani con una presa neutra (palmi rivolti l'uno verso l'altro). Mantieni i gomiti aperti con le braccia allineate alle spalle (perpendicolari al busto) e i gomiti piegati a formare un angolo di 90 gradi tra braccio e avambraccio. Questa sarà la tua posizione di partenza.",
+        "Ora abbassa lentamente i pesi ai lati mentre inspiri. Mantieni sempre il pieno controllo dei manubri.",
+        "Mentre espiri, spingi i manubri verso l'alto usando i muscoli pettorali. Blocca le braccia nella posizione di contrazione, mantieni per un secondo e poi inizia a scendere lentamente. Consiglio: la fase di discesa dovrebbe durare almeno il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Al termine, appoggia i manubri sulle cosce e poi a terra. Questo è il modo più sicuro per posare i manubri."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "eccentrica",
+      "carico-progressivo"
+    ]
+  }
 }

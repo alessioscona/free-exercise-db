@@ -24,5 +24,24 @@
     "Kettlebell_Turkish_Get-Up_Squat_style/0.jpg",
     "Kettlebell_Turkish_Get-Up_Squat_style/1.jpg"
   ],
-  "id": "Kettlebell_Turkish_Get-Up_Squat_style"
+  "id": "Kettlebell_Turkish_Get-Up_Squat_style",
+  "translations": {
+    "it": {
+      "name": "Alzata turca con kettlebell (stile squat)",
+      "instructions": [
+        "Sdraiati sulla schiena sul pavimento e spingi un kettlebell in posizione alta estendendo il gomito. Piega il ginocchio dallo stesso lato del kettlebell.",
+        "Mantenendo il kettlebell bloccato in alto in ogni momento, ruota verso il lato opposto e usa il braccio non attivo per aiutarti a spingerti in avanti fino alla posizione di affondo.",
+        "Usando la mano libera, spingiti fino alla posizione seduta, poi progredisci fino ai piedi. Mentre guardi verso il kettlebell, alzati lentamente. Inverti il movimento fino alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

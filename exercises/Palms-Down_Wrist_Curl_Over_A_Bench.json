@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "forearms"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start out by placing a barbell on one side of a flat bench.",
     "Kneel down on both of your knees so that your body is facing the flat bench.",
@@ -24,5 +22,28 @@
     "Palms-Down_Wrist_Curl_Over_A_Bench/0.jpg",
     "Palms-Down_Wrist_Curl_Over_A_Bench/1.jpg"
   ],
-  "id": "Palms-Down_Wrist_Curl_Over_A_Bench"
+  "id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+  "translations": {
+    "it": {
+      "name": "Curl del polso a palme in giù su una panca",
+      "instructions": [
+        "Inizia posizionando un bilanciere su un lato di una panca piana.",
+        "Inginocchiati su entrambe le ginocchia con il corpo rivolto verso la panca piana.",
+        "Afferra il bilanciere con le braccia usando una presa prona (palme in giù) e sollevalo in modo che gli avambracci siano appoggiati contro la panca piana. I polsi devono sporgere oltre il bordo.",
+        "Inizia flettendo il polso verso l'alto ed espirando.",
+        "Abbassa lentamente i polsi tornando alla posizione di partenza mentre inspiri.",
+        "Gli avambracci devono rimanere fermi, poiché il polso è l'unico movimento necessario per eseguire questo esercizio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "polso",
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

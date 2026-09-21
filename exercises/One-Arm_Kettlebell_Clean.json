@@ -23,5 +23,23 @@
     "One-Arm_Kettlebell_Clean/0.jpg",
     "One-Arm_Kettlebell_Clean/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Clean"
+  "id": "One-Arm_Kettlebell_Clean",
+  "translations": {
+    "it": {
+      "name": "Clean con kettlebell a un braccio",
+      "instructions": [
+        "Posiziona un kettlebell tra i piedi. Mentre ti pieghi per afferrarlo, spingi il bacino indietro e mantieni lo sguardo rivolto in avanti.",
+        "Porta il kettlebell alle spalle (clean) estendendo gambe e anche mentre sollevi il kettlebell verso la spalla. Il polso deve ruotare durante il movimento.",
+        "Riporta il peso alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }

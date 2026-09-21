@@ -21,5 +21,25 @@
     "90_90_Hamstring/0.jpg",
     "90_90_Hamstring/1.jpg"
   ],
-  "id": "90_90_Hamstring"
+  "id": "90_90_Hamstring",
+  "translations": {
+    "it": {
+      "name": "Allungamento femorali 90/90",
+      "instructions": [
+        "Sdraiati supino, con una gamba estesa completamente.",
+        "Con l'altra gamba, fletti l'anca e il ginocchio a 90 gradi. Se necessario, puoi sostenere la gamba con le mani. Questa sarà la tua posizione di partenza.",
+        "Estendi la gamba dritta verso l'alto, con una breve pausa in alto. Riporta la gamba alla posizione di partenza.",
+        "Ripeti per 10-20 ripetizioni, poi passa all'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "mobilita",
+      "controllo-motorio"
+    ]
+  }
 }

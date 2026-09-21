@@ -23,5 +23,23 @@
     "Backward_Drag/0.jpg",
     "Backward_Drag/1.jpg"
   ],
-  "id": "Backward_Drag"
+  "id": "Backward_Drag",
+  "translations": {
+    "it": {
+      "name": "Trascinamento all'indietro",
+      "instructions": [
+        "Carica una slitta con il peso desiderato, fissando alla slitta una corda o delle cinghie a cui aggrapparti.",
+        "Inizia l'esercizio muovendoti all'indietro per una distanza stabilita. Inclinati indietro ed estendi le gambe con passi brevi per muoverti il più rapidamente possibile."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "catena-cinetica",
+      "carico-progressivo"
+    ]
+  }
 }

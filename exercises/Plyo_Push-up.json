@@ -24,5 +24,25 @@
     "Plyo_Push-up/0.jpg",
     "Plyo_Push-up/1.jpg"
   ],
-  "id": "Plyo_Push-up"
+  "id": "Plyo_Push-up",
+  "translations": {
+    "it": {
+      "name": "Piegamenti pliometrici",
+      "instructions": [
+        "Mettiti in posizione prona sul pavimento, sostenendo il peso sulle mani e sulle punte dei piedi.",
+        "Le braccia devono essere completamente estese con le mani a circa la larghezza delle spalle. Mantieni il corpo dritto per tutto il movimento. Questa è la posizione di partenza.",
+        "Scendi flettendo il gomito, abbassando il petto verso il pavimento.",
+        "In basso, inverti il movimento spingendoti verso l'alto con l'estensione del gomito il più rapidamente possibile. Cerca di spingere il busto verso l'alto finché le mani si staccano dal pavimento.",
+        "Riporta alla posizione di partenza e ripeti l'esercizio.",
+        "Per aumentare la difficoltà, aggiungi delle battute di mani durante la fase in aria."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

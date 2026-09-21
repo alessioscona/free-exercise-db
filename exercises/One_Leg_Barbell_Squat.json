@@ -26,5 +26,28 @@
     "One_Leg_Barbell_Squat/0.jpg",
     "One_Leg_Barbell_Squat/1.jpg"
   ],
-  "id": "One_Leg_Barbell_Squat"
+  "id": "One_Leg_Barbell_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat su una gamba con bilanciere",
+      "instructions": [
+        "Inizia in piedi a circa 60-90 cm davanti a una panca piatta, con la schiena rivolta verso la panca. Tieni un bilanciere davanti a te sul pavimento. Suggerimento: i piedi devono essere alla larghezza delle spalle.",
+        "Piega le ginocchia e usa una presa prona con le mani più larghe della larghezza delle spalle per sollevare il bilanciere fino ad appoggiarlo sul petto.",
+        "Poi solleva il bilanciere sopra la testa e appoggialo alla base del collo. Porta un piede indietro in modo che l'alluce appoggi sulla panca piatta. L'altro piede deve restare fermo davanti a te. Mantieni sempre la testa alta, poiché guardare in basso ti farà perdere l'equilibrio, e mantieni la schiena dritta. Suggerimento: assicurati che la schiena sia dritta e il petto in fuori durante l'esecuzione di questo esercizio.",
+        "Inspirando, abbassa lentamente la gamba fino a portare la coscia parallela al pavimento. A questo punto il ginocchio deve trovarsi sopra le dita del piede. Il petto deve essere direttamente sopra la metà della coscia.",
+        "Guidando con il petto e le anche e contraendo i quadricipiti, solleva la gamba riportandola alla posizione di partenza mentre espiri.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia gamba e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

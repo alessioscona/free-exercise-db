@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start out by sitting at the end of a flat bench with a barbell placed on top of your thighs. Your feet should be shoulder width apart from each other.",
     "Grip the bar with your palms facing down and make sure your hands are wider than shoulder width apart from each other. Begin to lift the barbell up over your head until your arms are fully extended.",
@@ -23,5 +21,25 @@
     "Seated_Barbell_Twist/0.jpg",
     "Seated_Barbell_Twist/1.jpg"
   ],
-  "id": "Seated_Barbell_Twist"
+  "id": "Seated_Barbell_Twist",
+  "translations": {
+    "it": {
+      "name": "Torsione con bilanciere da seduto",
+      "instructions": [
+        "Inizia sedendoti all'estremità di una panca piana con un bilanciere appoggiato sopra le cosce. I piedi devono essere alla larghezza delle spalle.",
+        "Afferra il bilanciere con i palmi rivolti verso il basso e assicurati che le mani siano più larghe della larghezza delle spalle. Inizia a sollevare il bilanciere sopra la testa finché le braccia sono completamente estese.",
+        "Ora abbassa il bilanciere dietro la testa finché non è appoggiato alla base del collo. Questa è la posizione di partenza.",
+        "Mantenendo i piedi e la testa fermi, muovi il busto da un lato all'altro in modo che gli obliqui percepiscano la contrazione. Muoviti da un lato all'altro solo quanto la tua vita lo consente. Allungarsi o muoversi troppo può causare infortuni. Suggerimento: usa un movimento lento e controllato.",
+        "Ricorda di espirare mentre ruoti il corpo di lato e di inspirare quando torni alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "lombare"
+    ]
+  }
 }

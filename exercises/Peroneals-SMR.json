@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lay on your side, supporting your weight on your forearm and on a foam roller placed on the outside of your lower leg. Your upper leg can either be on top of your lower leg, or you can cross it in front of you. This will be your starting position.",
     "Raise your hips off of the ground and begin to roll from below the knee to above the ankle on the side of your leg, pausing at points of tension for 10-30 seconds. Repeat on the other leg."
@@ -19,5 +17,22 @@
     "Peroneals-SMR/0.jpg",
     "Peroneals-SMR/1.jpg"
   ],
-  "id": "Peroneals-SMR"
+  "id": "Peroneals-SMR",
+  "translations": {
+    "it": {
+      "name": "SMR dei peronei",
+      "instructions": [
+        "Sdraiati su un fianco, sostenendo il peso sull'avambraccio e su un foam roller posizionato sulla parte esterna della gamba inferiore. La gamba superiore può essere appoggiata sopra quella inferiore oppure incrociata davanti a te. Questa sarà la posizione di partenza.",
+        "Solleva i fianchi da terra e inizia a rullare dal sotto del ginocchio fino a sopra la caviglia sul lato della gamba, fermandoti sui punti di tensione per 10-30 secondi. Ripeti sull'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

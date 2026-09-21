@@ -20,5 +20,23 @@
     "Downward_Facing_Balance/0.jpg",
     "Downward_Facing_Balance/1.jpg"
   ],
-  "id": "Downward_Facing_Balance"
+  "id": "Downward_Facing_Balance",
+  "translations": {
+    "it": {
+      "name": "Equilibrio a faccia in giù",
+      "instructions": [
+        "Sdraiati a faccia in giù sopra una fitball.",
+        "Mentre appoggi la pancia sulla palla, cammina con le mani in avanti sul pavimento e solleva le gambe, estendendo gomiti e ginocchia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "equilibrio",
+      "controllo-motorio"
+    ]
+  }
 }

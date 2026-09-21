@@ -22,5 +22,25 @@
     "Inverted_Row_with_Straps/0.jpg",
     "Inverted_Row_with_Straps/1.jpg"
   ],
-  "id": "Inverted_Row_with_Straps"
+  "id": "Inverted_Row_with_Straps",
+  "translations": {
+    "it": {
+      "name": "Rematore invertito con cinghie",
+      "instructions": [
+        "Appendi una corda o delle cinghie di sospensione a un rack o a un altro oggetto stabile. Afferra le estremità e posizionati in posizione supina appeso alle corde. Il corpo deve essere dritto con i talloni a terra e le braccia completamente estese. Questa sarà la tua posizione di partenza.",
+        "Inizia flettendo il gomito, tirando il petto verso le mani. Retrai le scapole durante l'esecuzione del movimento.",
+        "Fai una pausa in cima al movimento e riportati alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "postura",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

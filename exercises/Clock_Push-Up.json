@@ -24,5 +24,26 @@
     "Clock_Push-Up/0.jpg",
     "Clock_Push-Up/1.jpg"
   ],
-  "id": "Clock_Push-Up"
+  "id": "Clock_Push-Up",
+  "translations": {
+    "it": {
+      "name": "Piegamento a orologio",
+      "instructions": [
+        "Portati in posizione prona a terra, sostenendo il peso sulle mani e sulle punte dei piedi.",
+        "Le braccia devono essere completamente distese con le mani circa alla larghezza delle spalle. Mantieni il corpo dritto per tutto il movimento. Questa sarà la tua posizione di partenza.",
+        "Scendi flettendo i gomiti, abbassando il petto verso il terreno.",
+        "In basso, inverti il movimento spingendoti verso l'alto con l'estensione dei gomiti il più rapidamente possibile fino a staccarti da terra. Cerca di \"saltare\" di 30-45 cm verso un lato.",
+        "Mentre acceleri verso l'alto, allontana il piede esterno dalla direzione di spostamento. Lasciando il terreno, ruota il corpo di circa 30 gradi per la ripetizione successiva.",
+        "Riporta alla posizione di partenza e ripeti l'esercizio, procedendo a tutto tondo finché non torni al punto di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

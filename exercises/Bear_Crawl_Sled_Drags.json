@@ -21,5 +21,22 @@
     "Bear_Crawl_Sled_Drags/0.jpg",
     "Bear_Crawl_Sled_Drags/1.jpg"
   ],
-  "id": "Bear_Crawl_Sled_Drags"
+  "id": "Bear_Crawl_Sled_Drags",
+  "translations": {
+    "it": {
+      "name": "Trascinamento dello slittino in bear crawl",
+      "instructions": [
+        "Indossando un'imbragatura o una cintura per pesi allentata, aggancia la catena sul retro in modo da essere rivolto con le spalle verso lo slittino. Piegati in modo che le mani siano a terra. La schiena deve essere piatta e le ginocchia piegate. Questa è la tua posizione di partenza.",
+        "Inizia spingendo con le gambe, alternando sinistra e destra. Usa le mani per mantenere l'equilibrio e per aiutarti a tirare. Cerca di mantenere la schiena piatta mentre ti muovi per una determinata distanza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

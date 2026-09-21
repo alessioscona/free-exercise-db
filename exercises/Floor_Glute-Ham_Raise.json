@@ -22,5 +22,25 @@
     "Floor_Glute-Ham_Raise/0.jpg",
     "Floor_Glute-Ham_Raise/1.jpg"
   ],
-  "id": "Floor_Glute-Ham_Raise"
+  "id": "Floor_Glute-Ham_Raise",
+  "translations": {
+    "it": {
+      "name": "Glute-ham raise a terra",
+      "instructions": [
+        "Puoi usare un partner per questo esercizio oppure incastrare i piedi sotto qualcosa di stabile.",
+        "Inizia in ginocchio con le cosce e il busto eretti. Se usi un partner, questi ti terrà saldamente i piedi per mantenerti in posizione. Questa sarà la tua posizione di partenza.",
+        "Abbassati estendendo il ginocchio, facendo attenzione a NON flettere le anche mentre vai in avanti.",
+        "Metti le mani davanti a te mentre raggiungi il pavimento. Questo movimento è molto difficile e potresti non riuscire a eseguirlo senza aiuto. Usa le braccia per spingerti leggermente dal pavimento e facilitare il ritorno alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "eccentrica",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

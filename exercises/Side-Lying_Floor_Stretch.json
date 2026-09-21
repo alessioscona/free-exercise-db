@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "lats"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "First lie on your left side, bending your left knee in front of you to stabilize your torso (use your abdominal muscles as well to hold you upright).",
     "Straighten your right leg and rest the right foot on the floor behind your left. Straighten your right arm over your head and gently pull on your right wrist to stretch the entire right side of the body. Switch sides."
@@ -19,5 +17,23 @@
     "Side-Lying_Floor_Stretch/0.jpg",
     "Side-Lying_Floor_Stretch/1.jpg"
   ],
-  "id": "Side-Lying_Floor_Stretch"
+  "id": "Side-Lying_Floor_Stretch",
+  "translations": {
+    "it": {
+      "name": "Stretching laterale da sdraiato",
+      "instructions": [
+        "Inizia sdraiato sul fianco sinistro, flettendo il ginocchio sinistro davanti a te per stabilizzare il busto (usa anche gli addominali per mantenerti eretto).",
+        "Estendi la gamba destra e appoggia il piede destro a terra dietro il sinistro. Estendi il braccio destro sopra la testa e tira delicatamente il polso destro per allungare tutto il lato destro del corpo. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "allungamento",
+      "mobilita",
+      "postura"
+    ]
+  }
 }

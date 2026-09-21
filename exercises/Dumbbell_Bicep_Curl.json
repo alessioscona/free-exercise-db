@@ -21,5 +21,24 @@
     "Dumbbell_Bicep_Curl/0.jpg",
     "Dumbbell_Bicep_Curl/1.jpg"
   ],
-  "id": "Dumbbell_Bicep_Curl"
+  "id": "Dumbbell_Bicep_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl con manubri per bicipiti",
+      "instructions": [
+        "Stai in piedi dritto con un manubrio in ciascuna mano a braccia distese. Mantieni i gomiti vicini al busto e ruota i palmi delle mani fino a rivolgerli in avanti. Questa sarà la tua posizione di partenza.",
+        "Ora, mantenendo fermi i bracci, espira e flette i pesi contraendo i bicipiti. Continua a sollevare i pesi fino a quando i bicipiti sono completamente contratti e i manubri sono all'altezza delle spalle. Mantieni la posizione contratta per una breve pausa contraendo i bicipiti.",
+        "Poi, inspira e inizia lentamente ad abbassare i manubri riportandoli alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

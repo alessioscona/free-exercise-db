@@ -25,5 +25,25 @@
     "Reverse_Band_Power_Squat/0.jpg",
     "Reverse_Band_Power_Squat/1.jpg"
   ],
-  "id": "Reverse_Band_Power_Squat"
+  "id": "Reverse_Band_Power_Squat",
+  "translations": {
+    "it": {
+      "name": "Power Squat con banda inversa",
+      "instructions": [
+        "Inizia in un power rack con i perni e il bilanciere impostati all'altezza appropriata. Dopo aver caricato il bilanciere, fissa gli elastici alla parte superiore del rack, usando pioli o la struttura stessa. Fissa l'altra estremità degli elastici al bilanciere.",
+        "Inizia posizionandoti sotto il bilanciere e appoggiandolo sulla parte posteriore delle spalle. Contrai le scapole e ruota i gomiti in avanti, cercando di piegare il bilanciere sulle spalle. Rimuovi il bilanciere dal rack, creando un arco stretto nella zona lombare, e fai un passo indietro per posizionarti. Posiziona i piedi larghi per enfatizzare maggiormente la schiena, i glutei, gli adduttori e i femorali.",
+        "Mantieni la testa rivolta in avanti. Con schiena, spalle e core contratti, spingi le ginocchia e il sedere verso l'esterno e inizia la discesa. Porta indietro le anche il più possibile. Idealmente, gli stinchi dovrebbero essere perpendicolari al terreno. Una posizione più bassa del bilanciere richiede una maggiore inclinazione del busto per mantenere il bilanciere sopra i talloni. Continua finché non superi il parallelo, definito come la piega dell'anca allineata con la parte superiore del ginocchio.",
+        "Mantenendo il peso sui talloni e spingendo i piedi e le ginocchia verso l'esterno, spingi verso l'alto guidando il movimento con la testa. Continua verso l'alto, mantenendo la tensione dalla testa ai piedi, finché non sei tornato alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -20,5 +20,23 @@
     "Around_The_Worlds/0.jpg",
     "Around_The_Worlds/1.jpg"
   ],
-  "id": "Around_The_Worlds"
+  "id": "Around_The_Worlds",
+  "translations": {
+    "it": {
+      "name": "Cerchi con i manubri",
+      "instructions": [
+        "Sdraiati su una panca piana tenendo un manubrio in ciascuna mano con i palmi rivolti verso il soffitto. Suggerimento: le braccia devono essere parallele al suolo e vicine alle cosce. Per evitare infortuni, assicurati di mantenere i gomiti leggermente piegati. Questa sarà la tua posizione di partenza.",
+        "Ora muovi i manubri creando un semicerchio mentre li sposti dalla posizione iniziale fino sopra la testa. Tutto il movimento deve avvenire mantenendo le braccia sempre parallele al suolo. Inspira durante questa fase del movimento.",
+        "Inverti il movimento per riportare il peso alla posizione di partenza mentre espiri."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "mobilita"
+    ]
+  }
 }

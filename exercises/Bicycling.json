@@ -20,5 +20,21 @@
     "Bicycling/0.jpg",
     "Bicycling/1.jpg"
   ],
-  "id": "Bicycling"
+  "id": "Bicycling",
+  "translations": {
+    "it": {
+      "name": "Ciclismo",
+      "instructions": [
+        "Per iniziare, siediti sulla bici e regola il sellino alla tua altezza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "mobilita",
+      "bassa-intensita"
+    ]
+  }
 }

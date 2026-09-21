@@ -22,5 +22,25 @@
     "Alternate_Incline_Dumbbell_Curl/0.jpg",
     "Alternate_Incline_Dumbbell_Curl/1.jpg"
   ],
-  "id": "Alternate_Incline_Dumbbell_Curl"
+  "id": "Alternate_Incline_Dumbbell_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl alternato con manubri su panca inclinata",
+      "instructions": [
+        "Siediti su una panca inclinata con un manubrio in ciascuna mano tenuto a braccia distese. Suggerimento: mantieni i gomiti vicini al busto. Questa sarà la posizione di partenza.",
+        "Mantenendo il braccio fermo, flette in avanti il manubrio destro contraendo i bicipiti mentre espiri. Durante il movimento, ruota la mano in modo che il palmo sia rivolto verso l'alto. Continua il movimento finché i bicipiti sono completamente contratti e i manubri sono all'altezza delle spalle. Mantieni la posizione contratta per un secondo contraendo i bicipiti. Suggerimento: solo gli avambracci devono muoversi.",
+        "Riporta lentamente il manubrio alla posizione di partenza mentre inspiri.",
+        "Ripeti il movimento con la mano sinistra. Questo equivale a una ripetizione.",
+        "Continua ad alternare in questo modo per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

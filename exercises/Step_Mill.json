@@ -21,5 +21,21 @@
     "Step_Mill/0.jpg",
     "Step_Mill/1.jpg"
   ],
-  "id": "Step_Mill"
+  "id": "Step_Mill",
+  "translations": {
+    "it": {
+      "name": "Step Mill",
+      "instructions": [
+        "Per iniziare, sali sullo stepmill e seleziona l'opzione desiderata dal menu. Puoi scegliere un'impostazione manuale oppure selezionare un programma da eseguire. Di norma puoi inserire età e peso per stimare le calorie bruciate durante l'esercizio. Presta attenzione a non inciampare mentre sali i gradini. Si raccomanda di mantenere la presa sulle maniglie per non cadere.",
+        "Gli stepmill offrono praticità, benefici cardiovascolari e di solito un impatto minore rispetto alla corsa all'aperto, con un tasso di calorie bruciate simile. Sono generalmente molto più impegnativi di altre attrezzature cardio. Una persona di 150 libbre (circa 68 kg) brucia in genere oltre 300 calorie in 30 minuti, rispetto a circa 175 calorie camminando."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "deambulazione",
+      "carico-progressivo"
+    ]
+  }
 }

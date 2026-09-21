@@ -28,5 +28,29 @@
     "Barbell_Squat_To_A_Bench/0.jpg",
     "Barbell_Squat_To_A_Bench/1.jpg"
   ],
-  "id": "Barbell_Squat_To_A_Bench"
+  "id": "Barbell_Squat_To_A_Bench",
+  "translations": {
+    "it": {
+      "name": "Squat con bilanciere su panca",
+      "instructions": [
+        "Questo esercizio è meglio eseguirlo all'interno di un rack per squat per motivi di sicurezza. Per iniziare, posiziona prima una panca piatta o una scatola dietro di te. La panca piatta serve per insegnarti a portare indietro le anche e a raggiungere la profondità.",
+        "",
+        "Poi, posiziona il bilanciere su un rack che meglio si adatta alla tua altezza. Una volta scelta l'altezza corretta e caricato il bilanciere, mettiti sotto il bilanciere e appoggia il retro delle spalle (leggermente sotto il collo) su di esso.",
+        "Afferra il bilanciere con entrambe le braccia su ciascun lato e sollevalo dal rack spingendo prima con le gambe e allo stesso tempo raddrizzando il busto.",
+        "Allontanati dal rack e posiziona le gambe con una stance media alla larghezza delle spalle con le punte dei piedi leggermente rivolte verso l'esterno. Mantieni la testa alta in ogni momento, poiché guardare in basso ti farà perdere l'equilibrio e mantieni anche la schiena dritta. Questa sarà la tua posizione di partenza. (Nota: ai fini di questa discussione useremo la stance media descritta sopra che mira allo sviluppo generale; tuttavia puoi scegliere una qualsiasi delle tre stance discusse nella sezione delle posizioni dei piedi).",
+        "Inizia ad abbassare lentamente il bilanciere piegando le ginocchia e portando indietro le anche mentre mantieni una postura dritta con la testa alta. Continua a scendere finché non tocchi leggermente la panca dietro di te. Inspira mentre esegui questa parte del movimento. Suggerimento: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia dovrebbe formare una linea retta immaginaria con le punte dei piedi perpendicolare alla parte anteriore. Se le ginocchia superano quella linea immaginaria (se superano le punte dei piedi), allora stai applicando uno stress eccessivo sul ginocchio e l'esercizio è stato eseguito in modo errato.",
+        "Inizia a sollevare il bilanciere espirando spingendo il pavimento con il tallone del piede mentre raddrizzi le gambe ed estendi le anche per tornare alla posizione di partenza.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

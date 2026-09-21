@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "To begin, stand up with a dumbbell held by both hands. Your feet should be about shoulder width apart from each other. Slowly use both hands to grab the dumbbell and lift it over your head until both arms are fully extended.",
     "The resistance should be resting in the palms of your hands with your thumbs around it. The palm of the hands should be facing up towards the ceiling. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Standing_Dumbbell_Triceps_Extension/0.jpg",
     "Standing_Dumbbell_Triceps_Extension/1.jpg"
   ],
-  "id": "Standing_Dumbbell_Triceps_Extension"
+  "id": "Standing_Dumbbell_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei Tricipiti con Manubrio in Piedi",
+      "instructions": [
+        "Per iniziare, mettiti in piedi tenendo un manubrio con entrambe le mani. I piedi devono essere alla larghezza delle spalle. Afferra lentamente il manubrio con entrambe le mani e sollevalo sopra la testa fino a distendere completamente le braccia.",
+        "Il carico deve appoggiare sui palmi delle mani con i pollici che lo avvolgono. I palmi devono essere rivolti verso l'alto, verso il soffitto. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia vicine alla testa con i gomiti in dentro e perpendicolari al pavimento, abbassa il carico con un movimento semicircolare dietro la testa finché gli avambracci non toccano i bicipiti. Suggerimento: le braccia devono rimanere ferme e solo gli avambracci devono muoversi. Inspira durante questo passaggio.",
+        "Riporta alla posizione di partenza usando i tricipiti per sollevare il manubrio. Espira durante questo passaggio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

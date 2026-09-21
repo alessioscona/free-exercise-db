@@ -23,5 +23,24 @@
     "Barbell_Hack_Squat/0.jpg",
     "Barbell_Hack_Squat/1.jpg"
   ],
-  "id": "Barbell_Hack_Squat"
+  "id": "Barbell_Hack_Squat",
+  "translations": {
+    "it": {
+      "name": "Hack squat con bilanciere",
+      "instructions": [
+        "Stai in piedi dritto tenendo un bilanciere dietro di te a braccia distese, con i piedi alla larghezza delle spalle. Suggerimento: la presa migliore è alla larghezza delle spalle con i palmi delle mani rivolti all'indietro. Per questo esercizio puoi usare delle fasce da polso per una presa migliore. Questa sarà la tua posizione di partenza.",
+        "Mantenendo la testa e lo sguardo in alto e la schiena dritta, accovacciati finché la parte superiore delle cosce non è parallela al pavimento. Inspira mentre scendi lentamente.",
+        "Spingendo principalmente con il tallone del piede e contraendo le cosce, risali espirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

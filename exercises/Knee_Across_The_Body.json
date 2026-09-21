@@ -20,5 +20,22 @@
     "Knee_Across_The_Body/0.jpg",
     "Knee_Across_The_Body/1.jpg"
   ],
-  "id": "Knee_Across_The_Body"
+  "id": "Knee_Across_The_Body",
+  "translations": {
+    "it": {
+      "name": "Ginocchio attraverso il corpo",
+      "instructions": [
+        "Sdraiati sul pavimento con la gamba destra distesa. Piega la gamba sinistra e abbassala attraverso il corpo, tenendo il ginocchio verso il pavimento con la mano destra. (Il ginocchio non deve toccare il pavimento se sei rigido.)",
+        "Posiziona il braccio sinistro comodamente accanto a te e gira la testa verso sinistra. Immagina di avere un peso legato al coccige. Lascia che il coccige cada indietro verso il pavimento mentre il petto si muove nella direzione opposta per allungare la zona lombare. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

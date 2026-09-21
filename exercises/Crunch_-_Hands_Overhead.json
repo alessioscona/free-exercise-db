@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on the floor with your back flat and knees bent with around a 60-degree angle between the hamstrings and the calves.",
     "Keep your feet flat on the floor and stretch your arms overhead with your palms crossed. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Crunch_-_Hands_Overhead/0.jpg",
     "Crunch_-_Hands_Overhead/1.jpg"
   ],
-  "id": "Crunch_-_Hands_Overhead"
+  "id": "Crunch_-_Hands_Overhead",
+  "translations": {
+    "it": {
+      "name": "Crunch con braccia sopra la testa",
+      "instructions": [
+        "Sdraiati sul pavimento con la schiena piatta e le ginocchia flesse, con un angolo di circa 60 gradi tra femorali e polpacci.",
+        "Mantieni i piedi appoggiati al pavimento ed estendi le braccia sopra la testa con i palmi incrociati. Questa sarà la tua posizione di partenza.",
+        "Fletti il busto in avanti e solleva le scapole appena da terra. In ogni momento mantieni le braccia allineate con testa, collo e spalle. Non spostarle in avanti da quella posizione. Espira durante questa fase del movimento e mantieni la contrazione per un secondo.",
+        "Abbassa lentamente fino alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

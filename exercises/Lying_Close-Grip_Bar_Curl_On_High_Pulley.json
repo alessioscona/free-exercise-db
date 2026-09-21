@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Place a flat bench in front of a high pulley or lat pulldown machine.",
     "Hold the straight bar attachment using an underhand grip (palms up) that is about shoulder width.",
@@ -24,5 +22,27 @@
     "Lying_Close-Grip_Bar_Curl_On_High_Pulley/0.jpg",
     "Lying_Close-Grip_Bar_Curl_On_High_Pulley/1.jpg"
   ],
-  "id": "Lying_Close-Grip_Bar_Curl_On_High_Pulley"
+  "id": "Lying_Close-Grip_Bar_Curl_On_High_Pulley",
+  "translations": {
+    "it": {
+      "name": "Curl a presa stretta con barra alla puleggia alta da supino",
+      "instructions": [
+        "Posiziona una panca piana davanti a una puleggia alta o a una macchina per lat pulldown.",
+        "Afferra l'attacco a barra dritta con presa supina (palmi verso l'alto) alla larghezza circa delle spalle.",
+        "Sdraiati supino con la testa oltre l'estremità della panca.",
+        "Ora estendi le braccia dritte sopra le spalle. Il busto e le braccia devono formare un angolo di 90 gradi e i gomiti devono essere vicini al corpo. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, flette la barra verso il basso con un movimento semicircolare finché non tocca il mento. Contrai i bicipiti per un secondo nella posizione di massima contrazione. Suggerimento: durante questo movimento devono muoversi solo gli avambracci. In nessun momento i bracci superiori devono muoversi. Devono rimanere perpendicolari per tutta la durata del movimento.",
+        "Riporta lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

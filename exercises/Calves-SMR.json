@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Begin seated on the floor. Place a foam roller underneath your lower leg. Your other leg can either be crossed over the opposite or be placed on the floor, supporting some of your weight. This will be your starting position.",
     "Place your hands to your side or just behind you, and press down to raise your hips off of the floor, placing much of your weight against your calf muscle. Roll from below the knee to above the ankle, pausing at points of tension for 10-30 seconds. Repeat for the other leg."
@@ -19,5 +17,22 @@
     "Calves-SMR/0.jpg",
     "Calves-SMR/1.jpg"
   ],
-  "id": "Calves-SMR"
+  "id": "Calves-SMR",
+  "translations": {
+    "it": {
+      "name": "Auto-rilascio miofasciale dei polpacci",
+      "instructions": [
+        "Inizia seduto a terra. Posiziona un foam roller sotto la parte inferiore della gamba. L'altra gamba può essere incrociata sopra quella opposta oppure appoggiata a terra, sostenendo parte del tuo peso. Questa sarà la tua posizione di partenza.",
+        "Posiziona le mani ai lati o appena dietro di te e spingi verso il basso per sollevare i fianchi da terra, scaricando gran parte del peso sul muscolo del polpaccio. Fai rotolare dalla parte sotto il ginocchio fino sopra la caviglia, fermandoti sui punti di tensione per 10-30 secondi. Ripeti per l'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "mobilita",
+      "caviglia"
+    ]
+  }
 }

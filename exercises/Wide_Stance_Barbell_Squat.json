@@ -26,5 +26,27 @@
     "Wide_Stance_Barbell_Squat/0.jpg",
     "Wide_Stance_Barbell_Squat/1.jpg"
   ],
-  "id": "Wide_Stance_Barbell_Squat"
+  "id": "Wide_Stance_Barbell_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat con Bilanciere a Stance Larga",
+      "instructions": [
+        "Per motivi di sicurezza, questo esercizio va eseguito preferibilmente all'interno di un rack per squat. Per iniziare, posiziona prima il bilanciere su un rack che corrisponda meglio alla tua altezza. Una volta scelta l'altezza corretta e caricato il bilanciere, entra sotto la barra e appoggia la parte posteriore delle spalle (leggermente sotto il collo) sotto di essa.",
+        "Afferra la barra con entrambe le braccia ai lati e sollevala dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack e posiziona le gambe con una stance più larga della larghezza delle spalle e le punte dei piedi leggermente rivolte verso l'esterno. Mantieni sempre la testa alta, poiché guardare in basso ti farà perdere l'equilibrio, e mantieni anche la schiena dritta. Questa sarà la tua posizione di partenza.",
+        "Inizia ad abbassare lentamente la barra piegando le ginocchia mentre mantieni una postura dritta con la testa alta. Continua a scendere finché l'angolo tra la coscia e i polpacci non diventa leggermente inferiore a 90 gradi (punto in cui le cosce sono sotto il parallelo rispetto al pavimento). Inspira mentre esegui questa parte del movimento. Consiglio: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia dovrebbe formare una linea immaginaria retta con le punte dei piedi, perpendicolare alla parte anteriore. Se le ginocchia superano quella linea immaginaria (se superano le punte dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a sollevare la barra mentre espiri, spingendo il pavimento con il tallone del piede mentre raddrizzi nuovamente le gambe e torni alla posizione di partenza.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

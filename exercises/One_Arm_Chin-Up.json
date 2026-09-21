@@ -26,5 +26,27 @@
     "One_Arm_Chin-Up/0.jpg",
     "One_Arm_Chin-Up/1.jpg"
   ],
-  "id": "One_Arm_Chin-Up"
+  "id": "One_Arm_Chin-Up",
+  "translations": {
+    "it": {
+      "name": "Trazione alla sbarra a un braccio",
+      "instructions": [
+        "Per questo esercizio, inizia avvolgendo un asciugamano attorno a una sbarra per trazioni.",
+        "Afferra la sbarra per trazioni con il palmo rivolto verso di te. Una mano afferrerà la sbarra e l'altra afferrerà l'asciugamano.",
+        "Porta il busto indietro di circa 30 gradi, creando una curvatura nella zona lombare e spingendo il petto in fuori. Questa è la tua posizione di partenza.",
+        "Tira il busto verso l'alto fino a portare la sbarra a contatto con la parte superiore del petto, portando le spalle e le braccia verso il basso e indietro. Espira durante questa porzione del movimento. Suggerimento: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione. Il busto superiore deve rimanere fermo mentre si sposta nello spazio e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro oltre a tenere la sbarra.",
+        "Dopo un secondo nella posizione di contrazione, inizia a inspirare e abbassa lentamente il busto fino alla posizione di partenza, quando le braccia sono completamente estese e i dorsali completamente allungati.",
+        "Ripeti questo movimento per il numero di ripetizioni prescritto.",
+        "Cambia braccio e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

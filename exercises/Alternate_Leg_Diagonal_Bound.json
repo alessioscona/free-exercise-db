@@ -25,5 +25,24 @@
     "Alternate_Leg_Diagonal_Bound/0.jpg",
     "Alternate_Leg_Diagonal_Bound/1.jpg"
   ],
-  "id": "Alternate_Leg_Diagonal_Bound"
+  "id": "Alternate_Leg_Diagonal_Bound",
+  "translations": {
+    "it": {
+      "name": "Balzo diagonale alternato su una gamba",
+      "instructions": [
+        "Assumi una posizione comoda con un piede leggermente davanti all'altro.",
+        "Inizia spingendo con la gamba anteriore, portando il ginocchio opposto in avanti e il più in alto possibile prima dell'atterraggio. Cerca di coprire la maggiore distanza possibile su ciascun lato a ogni balzo.",
+        "Può essere utile usare una linea sul terreno per valutare la distanza da un lato all'altro.",
+        "Ripeti la sequenza con l'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "quadriceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lay facedown on the floor with your weight supported by your hands or forearms. Place a foam roll underneath one leg on the quadriceps, and keep the foot off of the ground. Make sure to relax the leg as much as possible. This will be your starting position.",
     "Shifting as much weight onto the leg to be stretched as is tolerable, roll over the foam from above the knee to below the hip, holding points of tension for 10-30 seconds. Switch sides."
@@ -19,5 +17,23 @@
     "Quadriceps-SMR/0.jpg",
     "Quadriceps-SMR/1.jpg"
   ],
-  "id": "Quadriceps-SMR"
+  "id": "Quadriceps-SMR",
+  "translations": {
+    "it": {
+      "name": "Auto-rilascio miofasciale dei quadricipiti",
+      "instructions": [
+        "Sdraiati prono a terra con il peso sostenuto dalle mani o dagli avambracci. Posiziona un foam roller sotto una gamba, sui quadricipiti, e mantieni il piede sollevato da terra. Assicurati di rilassare la gamba il più possibile. Questa sarà la tua posizione di partenza.",
+        "Spostando quanto più peso possibile sulla gamba da trattare, fai scorrere il foam roller da sopra il ginocchio a sotto l'anca, mantenendo i punti di tensione per 10-30 secondi. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "mobilita",
+      "ginocchio",
+      "anca"
+    ]
+  }
 }

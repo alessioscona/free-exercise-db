@@ -21,5 +21,24 @@
     "Barbell_Incline_Shoulder_Raise/0.jpg",
     "Barbell_Incline_Shoulder_Raise/1.jpg"
   ],
-  "id": "Barbell_Incline_Shoulder_Raise"
+  "id": "Barbell_Incline_Shoulder_Raise",
+  "translations": {
+    "it": {
+      "name": "Sollevamento delle spalle su panca inclinata con bilanciere",
+      "instructions": [
+        "Sdraiati supino su una panca inclinata. Con una presa di larghezza media (una presa leggermente più ampia della larghezza delle spalle), solleva il bilanciere dal supporto e mantienilo dritto sopra di te con le braccia distese. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia distese, solleva il bilanciere protraendo le scapole, sollevando le spalle dalla panca mentre espiri.",
+        "Riporta il bilanciere alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

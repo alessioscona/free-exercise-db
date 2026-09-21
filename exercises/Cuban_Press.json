@@ -22,5 +22,26 @@
     "Cuban_Press/0.jpg",
     "Cuban_Press/1.jpg"
   ],
-  "id": "Cuban_Press"
+  "id": "Cuban_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione cubana",
+      "instructions": [
+        "Impugna un manubrio per mano con presa prona in posizione eretta. Solleva le braccia portando la parte superiore parallela al pavimento, lasciando che gli avambracci pendano nella posizione a \"spaventapasseri\". Questa sarà la tua posizione di partenza.",
+        "Per iniziare il movimento, ruota esternamente le spalle per portare il braccio a 180 gradi. Mantieni ferma la parte superiore delle braccia, ruotandole finché i polsi non si trovano direttamente sopra i gomiti, con gli avambracci perpendicolari al pavimento.",
+        "Ora spingi i manubri estendendo i gomiti, raddrizzando le braccia sopra la testa.",
+        "Riporta alla posizione di partenza inspirando, invertendo i passaggi.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

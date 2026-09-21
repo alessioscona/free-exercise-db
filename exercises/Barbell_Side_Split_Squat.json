@@ -23,5 +23,24 @@
     "Barbell_Side_Split_Squat/0.jpg",
     "Barbell_Side_Split_Squat/1.jpg"
   ],
-  "id": "Barbell_Side_Split_Squat"
+  "id": "Barbell_Side_Split_Squat",
+  "translations": {
+    "it": {
+      "name": "Side Split Squat con bilanciere",
+      "instructions": [
+        "Stai in piedi dritto tenendo un bilanciere appoggiato sulla parte posteriore delle spalle (leggermente sotto il collo). I piedi devono essere ben divaricati, con il piede della gamba di appoggio ruotato verso l'esterno. Questa sarà la tua posizione di partenza.",
+        "Abbassa il corpo verso il lato del piede ruotato piegando il ginocchio e l'anca della gamba di appoggio, mantenendo la gamba opposta solo leggermente piegata. Inspira mentre abbassi il corpo.",
+        "Riporta alla posizione di partenza estendendo l'anca e il ginocchio della gamba di appoggio. Espira mentre esegui questo movimento.",
+        "Dopo aver eseguito il numero di ripetizioni consigliato, ripeti il movimento con la gamba opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "forza"
+    ]
+  }
 }

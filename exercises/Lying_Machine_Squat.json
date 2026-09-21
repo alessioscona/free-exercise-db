@@ -25,5 +25,27 @@
     "Lying_Machine_Squat/0.jpg",
     "Lying_Machine_Squat/1.jpg"
   ],
-  "id": "Lying_Machine_Squat"
+  "id": "Lying_Machine_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat alla macchina in posizione supina",
+      "instructions": [
+        "Regola la macchina per le gambe a un'altezza che ti permetta di entrare al suo interno con le ginocchia piegate e le cosce leggermente sotto il parallelo.",
+        "Dopo aver selezionato il peso, posizionati all'interno della macchina a faccia in su con le ginocchia piegate e le cosce leggermente sotto il parallelo rispetto alla pedana. Assicurati che le ginocchia non superino le punte dei piedi. L'angolo creato tra i femorali e i polpacci deve essere leggermente inferiore a 90 gradi (poiché la posizione di partenza richiede di iniziare leggermente sotto il parallelo). La schiena e la testa devono essere appoggiate alla macchina mentre le spalle sono premute sotto i cuscinetti per le spalle.",
+        "Posiziona le mani sulle maniglie e disponi i piedi leggermente extraruotati alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Mentre spingi con l'avampiede ed espiri, raddrizza tutto il corpo contraendo i quadricipiti. Mantieni la posizione contratta per un secondo. Suggerimento: poiché parti da sotto il parallelo, puoi scegliere di usare le mani per aiutarti a salire premendo sulle cosce solo alla prima ripetizione.",
+        "Scendi lentamente in squat mentre inspiri, ma invece di arrivare fino alla posizione di partenza, fermati quando le cosce sono parallele alla pedana. L'angolo tra femorali e polpacci deve essere di 90 gradi.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

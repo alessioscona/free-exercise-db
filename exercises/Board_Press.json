@@ -24,5 +24,24 @@
     "Board_Press/0.jpg",
     "Board_Press/1.jpg"
   ],
-  "id": "Board_Press"
+  "id": "Board_Press",
+  "translations": {
+    "it": {
+      "name": "Panca con tavole",
+      "instructions": [
+        "Inizia sdraiandoti sulla panca, portando la testa oltre il bilanciere se possibile. Da una a cinque tavole, ricavate da listelli 2x6, possono essere avvitate insieme e tenute in posizione da un partner di allenamento, da elastici, oppure semplicemente infilate sotto la maglietta.",
+        "Porta i piedi sotto di te e inarca la schiena. Usando il bilanciere per sostenere parte del tuo peso, solleva le spalle dalla panca e retraile, contraendo le scapole tra loro. Usa i piedi per spingere i trapezi contro la panca. Mantieni questa posizione corporea compatta per tutto il movimento.",
+        "Puoi usare una presa standard da panca, oppure alla larghezza delle spalle per concentrarti sui tricipiti. Tira il bilanciere fuori dal rack senza protrarre le spalle. Bilanciere, polso e gomito devono rimanere allineati in ogni momento. Concentrati sul contrarre il bilanciere e sul cercare di tirarlo in due.",
+        "Abbassa il bilanciere fino alle tavole, poi spingi il bilanciere verso l'alto con la massima forza possibile. I gomiti devono rimanere vicini al busto fino al blocco."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza"
+    ]
+  }
 }

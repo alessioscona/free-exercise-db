@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "middle back"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie facedown on an incline bench while holding a dumbbell in each hand. Your arms should be fully extended hanging down and pointing towards the floor. The palms of your hands should be facing each other. This will be your starting position.",
     "As you exhale, squeeze your shoulder blades together and hold the contraction for a full second. Tip: This movement is just like the reverse action of a hug, or trying to perform rear laterals as if you had no arms.",
@@ -21,5 +19,25 @@
     "Middle_Back_Shrug/0.jpg",
     "Middle_Back_Shrug/1.jpg"
   ],
-  "id": "Middle_Back_Shrug"
+  "id": "Middle_Back_Shrug",
+  "translations": {
+    "it": {
+      "name": "Scrollata per dorsali medi",
+      "instructions": [
+        "Sdraiati prono su una panca inclinata tenendo un manubrio in ciascuna mano. Le braccia devono essere completamente estese, pendenti verso il pavimento. I palmi delle mani devono essere rivolti l'uno verso l'altro. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, contrai le scapole l'una verso l'altra e mantieni la contrazione per un secondo intero. Suggerimento: questo movimento è come l'azione inversa di un abbraccio, o come cercare di eseguire delle alzate laterali posteriori come se non avessi le braccia.",
+        "Mentre inspiri, riporta alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "stabilizzazione",
+      "forza",
+      "postura"
+    ]
+  }
 }

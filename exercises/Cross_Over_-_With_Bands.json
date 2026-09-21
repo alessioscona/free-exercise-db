@@ -24,5 +24,27 @@
     "Cross_Over_-_With_Bands/0.jpg",
     "Cross_Over_-_With_Bands/1.jpg"
   ],
-  "id": "Cross_Over_-_With_Bands"
+  "id": "Cross_Over_-_With_Bands",
+  "translations": {
+    "it": {
+      "name": "Croce con elastici",
+      "instructions": [
+        "Fissa un elastico attorno a un supporto stabile.",
+        "Rivolto con le spalle al supporto, afferra le maniglie alle due estremità dell'elastico e fai un passo avanti quanto basta per creare tensione sull'elastico.",
+        "Solleva le braccia ai lati, parallele al pavimento, perpendicolari al busto (il busto e le braccia devono ricordare la lettera \"T\") e con i palmi rivolti in avanti. Mantienile estese con una leggera flessione dei gomiti. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia distese, portale davanti al petto con un movimento semicircolare mentre espiri e contrai i pettorali. Mantieni la contrazione per un secondo.",
+        "Riporta lentamente alla posizione di partenza mentre inspiri.",
+        "Esegui per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "controllo-motorio",
+      "bassa-intensita"
+    ]
+  }
 }

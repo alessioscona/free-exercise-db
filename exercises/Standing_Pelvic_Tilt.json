@@ -20,5 +20,24 @@
     "Standing_Pelvic_Tilt/0.jpg",
     "Standing_Pelvic_Tilt/1.jpg"
   ],
-  "id": "Standing_Pelvic_Tilt"
+  "id": "Standing_Pelvic_Tilt",
+  "translations": {
+    "it": {
+      "name": "Inclinazione pelvica in piedi",
+      "instructions": [
+        "Inizia con i piedi alla larghezza dei fianchi.",
+        "Piega leggermente le ginocchia per mantenerle morbide ed elastiche.",
+        "Puoi muovere il bacino avanti e indietro alcune volte prima di mantenere il coccige in avanti in questo allungamento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "mobilita",
+      "controllo-motorio",
+      "bassa-intensita"
+    ]
+  }
 }

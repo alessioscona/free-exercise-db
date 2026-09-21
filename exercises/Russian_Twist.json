@@ -22,5 +22,25 @@
     "Russian_Twist/0.jpg",
     "Russian_Twist/1.jpg"
   ],
-  "id": "Russian_Twist"
+  "id": "Russian_Twist",
+  "translations": {
+    "it": {
+      "name": "Torsione russa",
+      "instructions": [
+        "Sdraiati sul pavimento con i piedi sotto qualcosa che non si muova oppure fai tenere i piedi da un partner. Le gambe devono essere piegate alle ginocchia.",
+        "Solleva la parte superiore del corpo in modo che formi una V immaginaria con le cosce. Le braccia devono essere completamente estese davanti a te, perpendicolari al busto, con le mani intrecciate. Questa è la posizione di partenza.",
+        "Ruota il busto verso destra finché le braccia sono parallele al pavimento, espirando.",
+        "Mantieni la contrazione per un secondo e torna alla posizione di partenza espirando. Ora passa al lato opposto applicando la stessa tecnica usata a destra.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

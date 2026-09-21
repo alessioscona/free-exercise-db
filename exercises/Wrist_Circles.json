@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "forearms"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start by standing straight with your feet being shoulder width apart from each other. Elevate your arms to the side of you until they are fully extended and parallel to the floor at a height that is evenly aligned with your shoulders. Tip: Your torso and arms should form the letter \"T: Your palms should be facing down. This is the starting position.",
     "Keeping your entire body stationary except for the wrists, begin to rotate both wrists forward in a circular motion. Tip: Pretend that you are trying to draw circles by using your hands as the brush. Breathe normally as you perform this exercise.",
@@ -20,5 +18,23 @@
     "Wrist_Circles/0.jpg",
     "Wrist_Circles/1.jpg"
   ],
-  "id": "Wrist_Circles"
+  "id": "Wrist_Circles",
+  "translations": {
+    "it": {
+      "name": "Circonduzioni del polso",
+      "instructions": [
+        "Inizia in piedi, dritto, con i piedi alla larghezza delle spalle. Solleva le braccia ai lati finché non sono completamente estese e parallele al pavimento, a un'altezza allineata con le spalle. Suggerimento: il busto e le braccia devono formare la lettera \"T\". I palmi devono essere rivolti verso il basso. Questa è la posizione di partenza.",
+        "Mantenendo tutto il corpo fermo tranne i polsi, inizia a ruotare entrambi i polsi in avanti con un movimento circolare. Suggerimento: immagina di disegnare cerchi usando le mani come pennello. Respira normalmente durante l'esecuzione di questo esercizio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "polso",
+      "mobilita",
+      "bassa-intensita"
+    ]
+  }
 }

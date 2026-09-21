@@ -22,5 +22,25 @@
     "Parallel_Bar_Dip/0.jpg",
     "Parallel_Bar_Dip/1.jpg"
   ],
-  "id": "Parallel_Bar_Dip"
+  "id": "Parallel_Bar_Dip",
+  "translations": {
+    "it": {
+      "name": "Dip alle parallele",
+      "instructions": [
+        "Mettiti in piedi tra due parallele. Appoggia una mano su ciascuna barra, poi esegui un piccolo salto per raggiungere la posizione di partenza con le braccia completamente estese.",
+        "Inizia flettendo il gomito, abbassando il corpo finché le braccia superano i 90 gradi. Evita di oscillare e mantieni una buona postura durante tutta la discesa.",
+        "Inverti il movimento estendendo il gomito, spingendoti di nuovo verso l'alto fino alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

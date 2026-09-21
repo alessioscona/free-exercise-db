@@ -24,5 +24,26 @@
     "Push_Up_to_Side_Plank/0.jpg",
     "Push_Up_to_Side_Plank/1.jpg"
   ],
-  "id": "Push_Up_to_Side_Plank"
+  "id": "Push_Up_to_Side_Plank",
+  "translations": {
+    "it": {
+      "name": "Push-up con passaggio a side plank",
+      "instructions": [
+        "Assumi la posizione di push-up sulle punte dei piedi con le mani appena fuori dalla larghezza delle spalle.",
+        "Esegui un push-up permettendo ai gomiti di flettersi. Mentre scendi, mantieni il corpo dritto.",
+        "Esegui un push-up e, mentre risali, sposta il peso sul lato sinistro del corpo, ruota di lato portando il braccio destro verso il soffitto in un side plank.",
+        "Abbassa il braccio di nuovo verso il pavimento per un altro push-up, poi ruota verso l'altro lato.",
+        "Ripeti la serie, alternando i lati, per 10 o più ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "spalla",
+      "controllo-motorio"
+    ]
+  }
 }

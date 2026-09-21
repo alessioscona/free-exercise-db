@@ -24,5 +24,24 @@
     "Bent_Over_Low-Pulley_Side_Lateral/0.jpg",
     "Bent_Over_Low-Pulley_Side_Lateral/1.jpg"
   ],
-  "id": "Bent_Over_Low-Pulley_Side_Lateral"
+  "id": "Bent_Over_Low-Pulley_Side_Lateral",
+  "translations": {
+    "it": {
+      "name": "Alzata laterale a busto flesso con carrucola bassa",
+      "instructions": [
+        "Seleziona un peso e afferra la maniglia della carrucola bassa con la mano destra.",
+        "Piega il busto in avanti fino a portare il torso quasi parallelo al pavimento. Le gambe devono essere leggermente piegate con la mano sinistra appoggiata sulla parte inferiore della coscia sinistra. Il braccio destro deve pendere dalla spalla davanti a te con una leggera flessione del gomito. Questa sarà la tua posizione di partenza.",
+        "Solleva il braccio destro, con il gomito leggermente piegato, lateralmente finché il braccio non è parallelo al pavimento e allineato con l'orecchio destro. Espira mentre esegui questo passaggio.",
+        "Abbassa lentamente il peso tornando alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato e ripeti il movimento con l'altro braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

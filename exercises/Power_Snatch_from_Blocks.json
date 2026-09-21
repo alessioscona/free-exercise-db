@@ -29,5 +29,26 @@
     "Power_Snatch_from_Blocks/0.jpg",
     "Power_Snatch_from_Blocks/1.jpg"
   ],
-  "id": "Power_Snatch_from_Blocks"
+  "id": "Power_Snatch_from_Blocks",
+  "translations": {
+    "it": {
+      "name": "Strappo di potenza dai box",
+      "instructions": [
+        "Inizia con un bilanciere carico su box o supporti dell'altezza desiderata. La sbarra va presa con una presa ampia. I piedi devono essere direttamente sotto le anche, con le punte rivolte verso l'esterno secondo necessità. Abbassa le anche, con il petto in alto e la testa rivolta in avanti. Le spalle devono essere appena davanti al bilanciere, con i gomiti rivolti verso l'esterno. Questa sarà la posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso la parte anteriore dei talloni, sollevando il bilanciere dai box.",
+        "Passa alla seconda tirata estendendo anche, ginocchia e caviglie, spingendo il bilanciere verso l'alto il più rapidamente possibile. Il bilanciere deve essere vicino al corpo. Al culmine dell'estensione, solleva le spalle e lascia che i gomiti si flettano lateralmente.",
+        "Mentre porti i piedi nella posizione di ricezione, tira con forza il corpo sotto il bilanciere mentre sollevi la sbarra sopra la testa. I piedi devono spostarsi appena all'esterno delle anche, rivolti verso l'esterno secondo necessità. Ricevi il bilanciere sopra uno squat completo e con le braccia completamente estese sopra la testa.",
+        "Mantenendo il bilanciere allineato sopra la parte anteriore dei talloni, con testa e petto in alto, spingi attraverso i talloni dei piedi per passare alla posizione eretta. Riporta con cautela il peso sui box."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

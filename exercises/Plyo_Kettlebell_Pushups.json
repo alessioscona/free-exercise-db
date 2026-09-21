@@ -21,5 +21,22 @@
     "Plyo_Kettlebell_Pushups/0.jpg",
     "Plyo_Kettlebell_Pushups/1.jpg"
   ],
-  "id": "Plyo_Kettlebell_Pushups"
+  "id": "Plyo_Kettlebell_Pushups",
+  "translations": {
+    "it": {
+      "name": "Piegamenti pliometrici con kettlebell",
+      "instructions": [
+        "Posiziona un kettlebell sul pavimento. Mettiti in posizione di piegamento, sulle punte dei piedi, con una mano a terra e una mano che tiene il kettlebell, con i gomiti estesi. Questa è la posizione di partenza.",
+        "Inizia abbassandoti il più possibile, mantenendo la schiena dritta.",
+        "Inverti la direzione rapidamente e con forza, spingendoti verso l'altro lato del kettlebell e cambiando mano mentre lo fai. Continua il movimento abbassandoti e ripetendo il movimento avanti e indietro."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

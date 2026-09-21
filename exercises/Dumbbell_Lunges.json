@@ -23,5 +23,25 @@
     "Dumbbell_Lunges/0.jpg",
     "Dumbbell_Lunges/1.jpg"
   ],
-  "id": "Dumbbell_Lunges"
+  "id": "Dumbbell_Lunges",
+  "translations": {
+    "it": {
+      "name": "Affondi con manubri",
+      "instructions": [
+        "Stai in piedi con il busto eretto tenendo due manubri nelle mani lungo i fianchi. Questa sarà la tua posizione di partenza.",
+        "Fai un passo avanti con la gamba destra di circa 60 cm rispetto al piede lasciato fermo dietro e abbassa la parte superiore del corpo, mantenendo il busto eretto e l'equilibrio. Inspira mentre scendi. Nota: come negli altri esercizi, non permettere al ginocchio di andare oltre le dita dei piedi mentre scendi, poiché ciò metterebbe una tensione eccessiva sull'articolazione del ginocchio. Assicurati di mantenere la tibia anteriore perpendicolare al terreno.",
+        "Usando principalmente il tallone del piede, spingi verso l'alto e torna alla posizione di partenza mentre espiri.",
+        "Ripeti il movimento per il numero di ripetizioni consigliato, poi esegui con la gamba sinistra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

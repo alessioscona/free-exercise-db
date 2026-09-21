@@ -20,5 +20,22 @@
     "Chair_Upper_Body_Stretch/0.jpg",
     "Chair_Upper_Body_Stretch/1.jpg"
   ],
-  "id": "Chair_Upper_Body_Stretch"
+  "id": "Chair_Upper_Body_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento della parte superiore del corpo sulla sedia",
+      "instructions": [
+        "Siediti sul bordo di una sedia, afferrandone lo schienale.",
+        "Distendi le braccia, mantenendo la schiena dritta, e tira la parte superiore del corpo in avanti fino a sentire l'allungamento. Mantieni per 20-30 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "spalla",
+      "mobilita"
+    ]
+  }
 }

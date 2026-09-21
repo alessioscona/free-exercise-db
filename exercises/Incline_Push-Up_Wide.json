@@ -24,5 +24,26 @@
     "Incline_Push-Up_Wide/0.jpg",
     "Incline_Push-Up_Wide/1.jpg"
   ],
-  "id": "Incline_Push-Up_Wide"
+  "id": "Incline_Push-Up_Wide",
+  "translations": {
+    "it": {
+      "name": "Piegamenti inclinati a presa larga",
+      "instructions": [
+        "Posizionati in piedi di fronte alla barra di una Smith machine o a una piattaforma rialzata stabile ad altezza adeguata.",
+        "Appoggia le mani sulla barra, con le mani più larghe della larghezza delle spalle.",
+        "Posiziona i piedi indietro rispetto alla barra con le braccia e il corpo dritti. Le braccia devono essere perpendicolari al corpo. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il corpo dritto, abbassa il petto verso la barra piegando le braccia.",
+        "Riporta alla posizione di partenza estendendo i gomiti, spingendoti di nuovo verso l'alto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "core",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

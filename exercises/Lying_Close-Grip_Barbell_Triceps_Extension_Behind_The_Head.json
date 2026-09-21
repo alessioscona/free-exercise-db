@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "While holding a barbell or EZ Curl bar with a pronated grip (palms facing forward), lie on your back on a flat bench with your head close to the end of the bench. Tip: If you are holding a barbell grab it using a shoulder-width grip and if you are using an E-Z Bar grab it on the inner handles.",
     "Extend your arms in front of you and slowly bring the bar back in a semi circular motion (while keeping the arms extended) to a position over your head. At the end of this step your arms should be overhead and parallel to the floor. This will be your starting position. Tip: Keep your elbows in at all times.",
@@ -22,5 +20,24 @@
     "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head/0.jpg",
     "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head/1.jpg"
   ],
-  "id": "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head"
+  "id": "Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con bilanciere a presa stretta da sdraiato dietro la testa",
+      "instructions": [
+        "Mentre tieni un bilanciere o un bilanciere EZ con presa prona (palmi rivolti in avanti), sdraiati sulla schiena su una panca piana con la testa vicino all'estremità della panca. Suggerimento: se usi un bilanciere afferralo con presa alla larghezza delle spalle, mentre se usi un bilanciere EZ afferralo sulle impugnature interne.",
+        "Estendi le braccia davanti a te e porta lentamente il bilanciere indietro con un movimento semicircolare (mantenendo le braccia estese) fino a una posizione sopra la testa. Al termine di questo passaggio le braccia devono essere sopra la testa e parallele al pavimento. Questa sarà la tua posizione di partenza. Suggerimento: mantieni i gomiti vicini al busto in ogni momento.",
+        "Inspirando, abbassa il bilanciere flettendo i gomiti e mantenendo il braccio superiore fermo. Continua ad abbassare il bilanciere finché gli avambracci sono perpendicolari al pavimento.",
+        "Espirando, riporta il bilanciere alla posizione di partenza spingendolo verso l'alto con un movimento semicircolare finché anche gli avambracci sono paralleli al pavimento. Contrai con forza i tricipiti nella parte alta del movimento per un secondo. Suggerimento: anche in questo caso devono muoversi solo gli avambracci. I bracci superiori devono rimanere fermi in ogni momento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

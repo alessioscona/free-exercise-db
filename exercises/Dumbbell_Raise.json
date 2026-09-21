@@ -21,5 +21,25 @@
     "Dumbbell_Raise/0.jpg",
     "Dumbbell_Raise/1.jpg"
   ],
-  "id": "Dumbbell_Raise"
+  "id": "Dumbbell_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzate laterali con manubri",
+      "instructions": [
+        "Afferra un manubrio per braccio e resta in piedi dritto con le braccia estese lungo i fianchi, con una leggera flessione dei gomiti e la schiena dritta. Questa sarà la tua posizione di partenza. Suggerimento: il manubrio deve trovarsi accanto alle cosce con il palmo delle mani rivolto indietro.",
+        "Usa le spalle laterali per sollevare i manubri mentre espiri. I manubri devono restare ai lati del corpo mentre li muovi verso l'alto. Continua a sollevarli finché non sono quasi in linea con il mento. Suggerimento: i gomiti devono guidare il movimento. Mentre sollevi il manubrio, il gomito deve essere sempre più alto dell'avambraccio. Inoltre, mantieni il busto fermo e fermati un secondo in cima al movimento.",
+        "Abbassa i manubri lentamente fino alla posizione di partenza. Inspira durante questa porzione del movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica",
+      "controllo-motorio"
+    ]
+  }
 }

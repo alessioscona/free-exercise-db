@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Begin by lying on your back on the ground. Your legs should be straight and your arms extended behind your head. This will be your starting position.",
     "To perform the movement, tuck the knees toward your chest, rotating your pelvis to lift your glutes from the floor. As you do so, flex the spine, bringing your arms back over your head to perform a simultaneous crunch motion.",
@@ -20,5 +18,23 @@
     "Cocoons/0.jpg",
     "Cocoons/1.jpg"
   ],
-  "id": "Cocoons"
+  "id": "Cocoons",
+  "translations": {
+    "it": {
+      "name": "Cocoon",
+      "instructions": [
+        "Inizia sdraiato supino a terra. Le gambe devono essere distese e le braccia estese dietro la testa. Questa sarà la tua posizione di partenza.",
+        "Per eseguire il movimento, porta le ginocchia verso il petto, ruotando il bacino per sollevare i glutei da terra. Nel farlo, flette la colonna, portando le braccia sopra la testa per eseguire contemporaneamente un movimento di crunch.",
+        "Dopo una breve pausa, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

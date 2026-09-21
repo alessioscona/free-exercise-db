@@ -22,5 +22,24 @@
     "Floor_Press_with_Chains/0.jpg",
     "Floor_Press_with_Chains/1.jpg"
   ],
-  "id": "Floor_Press_with_Chains"
+  "id": "Floor_Press_with_Chains",
+  "translations": {
+    "it": {
+      "name": "Distensione a terra con catene",
+      "instructions": [
+        "Regola i ganci a J all'altezza adeguata per appoggiare il bilanciere. Per questo esercizio, disponi le catene direttamente sopra l'estremità del bilanciere, cercando di tenere le estremità lontane dai dischi.",
+        "Inizia sdraiato a terra con la testa vicino all'estremità di un power rack. Tenendo le scapole addotte, tira il bilanciere fuori dai ganci.",
+        "Abbassa il bilanciere verso la parte bassa del petto o la parte alta dell'addome, stringendo la barra e cercando di allontanarne le estremità mentre lo fai. Assicurati di tenere i gomiti addotti per tutto il movimento. Abbassa il bilanciere finché la parte superiore del braccio tocca il terreno e fermati, evitando qualsiasi colpo o rimbalzo del peso.",
+        "Spingi il bilanciere verso l'alto il più velocemente possibile, mantenendo bilanciere, polsi e gomiti allineati mentre lo fai."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza"
+    ]
+  }
 }

@@ -24,5 +24,25 @@
     "Bench_Jump/0.jpg",
     "Bench_Jump/1.jpg"
   ],
-  "id": "Bench_Jump"
+  "id": "Bench_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto sulla panca",
+      "instructions": [
+        "Inizia con un box o una panca a 30-60 cm davanti a te. Stai in piedi con i piedi alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Esegui un breve squat in preparazione al salto; porta le braccia indietro.",
+        "Rimbalza da questa posizione, estendendo anca, ginocchia e caviglie per saltare il più in alto possibile. Porta le braccia in avanti e verso l'alto.",
+        "Salta oltre la panca, atterrando con le ginocchia piegate e assorbendo l'impatto con le gambe.",
+        "Girati e rivolgiti nella direzione opposta, poi salta di nuovo oltre la panca."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica"
+    ]
+  }
 }

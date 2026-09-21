@@ -20,5 +20,22 @@
     "Rope_Jumping/0.jpg",
     "Rope_Jumping/1.jpg"
   ],
-  "id": "Rope_Jumping"
+  "id": "Rope_Jumping",
+  "translations": {
+    "it": {
+      "name": "Salto con la corda",
+      "instructions": [
+        "Tieni un'estremità della corda in ciascuna mano. Posiziona la corda dietro di te a terra. Solleva le braccia e fai passare la corda sopra la testa portandola davanti a te. Quando raggiunge il terreno, saltaci sopra. Trova un ritmo di rotazione che riesci a mantenere. Si possono usare velocità e tecniche diverse per introdurre varianti.",
+        "Il salto con la corda è coinvolgente, mette alla prova la coordinazione e richiede molta energia. Una persona di 68 kg brucia circa 350 calorie saltando con la corda per 30 minuti, contro oltre 450 calorie correndo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "caviglia",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

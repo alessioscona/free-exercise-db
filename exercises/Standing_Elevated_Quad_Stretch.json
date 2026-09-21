@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "quadriceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start by standing with your back about two to three feet away from a bench or step.",
     "Lift one leg behind you and rest your foot on the step,either on your instep or the ball of your foot, whichever you find most comfortable.",
@@ -20,5 +18,24 @@
     "Standing_Elevated_Quad_Stretch/0.jpg",
     "Standing_Elevated_Quad_Stretch/1.jpg"
   ],
-  "id": "Standing_Elevated_Quad_Stretch"
+  "id": "Standing_Elevated_Quad_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei Quadricipiti in Piedi con Appoggio Rialzato",
+      "instructions": [
+        "Inizia in piedi con la schiena a circa 60-90 cm da una panca o da un gradino.",
+        "Solleva una gamba dietro di te e appoggia il piede sul gradino, sul collo del piede o sull'avampiede, a seconda di ciò che trovi più comodo.",
+        "Mantieni il ginocchio della gamba di appoggio leggermente flesso ed evita che quel ginocchio superi la linea delle dita del piede. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "ginocchio",
+      "anca",
+      "mobilita"
+    ]
+  }
 }

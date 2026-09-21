@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "lower back"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "In a seated position, place a foam roll under your lower back. Cross your arms in front of you and protract your shoulders. This will be your starting position.",
     "Raise your hips off of the floor and lean back, keeping your weight on your lower back. Now shift your weight slightly to one side, keeping your weight off of the spine and on the muscles to the side of it. Roll over your lower back, holding points of tension for 10-30 seconds. Repeat on the other side."
@@ -19,5 +17,23 @@
     "Lower_Back-SMR/0.jpg",
     "Lower_Back-SMR/1.jpg"
   ],
-  "id": "Lower_Back-SMR"
+  "id": "Lower_Back-SMR",
+  "translations": {
+    "it": {
+      "name": "Auto-rilascio miofasciale della zona lombare",
+      "instructions": [
+        "In posizione seduta, posiziona un foam roller sotto la zona lombare. Incrocia le braccia davanti a te e protrai le spalle. Questa sarà la tua posizione di partenza.",
+        "Solleva i fianchi da terra e inclinati indietro, mantenendo il peso sulla zona lombare. Ora sposta leggermente il peso su un lato, tenendolo lontano dalla colonna vertebrale e sui muscoli ai lati di essa. Rulla sulla zona lombare, mantenendo i punti di tensione per 10-30 secondi. Ripeti sull'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "schiena",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

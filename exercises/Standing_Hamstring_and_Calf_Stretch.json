@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "hamstrings"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Being by looping a belt, band, or rope around one foot. While standing, place that foot forward.",
     "Bend your back leg, while keeping the front one straight. Now raise the toes of your front foot off of the ground and lean forward.",
@@ -20,5 +18,23 @@
     "Standing_Hamstring_and_Calf_Stretch/0.jpg",
     "Standing_Hamstring_and_Calf_Stretch/1.jpg"
   ],
-  "id": "Standing_Hamstring_and_Calf_Stretch"
+  "id": "Standing_Hamstring_and_Calf_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento in piedi per femorali e polpacci",
+      "instructions": [
+        "Inizia facendo passare una cintura, un elastico o una corda attorno a un piede. In posizione eretta, porta quel piede in avanti.",
+        "Piega la gamba posteriore mantenendo quella anteriore distesa. Ora solleva le dita del piede anteriore da terra e inclinati in avanti.",
+        "Usando la cintura, tira il dorso del piede per aumentare l'allungamento del polpaccio. Mantieni per 10-20 secondi e ripeti con l'altro piede."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "mobilita",
+      "bassa-intensita"
+    ]
+  }
 }

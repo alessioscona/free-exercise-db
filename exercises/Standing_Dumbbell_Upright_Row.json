@@ -22,5 +22,24 @@
     "Standing_Dumbbell_Upright_Row/0.jpg",
     "Standing_Dumbbell_Upright_Row/1.jpg"
   ],
-  "id": "Standing_Dumbbell_Upright_Row"
+  "id": "Standing_Dumbbell_Upright_Row",
+  "translations": {
+    "it": {
+      "name": "Tirata al Mento con Manubri in Piedi",
+      "instructions": [
+        "Afferra un manubrio in ciascuna mano con presa prona (palmi in avanti) a una larghezza leggermente inferiore a quella delle spalle. I manubri devono appoggiare sulla parte superiore delle cosce. Le braccia devono essere distese con una leggera flessione dei gomiti e la schiena dritta. Questa sarà la tua posizione di partenza.",
+        "Solleva i manubri usando le spalle laterali mentre espiri. I manubri devono rimanere vicini al corpo durante la salita e i gomiti devono guidare il movimento. Continua a sollevarli finché non sfiorano il mento. Suggerimento: i gomiti devono guidare il movimento. Mentre sollevi i manubri, i gomiti devono essere sempre più alti degli avambracci. Inoltre, mantieni il busto fermo e fermati un secondo in cima al movimento.",
+        "Abbassa lentamente i manubri riportandoli alla posizione di partenza. Inspira durante questa parte del movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

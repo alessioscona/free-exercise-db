@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Begin lying on your back with your hands extended above you toward the ceiling.",
     "Bring your feet, knees, and hips up to 90 degrees.",
@@ -24,5 +22,28 @@
     "Dead_Bug/0.jpg",
     "Dead_Bug/1.jpg"
   ],
-  "id": "Dead_Bug"
+  "id": "Dead_Bug",
+  "translations": {
+    "it": {
+      "name": "Dead Bug",
+      "instructions": [
+        "Inizia sdraiato supino con le mani estese verso l'alto, in direzione del soffitto.",
+        "Porta piedi, ginocchia e anche a 90 gradi.",
+        "Espira con forza per abbassare la gabbia toracica e appiattire la schiena sul pavimento, ruotando il bacino verso l'alto e contraendo i glutei. Mantieni questa posizione per tutto il movimento. Questa sarà la tua posizione di partenza.",
+        "Inizia l'esercizio estendendo una gamba, raddrizzando ginocchio e anca per portare la gamba appena sopra il pavimento.",
+        "Mantieni la posizione dei lombari e del bacino durante l'esecuzione del movimento, poiché la schiena tenderà a inarcarsi.",
+        "Rimani in contrazione e riporta la gamba in lavoro alla posizione di partenza.",
+        "Ripeti sul lato opposto, alternando fino al completamento della serie."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "lombare"
+    ]
+  }
 }

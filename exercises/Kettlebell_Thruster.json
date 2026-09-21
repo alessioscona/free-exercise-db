@@ -22,5 +22,25 @@
     "Kettlebell_Thruster/0.jpg",
     "Kettlebell_Thruster/1.jpg"
   ],
-  "id": "Kettlebell_Thruster"
+  "id": "Kettlebell_Thruster",
+  "translations": {
+    "it": {
+      "name": "Thruster con kettlebell",
+      "instructions": [
+        "Porta due kettlebell alle spalle con il clean. Esegui il clean alle spalle estendendo gambe e anche mentre tiri i kettlebell verso le spalle. Ruota i polsi durante il movimento. Questa sarà la tua posizione di partenza.",
+        "Inizia lo squat flettendo anche e ginocchia, abbassando le anche tra le gambe. Mantieni la schiena dritta ed eretta mentre scendi il più in basso possibile.",
+        "Nel punto più basso, inverti la direzione ed estendi ginocchia e anche spingendo attraverso i talloni. Contemporaneamente, spingi entrambi i kettlebell sopra la testa estendendo le braccia verso l'alto, sfruttando lo slancio dello squat per aiutare a spingere i pesi verso l'alto.",
+        "Quando inizi la ripetizione successiva, riporta i pesi alle spalle."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "anca",
+      "ginocchio",
+      "forza"
+    ]
+  }
 }

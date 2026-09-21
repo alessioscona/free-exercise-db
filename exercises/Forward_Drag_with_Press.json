@@ -24,5 +24,22 @@
     "Forward_Drag_with_Press/0.jpg",
     "Forward_Drag_with_Press/1.jpg"
   ],
-  "id": "Forward_Drag_with_Press"
+  "id": "Forward_Drag_with_Press",
+  "translations": {
+    "it": {
+      "name": "Trascinamento in Avanti con Spinta",
+      "instructions": [
+        "Collega alla slitta un attrezzo a doppia impugnatura con catena o corda. Devi essere rivolto con le spalle alla slitta, tenendo un'impugnatura in ciascuna mano.",
+        "Inizia il movimento avanzando di un passo. Inclinati in avanti, estendi le gambe e le anche per avanzare, fermandoti a ogni passo per estendere i gomiti, spingendo le mani in avanti. Avanza fino a tornare alla posizione di partenza pronto a spingere."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "carico-progressivo"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand upright holding an exercise ball with both hands. Extend your arms so the ball is straight out in front of you. This will be your starting position.",
     "Rotate your torso to one side, keeping your eyes on the ball as you move. Now, rotate back to the opposite direction. Repeat for 10-20 repetitions."
@@ -19,5 +17,23 @@
     "Torso_Rotation/0.jpg",
     "Torso_Rotation/1.jpg"
   ],
-  "id": "Torso_Rotation"
+  "id": "Torso_Rotation",
+  "translations": {
+    "it": {
+      "name": "Rotazione del busto",
+      "instructions": [
+        "Stai in piedi impugnando una fitball con entrambe le mani. Estendi le braccia in modo che la palla sia distesa davanti a te. Questa sarà la tua posizione di partenza.",
+        "Ruota il busto verso un lato, mantenendo lo sguardo sulla palla mentre ti muovi. Ora ruota nella direzione opposta. Ripeti per 10-20 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "mobilita",
+      "core",
+      "controllo-motorio",
+      "schiena"
+    ]
+  }
 }

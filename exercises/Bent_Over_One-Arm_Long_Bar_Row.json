@@ -26,5 +26,26 @@
     "Bent_Over_One-Arm_Long_Bar_Row/0.jpg",
     "Bent_Over_One-Arm_Long_Bar_Row/1.jpg"
   ],
-  "id": "Bent_Over_One-Arm_Long_Bar_Row"
+  "id": "Bent_Over_One-Arm_Long_Bar_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore a un braccio a busto flesso con bilanciere lungo",
+      "instructions": [
+        "Carica il peso su una delle estremità di un bilanciere olimpico. Assicurati di collocare l'altra estremità del bilanciere nell'angolo tra due pareti, oppure metti un oggetto pesante sul pavimento in modo che il bilanciere non possa scivolare all'indietro.",
+        "Piegati in avanti fino a portare il torso il più possibile parallelo al pavimento e mantieni le ginocchia leggermente piegate.",
+        "Ora afferra la barra con un braccio appena dietro i dischi sul lato in cui è stato caricato il peso e appoggia l'altra mano sul ginocchio. Questa sarà la tua posizione di partenza.",
+        "Tira la barra dritta verso l'alto con il gomito vicino al corpo (per massimizzare la stimolazione della schiena) finché i dischi non toccano la parte inferiore del petto. Contrai i muscoli della schiena mentre sollevi il peso e mantieni per un secondo nella parte alta del movimento. Espira mentre sollevi il peso. Consiglio: non consentire alcuna oscillazione del torso. Solo il braccio deve muoversi.",
+        "Abbassa lentamente la barra fino alla posizione di partenza ottenendo un buon allungamento sui dorsali. Consiglio: non lasciare che i dischi tocchino il pavimento. Per garantire il miglior range di movimento, consiglio di usare dischi piccoli (da 25 lb) invece di dischi più grandi (come quelli da 35-45 lb).",
+        "Ripeti per il numero di ripetizioni consigliato e cambia braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "postura"
+    ]
+  }
 }

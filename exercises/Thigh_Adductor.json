@@ -22,5 +22,24 @@
     "Thigh_Adductor/0.jpg",
     "Thigh_Adductor/1.jpg"
   ],
-  "id": "Thigh_Adductor"
+  "id": "Thigh_Adductor",
+  "translations": {
+    "it": {
+      "name": "Adduzione dell'anca alla macchina",
+      "instructions": [
+        "Per iniziare, siediti sulla macchina per adduttori e seleziona un peso con cui ti senti a tuo agio. Quando le gambe sono posizionate correttamente sui cuscinetti della macchina, afferra le maniglie su ciascun lato. Tutto il busto (dalla vita in su) deve rimanere fermo. Questa è la posizione di partenza.",
+        "Spingi lentamente contro la macchina con le gambe per avvicinarle l'una all'altra, espirando.",
+        "Percepisci la contrazione per un secondo e inizia a riportare le gambe alla posizione di partenza, inspirando. Nota: ricorda di mantenere fermo il busto ed evita movimenti bruschi e a scatti per prevenire eventuali infortuni.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

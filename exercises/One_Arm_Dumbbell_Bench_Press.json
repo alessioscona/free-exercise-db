@@ -25,5 +25,28 @@
     "One_Arm_Dumbbell_Bench_Press/0.jpg",
     "One_Arm_Dumbbell_Bench_Press/1.jpg"
   ],
-  "id": "One_Arm_Dumbbell_Bench_Press"
+  "id": "One_Arm_Dumbbell_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione su panca con manubrio a un braccio",
+      "instructions": [
+        "Sdraiati su una panca piana con un manubrio in una mano appoggiato sulla coscia.",
+        "Usando la coscia per aiutarti a sollevare il manubrio, porta il manubrio in alto in modo da poterlo tenere davanti a te alla larghezza delle spalle. Usa la mano con cui non sollevi per aiutarti a posizionare correttamente il manubrio sopra di te.",
+        "Una volta alla larghezza delle spalle, ruota il polso in avanti in modo che il palmo della mano sia rivolto lontano da te. Questa sarà la tua posizione di partenza.",
+        "Abbassa lentamente il peso di lato mentre inspiri. Mantieni sempre il pieno controllo del manubrio. Suggerimento: usa la mano con cui non sollevi per aiutarti a mantenere l'equilibrio del manubrio, poiché all'inizio potresti avere qualche difficoltà. Usa la mano non sollevante solo se necessario. Altrimenti, mantienila a riposo di lato.",
+        "Mentre espiri, spingi il manubrio verso l'alto usando i muscoli pettorali. Blocca le braccia nella posizione di contrazione, contrai il petto, mantieni per un secondo e poi inizia a scendere lentamente. Suggerimento: la fase di discesa dovrebbe durare almeno il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto dal tuo programma di allenamento.",
+        "Cambia braccio e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "carico-progressivo",
+      "stabilizzazione"
+    ]
+  }
 }

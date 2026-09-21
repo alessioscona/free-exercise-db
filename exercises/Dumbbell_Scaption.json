@@ -20,5 +20,24 @@
     "Dumbbell_Scaption/0.jpg",
     "Dumbbell_Scaption/1.jpg"
   ],
-  "id": "Dumbbell_Scaption"
+  "id": "Dumbbell_Scaption",
+  "translations": {
+    "it": {
+      "name": "Scaption con manubri",
+      "instructions": [
+        "Questo esercizio correttivo rinforza i muscoli che stabilizzano la scapola. Tieni un peso leggero in ciascuna mano, lasciandole pendere ai lati. I pollici devono essere rivolti verso l'alto.",
+        "Inizia il movimento sollevando le braccia davanti a te, a circa 30 gradi rispetto al centro. Le braccia devono essere completamente estese durante il movimento.",
+        "Continua finché le braccia non sono parallele al terreno, poi riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

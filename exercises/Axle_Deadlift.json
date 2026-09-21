@@ -26,5 +26,24 @@
     "Axle_Deadlift/0.jpg",
     "Axle_Deadlift/1.jpg"
   ],
-  "id": "Axle_Deadlift"
+  "id": "Axle_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco con bilanciere axle",
+      "instructions": [
+        "Avvicinati al bilanciere in modo che sia centrato sopra i piedi. I piedi devono essere circa alla larghezza delle anche. Piega le anche per afferrare il bilanciere alla larghezza delle spalle, lasciando che le scapole si protraggano. Di norma si utilizza una presa mista.",
+        "Una volta sistemati piedi e presa, fai un respiro profondo, poi abbassa le anche e fletti le ginocchia finché gli stinchi non toccano il bilanciere. Guarda avanti con la testa, mantieni il petto in alto e la schiena inarcata, e inizia a spingere con i talloni per sollevare il peso.",
+        "Dopo che il bilanciere supera le ginocchia, tira energicamente il bilanciere indietro, avvicinando le scapole mentre spingi le anche in avanti contro il bilanciere.",
+        "Abbassa il bilanciere piegando le anche e accompagnandolo fino a terra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

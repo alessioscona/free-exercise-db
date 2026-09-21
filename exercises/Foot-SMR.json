@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "This exercise stretches the fascia of the muscles in the feet. Start off seated with your shoes removed. Using a foot roller or a similar object, such as a small section of pvc pipe, place your foot against the roller across the arch of your foot. This will be your starting position.",
     "Press down firmly, rolling across the arch of your foot. Hold for 10-30 seconds, and then switch feet."
@@ -19,5 +17,22 @@
     "Foot-SMR/0.jpg",
     "Foot-SMR/1.jpg"
   ],
-  "id": "Foot-SMR"
+  "id": "Foot-SMR",
+  "translations": {
+    "it": {
+      "name": "SMR del piede",
+      "instructions": [
+        "Questo esercizio allunga la fascia dei muscoli del piede. Inizia seduto senza scarpe. Usando un rullo per piedi o un oggetto simile, come un piccolo pezzo di tubo in PVC, appoggia il piede contro il rullo lungo l'arco plantare. Questa sarà la tua posizione di partenza.",
+        "Premi con decisione, facendo rotolare il rullo lungo l'arco del piede. Mantieni per 10-30 secondi, poi cambia piede."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "piede",
+      "mobilita",
+      "allungamento"
+    ]
+  }
 }

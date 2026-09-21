@@ -22,5 +22,25 @@
     "Suspended_Push-Up/0.jpg",
     "Suspended_Push-Up/1.jpg"
   ],
-  "id": "Suspended_Push-Up"
+  "id": "Suspended_Push-Up",
+  "translations": {
+    "it": {
+      "name": "Piegamenti sospesi",
+      "instructions": [
+        "Fissa saldamente le cinghie di sospensione alla parte superiore di un rack o a un altro oggetto.",
+        "Inclinando il corpo verso le cinghie, afferra una maniglia in ciascuna mano e portati in una posizione di plank per push-up. Dovresti essere il più possibile parallelo al suolo con le braccia completamente estese, mantenendo una buona postura.",
+        "Mantenendo il busto dritto e rigido, scendi lentamente permettendo ai gomiti di flettersi.",
+        "Continua finché i gomiti superano i 90 gradi, facendo una pausa prima di estendere e riportare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "core",
+      "catena-cinetica"
+    ]
+  }
 }

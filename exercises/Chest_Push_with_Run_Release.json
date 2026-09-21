@@ -22,5 +22,23 @@
     "Chest_Push_with_Run_Release/0.jpg",
     "Chest_Push_with_Run_Release/1.jpg"
   ],
-  "id": "Chest_Push_with_Run_Release"
+  "id": "Chest_Push_with_Run_Release",
+  "translations": {
+    "it": {
+      "name": "Spinta pettorali con rilascio in corsa",
+      "instructions": [
+        "Inizia in una posizione atletica con le ginocchia piegate, le anche indietro e la schiena dritta. Tieni la palla medica vicino alle gambe. Questa sarà la tua posizione di partenza.",
+        "Mentre fai il primo passo, porta la palla medica al petto.",
+        "Mentre fai il secondo passo, spingi la palla in avanti in modo esplosivo, scattando immediatamente per 10 iarde dopo il rilascio. Se sei davvero veloce, puoi riprendere il tuo stesso passaggio!"
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

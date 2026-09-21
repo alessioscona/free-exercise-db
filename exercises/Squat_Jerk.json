@@ -24,5 +24,24 @@
     "Squat_Jerk/0.jpg",
     "Squat_Jerk/1.jpg"
   ],
-  "id": "Squat_Jerk"
+  "id": "Squat_Jerk",
+  "translations": {
+    "it": {
+      "name": "Squat Jerk",
+      "instructions": [
+        "In piedi con il bilanciere appoggiato sulla parte anteriore delle spalle, inizia con il dip. Con i piedi direttamente sotto le anche, fletti le ginocchia senza spostare le anche indietro. Scendi solo leggermente e inverti la direzione con la massima potenza. Spingi attraverso i talloni creando quanta più velocità e forza possibile e assicurati di spostare la testa fuori dalla traiettoria quando il bilanciere lascia le spalle.",
+        "In questo momento, mentre i piedi lasciano il pavimento, i piedi devono essere posizionati nella posizione di ricezione il più rapidamente possibile. Nel breve istante in cui i piedi non spingono attivamente contro la piattaforma, lo sforzo dell'atleta di spingere il bilanciere verso l'alto li spingerà verso il basso. I piedi devono muoversi con forza appena fuori dalle anche, ruotati verso l'esterno quanto necessario. Ricevi il bilanciere con il corpo in accosciata completa e le braccia completamente estese sopra la testa.",
+        "Mantenendo il bilanciere allineato sopra la parte anteriore dei talloni, con testa e petto in alto, spingi attraverso i talloni dei piedi per passare alla posizione eretta. Riporta con cautela il peso a terra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "spalla",
+      "forza"
+    ]
+  }
 }

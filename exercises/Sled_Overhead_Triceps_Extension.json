@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Attach dual handles to a sled using a chain or rope. Load the sled to an appropriate load.",
     "Facing away from the sled, step away until there is tension in the line. Raise your hands above your head, keeping them together, palms facing each other. Your elbows should be pointed upward with the elbows flexed. This will be your starting position.",
@@ -21,5 +19,24 @@
     "Sled_Overhead_Triceps_Extension/0.jpg",
     "Sled_Overhead_Triceps_Extension/1.jpg"
   ],
-  "id": "Sled_Overhead_Triceps_Extension"
+  "id": "Sled_Overhead_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti sopra la testa con slitta",
+      "instructions": [
+        "Fissa due maniglie a una slitta usando una catena o una corda. Carica la slitta con un carico adeguato.",
+        "Voltando le spalle alla slitta, allontanati finché la corda non è in tensione. Solleva le mani sopra la testa, tenendole unite, con i palmi rivolti l'uno verso l'altro. I gomiti devono essere rivolti verso l'alto e flessi. Questa sarà la tua posizione di partenza.",
+        "Estendi il gomito per raddrizzare il braccio. Assicurati che il braccio superiore rimanga in posizione per isolare i tricipiti.",
+        "A completa estensione, fai un passo avanti per tendere la corda. Puoi tenere i piedi sfalsati per maggiore stabilità."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -21,5 +21,24 @@
     "Glute_Kickback/0.jpg",
     "Glute_Kickback/1.jpg"
   ],
-  "id": "Glute_Kickback"
+  "id": "Glute_Kickback",
+  "translations": {
+    "it": {
+      "name": "Calcio Indietro per i Glutei",
+      "instructions": [
+        "Inginocchiati sul pavimento o su un tappetino e piegati in avanti dalla vita con le braccia estese davanti a te (perpendicolari al busto) per assumere una posizione di push-up in ginocchio, ma con le braccia alla larghezza delle spalle. La testa deve guardare in avanti e la piega delle ginocchia deve creare un angolo di 90 gradi tra femorali e polpacci. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, solleva la gamba destra finché i femorali sono in linea con la schiena, mantenendo la piega a 90 gradi. Contrai i glutei per tutto il movimento e mantieni la contrazione in alto per un secondo. Suggerimento: al termine del movimento la coscia deve essere parallela al pavimento mentre il polpaccio deve esservi perpendicolare.",
+        "Torna alla posizione iniziale inspirando e ora ripeti con la gamba sinistra.",
+        "Continua ad alternare le gambe finché non hai eseguito tutte le ripetizioni consigliate."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

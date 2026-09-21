@@ -19,5 +19,23 @@
     "Pyramid/0.jpg",
     "Pyramid/1.jpg"
   ],
-  "id": "Pyramid"
+  "id": "Pyramid",
+  "translations": {
+    "it": {
+      "name": "Piramide",
+      "instructions": [
+        "Inizia facendo rotolare il busto in avanti sulla fitball, in modo che le anche si appoggino sopra la palla e diventino il punto più alto del corpo.",
+        "Appoggia mani e piedi al pavimento. Le braccia e le gambe possono essere leggermente piegate o distese, a seconda della dimensione della palla, della tua flessibilità e della lunghezza degli arti. Questo aiuta anche a sviluppare forza di stabilizzazione nel busto e nelle spalle."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "schiena",
+      "lombare",
+      "stabilizzazione"
+    ]
+  }
 }

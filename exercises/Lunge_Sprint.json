@@ -23,5 +23,24 @@
     "Lunge_Sprint/0.jpg",
     "Lunge_Sprint/1.jpg"
   ],
-  "id": "Lunge_Sprint"
+  "id": "Lunge_Sprint",
+  "translations": {
+    "it": {
+      "name": "Affondo sprint",
+      "instructions": [
+        "Regola la barra di una macchina Smith a un'altezza adeguata. Posizionati sotto la barra, appoggiandola sulla parte posteriore delle spalle. Sgancia la barra, poi dividi i piedi, portando un piede avanti e uno indietro. Questa sarà la tua posizione di partenza.",
+        "Abbassa il ginocchio posteriore quasi fino al terreno, flettendo le ginocchia e abbassando le anche.",
+        "Nel punto più basso della discesa, inverti immediatamente il movimento. Spingi in modo esplosivo con il tallone del piede anteriore con una leggera pressione del piede posteriore. Salta e inverti la posizione delle gambe.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza"
+    ]
+  }
 }

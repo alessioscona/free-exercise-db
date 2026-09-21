@@ -21,5 +21,23 @@
     "Bicycling_Stationary/0.jpg",
     "Bicycling_Stationary/1.jpg"
   ],
-  "id": "Bicycling_Stationary"
+  "id": "Bicycling_Stationary",
+  "translations": {
+    "it": {
+      "name": "Ciclismo su cyclette",
+      "instructions": [
+        "Per iniziare, siediti sulla cyclette e regola il sellino alla tua altezza.",
+        "Seleziona l'opzione desiderata dal menu. Potresti dover iniziare a pedalare per accenderla. Puoi usare l'impostazione manuale oppure selezionare un programma da utilizzare. In genere puoi inserire la tua età e il tuo peso per stimare la quantità di calorie bruciate durante l'esercizio. Il livello di resistenza può essere modificato durante tutto l'allenamento. Le maniglie possono essere usate per monitorare la frequenza cardiaca e aiutarti a mantenere un'intensità adeguata."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "mobilita",
+      "controllo-motorio",
+      "bassa-intensita"
+    ]
+  }
 }

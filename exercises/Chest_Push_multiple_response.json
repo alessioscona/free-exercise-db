@@ -23,5 +23,24 @@
     "Chest_Push_multiple_response/0.jpg",
     "Chest_Push_multiple_response/1.jpg"
   ],
-  "id": "Chest_Push_multiple_response"
+  "id": "Chest_Push_multiple_response",
+  "translations": {
+    "it": {
+      "name": "Spinta pettorali (risposta multipla)",
+      "instructions": [
+        "Inizia in posizione in ginocchio rivolto verso un muro o utilizza un partner. Tieni la palla con entrambe le mani ben stretta al petto.",
+        "Esegui il passaggio esplodendo in avanti e verso l'esterno con le anche mentre spingi la palla con la massima forza possibile.",
+        "Completa il movimento cadendo in avanti e attutendo la caduta con le mani.",
+        "Torna immediatamente in posizione eretta. Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -23,5 +23,23 @@
     "Otis-Up/0.jpg",
     "Otis-Up/1.jpg"
   ],
-  "id": "Otis-Up"
+  "id": "Otis-Up",
+  "translations": {
+    "it": {
+      "name": "Otis-Up",
+      "instructions": [
+        "Fissa i piedi e sdraiati sulla schiena sul pavimento. Le ginocchia devono essere piegate. Tieni un peso con entrambe le mani al petto. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento flettendo le anche e la colonna per sollevare il busto da terra.",
+        "Mentre sali, spingi il peso verso l'alto in modo che sia sopra la testa al culmine del movimento.",
+        "Riporta il peso al petto invertendo il movimento del sit-up, assicurandoti di non scendere completamente fino al pavimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza"
+    ]
+  }
 }

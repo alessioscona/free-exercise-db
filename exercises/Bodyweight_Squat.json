@@ -21,5 +21,24 @@
     "Bodyweight_Squat/0.jpg",
     "Bodyweight_Squat/1.jpg"
   ],
-  "id": "Bodyweight_Squat"
+  "id": "Bodyweight_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat a corpo libero",
+      "instructions": [
+        "Stai in piedi con i piedi alla larghezza delle spalle. Puoi mettere le mani dietro la testa. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento flettendo le ginocchia e le anche, portando indietro il bacino.",
+        "Continua fino alla massima profondità se sei in grado, poi inverti rapidamente il movimento fino a tornare alla posizione di partenza. Mentre scendi, mantieni la testa e il petto alti e spingi le ginocchia verso l'esterno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

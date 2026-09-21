@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "quadriceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie face down on the floor, with a rope, belt, or band looped around one foot.",
     "Flex the knee and extend the hip of the leg to be stretched, using both hands to pull on the belt. Your knee and your hip should come off of the floor, creating tension in the hip flexors and quadriceps. Hold the stretch for 10-20 seconds, and repeat on the other leg."
@@ -19,5 +17,23 @@
     "Intermediate_Hip_Flexor_and_Quad_Stretch/0.jpg",
     "Intermediate_Hip_Flexor_and_Quad_Stretch/1.jpg"
   ],
-  "id": "Intermediate_Hip_Flexor_and_Quad_Stretch"
+  "id": "Intermediate_Hip_Flexor_and_Quad_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento intermedio dei flessori dell'anca e dei quadricipiti",
+      "instructions": [
+        "Sdraiati prono sul pavimento, con una corda, una cintura o un elastico fatto passare attorno a un piede.",
+        "Fletti il ginocchio ed estendi l'anca della gamba da allungare, usando entrambe le mani per tirare la cintura. Il ginocchio e l'anca devono sollevarsi dal pavimento, creando tensione nei flessori dell'anca e nei quadricipiti. Mantieni l'allungamento per 10-20 secondi e ripeti sull'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "mobilita",
+      "bassa-intensita"
+    ]
+  }
 }

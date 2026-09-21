@@ -21,5 +21,23 @@
     "Straight_Raises_on_Incline_Bench/0.jpg",
     "Straight_Raises_on_Incline_Bench/1.jpg"
   ],
-  "id": "Straight_Raises_on_Incline_Bench"
+  "id": "Straight_Raises_on_Incline_Bench",
+  "translations": {
+    "it": {
+      "name": "Sollevamenti a braccia distese su panca inclinata",
+      "instructions": [
+        "Posiziona un bilanciere a terra dietro la testa di una panca inclinata.",
+        "Sdraiati sulla panca a faccia in giù. Con una presa prona, solleva il bilanciere da terra mantenendo le braccia distese. Lascia che la barra penda dritta verso il basso. Questa sarà la tua posizione di partenza.",
+        "Per iniziare, solleva il bilanciere davanti alla testa mantenendo le braccia estese.",
+        "Riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

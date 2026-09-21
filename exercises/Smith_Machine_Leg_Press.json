@@ -22,5 +22,24 @@
     "Smith_Machine_Leg_Press/0.jpg",
     "Smith_Machine_Leg_Press/1.jpg"
   ],
-  "id": "Smith_Machine_Leg_Press"
+  "id": "Smith_Machine_Leg_Press",
+  "translations": {
+    "it": {
+      "name": "Pressa per le gambe alla Smith Machine",
+      "instructions": [
+        "Posiziona il bilanciere della Smith Machine a un paio di piedi da terra. Assicurati che sia appoggiato sui fermi di sicurezza. Dopo aver caricato il bilanciere con un peso adeguato, sdraiati sotto il bilanciere. Metti la parte centrale dei piedi sul bilanciere, portando le ginocchia al petto. Questa sarà la posizione di partenza.",
+        "Inizia il movimento spingendo con i piedi per muovere il bilanciere verso l'alto, estendendo anche e ginocchia. Non bloccare le ginocchia.",
+        "Nel punto più alto del movimento, fai una breve pausa prima di tornare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

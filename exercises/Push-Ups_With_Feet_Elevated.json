@@ -23,5 +23,26 @@
     "Push-Ups_With_Feet_Elevated/0.jpg",
     "Push-Ups_With_Feet_Elevated/1.jpg"
   ],
-  "id": "Push-Ups_With_Feet_Elevated"
+  "id": "Push-Ups_With_Feet_Elevated",
+  "translations": {
+    "it": {
+      "name": "Piegamenti a terra con piedi rialzati",
+      "instructions": [
+        "Sdraiati a terra prono e posiziona le mani a circa 90 cm di distanza l'una dall'altra sostenendo il busto sollevato alla distanza delle braccia.",
+        "Appoggia le punte dei piedi sopra una panca piatta. Questo permetterà al corpo di essere sollevato. Nota: maggiore è l'elevazione della panca piatta, maggiore è la resistenza dell'esercizio.",
+        "Abbassati finché il petto non sfiora quasi il pavimento mentre inspiri.",
+        "Usando i muscoli pettorali, spingi la parte superiore del corpo verso la posizione di partenza e contrai il petto. Espira mentre esegui questo passaggio.",
+        "Dopo una pausa di un secondo nella posizione di contrazione, ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "core",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

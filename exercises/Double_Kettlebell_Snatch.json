@@ -22,5 +22,23 @@
     "Double_Kettlebell_Snatch/0.jpg",
     "Double_Kettlebell_Snatch/1.jpg"
   ],
-  "id": "Double_Kettlebell_Snatch"
+  "id": "Double_Kettlebell_Snatch",
+  "translations": {
+    "it": {
+      "name": "Snatch con due kettlebell",
+      "instructions": [
+        "Posiziona due kettlebell dietro i piedi. Piega le ginocchia e porta indietro il bacino per raccogliere le kettlebell.",
+        "Oscilla con forza le kettlebell tra le gambe e inverti la direzione.",
+        "Spingi con le anche e blocca le kettlebell sopra la testa in un unico movimento continuo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

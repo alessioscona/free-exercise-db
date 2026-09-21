@@ -25,5 +25,23 @@
     "One-Arm_Kettlebell_Snatch/0.jpg",
     "One-Arm_Kettlebell_Snatch/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Snatch"
+  "id": "One-Arm_Kettlebell_Snatch",
+  "translations": {
+    "it": {
+      "name": "Snatch a un braccio con kettlebell",
+      "instructions": [
+        "Posiziona un kettlebell tra i piedi. Piega le ginocchia e spingi il sedere indietro per assumere la corretta posizione di partenza.",
+        "Guarda dritto davanti a te e fai oscillare il kettlebell indietro tra le gambe.",
+        "Inverti immediatamente la direzione e spingi con anche e ginocchia, accelerando il kettlebell verso l'alto. Mentre il kettlebell sale verso la spalla, ruota la mano e spingi dritto verso l'alto, usando lo slancio per ricevere il peso bloccato sopra la testa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

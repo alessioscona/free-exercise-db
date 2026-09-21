@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "chest"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit on the machine with your back flat on the pad.",
     "Take hold of the handles. Tip: Your upper arms should be positioned parallel to the floor; adjust the machine accordingly. This will be your starting position.",
@@ -22,5 +20,24 @@
     "Butterfly/0.jpg",
     "Butterfly/1.jpg"
   ],
-  "id": "Butterfly"
+  "id": "Butterfly",
+  "translations": {
+    "it": {
+      "name": "Croci alla macchina (Butterfly)",
+      "instructions": [
+        "Siediti sulla macchina con la schiena appoggiata piatta allo schienale.",
+        "Afferra le maniglie. Suggerimento: le braccia devono essere posizionate parallele al pavimento; regola la macchina di conseguenza. Questa sarà la posizione di partenza.",
+        "Spingi lentamente le maniglie una verso l'altra contraendo i pettorali al centro. Espira durante questa parte del movimento e mantieni la contrazione per un secondo.",
+        "Torna lentamente alla posizione di partenza mentre inspiri, fino a sentire i pettorali completamente allungati.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

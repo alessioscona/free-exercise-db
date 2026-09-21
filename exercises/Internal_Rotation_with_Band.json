@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Choke the band around a post. The band should be at the same height as your elbow. Stand with your right side to the band a couple of feet away.",
     "Grasp the end of the band with your right hand, and keep your elbow pressed firmly to your side. We recommend you hold a pad or foam roll in place with your elbow to keep it firmly in position.",
@@ -22,5 +20,26 @@
     "Internal_Rotation_with_Band/0.jpg",
     "Internal_Rotation_with_Band/1.jpg"
   ],
-  "id": "Internal_Rotation_with_Band"
+  "id": "Internal_Rotation_with_Band",
+  "translations": {
+    "it": {
+      "name": "Rotazione interna con elastico",
+      "instructions": [
+        "Fissa l'elastico attorno a un palo. L'elastico deve trovarsi alla stessa altezza del gomito. Posizionati in piedi con il fianco destro verso l'elastico a una distanza di circa mezzo metro.",
+        "Afferra l'estremità dell'elastico con la mano destra e mantieni il gomito ben premuto contro il fianco. Si consiglia di tenere un cuscinetto o un foam roller in posizione con il gomito per mantenerlo saldamente in sede.",
+        "Con il braccio in posizione, il gomito deve essere flesso a 90 gradi con la mano lontana dal busto. Questa sarà la tua posizione di partenza.",
+        "Esegui il movimento ruotando il braccio con un movimento di rotazione interna, mantenendo il gomito in posizione.",
+        "Continua il più possibile, fai una pausa, poi riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "forza",
+      "riabilitazione-post-operatoria"
+    ]
+  }
 }

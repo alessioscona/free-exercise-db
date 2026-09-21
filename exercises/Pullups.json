@@ -23,5 +23,25 @@
     "Pullups/0.jpg",
     "Pullups/1.jpg"
   ],
-  "id": "Pullups"
+  "id": "Pullups",
+  "translations": {
+    "it": {
+      "name": "Trazioni alla sbarra",
+      "instructions": [
+        "Afferra la sbarra per trazioni con i palmi rivolti in avanti usando la presa prescritta. Nota sulle prese: per una presa ampia, le mani devono essere distanziate a una distanza maggiore della larghezza delle spalle. Per una presa media, le mani devono essere distanziate a una distanza pari alla larghezza delle spalle e per una presa stretta a una distanza inferiore alla larghezza delle spalle.",
+        "Con entrambe le braccia distese davanti a te mentre tieni la sbarra alla larghezza di presa scelta, porta il busto indietro di circa 30 gradi creando una curvatura nella zona lombare e sporgendo il petto in fuori. Questa è la tua posizione di partenza.",
+        "Tira il busto verso l'alto finché la sbarra non tocca la parte superiore del petto, portando le spalle e le braccia verso il basso e indietro. Espira mentre esegui questa parte del movimento. Suggerimento: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione. Il busto superiore deve rimanere fermo mentre si sposta nello spazio e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro se non tenere la sbarra.",
+        "Dopo un secondo nella posizione di contrazione, inizia a inspirare e abbassa lentamente il busto tornando alla posizione di partenza, quando le braccia sono completamente distese e i dorsali sono completamente allungati.",
+        "Ripeti questo movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

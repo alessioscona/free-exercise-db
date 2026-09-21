@@ -20,5 +20,23 @@
     "Hug_Knees_To_Chest/0.jpg",
     "Hug_Knees_To_Chest/1.jpg"
   ],
-  "id": "Hug_Knees_To_Chest"
+  "id": "Hug_Knees_To_Chest",
+  "translations": {
+    "it": {
+      "name": "Ginocchia al petto",
+      "instructions": [
+        "Sdraiati supino e porta entrambe le ginocchia al petto.",
+        "Passa le braccia sotto le ginocchia, non sopra (così facendo eserciteresti troppa pressione sulle articolazioni del ginocchio).",
+        "Tira lentamente le ginocchia verso le spalle. Questo allunga anche i muscoli dei glutei."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "allungamento",
+      "schiena"
+    ]
+  }
 }

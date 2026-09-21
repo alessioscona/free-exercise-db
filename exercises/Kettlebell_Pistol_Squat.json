@@ -24,5 +24,25 @@
     "Kettlebell_Pistol_Squat/0.jpg",
     "Kettlebell_Pistol_Squat/1.jpg"
   ],
-  "id": "Kettlebell_Pistol_Squat"
+  "id": "Kettlebell_Pistol_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat pistol con kettlebell",
+      "instructions": [
+        "Solleva un kettlebell con due mani e tienilo per le corna. Solleva una gamba da terra ed esegui lo squat sull'altra.",
+        "Accovacciati flettendo il ginocchio e portando indietro le anche, mantenendo il kettlebell sollevato davanti a te.",
+        "Mantieni la posizione bassa per un secondo, poi inverti il movimento spingendo attraverso il tallone e mantenendo testa e petto sollevati.",
+        "Abbassati di nuovo e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "equilibrio"
+    ]
+  }
 }

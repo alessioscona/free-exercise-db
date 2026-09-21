@@ -21,5 +21,24 @@
     "Standing_Palms-In_Dumbbell_Press/0.jpg",
     "Standing_Palms-In_Dumbbell_Press/1.jpg"
   ],
-  "id": "Standing_Palms-In_Dumbbell_Press"
+  "id": "Standing_Palms-In_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Press in piedi con manubri a presa neutra",
+      "instructions": [
+        "Inizia con un manubrio in ciascuna mano e le braccia completamente estese di lato con presa neutra. I piedi devono essere alla larghezza delle spalle. Ora solleva lentamente i manubri fino a creare un angolo di 90 gradi con le braccia. Nota: gli avambracci devono essere perpendicolari al pavimento. Questa è la posizione di partenza.",
+        "Mantieni la presa neutra per tutta la durata dell'esercizio. Solleva lentamente i manubri fino a estendere completamente le braccia.",
+        "Inspirando, abbassa i pesi fino a quando le braccia si trovano di nuovo a un angolo di 90 gradi.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

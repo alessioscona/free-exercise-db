@@ -19,5 +19,23 @@
     "Rhomboids-SMR/0.jpg",
     "Rhomboids-SMR/1.jpg"
   ],
-  "id": "Rhomboids-SMR"
+  "id": "Rhomboids-SMR",
+  "translations": {
+    "it": {
+      "name": "SMR dei romboidi",
+      "instructions": [
+        "Sdraiati supino con la schiena sul pavimento. Posiziona un foam roller sotto la parte superiore della schiena e incrocia le braccia davanti a te, protraendo le spalle. Questa sarà la tua posizione di partenza.",
+        "Solleva i fianchi da terra, caricando il peso sul foam roller. Sposta il peso su un lato alla volta, rotolando sulla parte centrale e superiore della schiena. Fermati sui punti di tensione per 10-30 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "mobilita",
+      "allungamento",
+      "postura"
+    ]
+  }
 }

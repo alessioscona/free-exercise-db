@@ -20,5 +20,23 @@
     "Kettlebell_Figure_8/0.jpg",
     "Kettlebell_Figure_8/1.jpg"
   ],
-  "id": "Kettlebell_Figure_8"
+  "id": "Kettlebell_Figure_8",
+  "translations": {
+    "it": {
+      "name": "Figura 8 con kettlebell",
+      "instructions": [
+        "Posiziona un kettlebell tra le gambe e assumi una posizione più ampia della larghezza delle spalle. Piega il busto in avanti spingendo il sedere indietro e mantenendo la schiena piatta.",
+        "Raccogli un kettlebell e passalo all'altra mano tra le gambe. La mano che riceve deve raggiungere da dietro le gambe. Procedi avanti e indietro per diverse ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "anca",
+      "mobilita",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -29,5 +29,26 @@
     "Reverse_Band_Sumo_Deadlift/0.jpg",
     "Reverse_Band_Sumo_Deadlift/1.jpg"
   ],
-  "id": "Reverse_Band_Sumo_Deadlift"
+  "id": "Reverse_Band_Sumo_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco sumo con banda inversa",
+      "instructions": [
+        "Inizia con un bilanciere caricato sul pavimento all'interno di un power rack. Fissa gli elastici alla parte superiore del rack, usando pioli o la struttura stessa. Fissa l'altra estremità al bilanciere.",
+        "Avvicinati al bilanciere in modo che il bilanciere intersechi la metà dei piedi. I piedi devono essere posizionati molto larghi, vicino ai collari. Piega le anche per afferrare il bilanciere. Le braccia devono essere direttamente sotto le spalle, all'interno delle gambe, e puoi usare una presa prona, una presa mista o una presa a gancio. Rilascia le spalle, il che di fatto allunga le braccia.",
+        "Fai un respiro, poi abbassa le anche, guardando in avanti con la testa e il petto in alto. Spingi attraverso il pavimento, allargando i piedi, con il peso sulla metà posteriore dei piedi. Estendi attraverso anche e ginocchia.",
+        "Quando il bilanciere supera le ginocchia, inclinati indietro e spingi le anche verso il bilanciere, avvicinando le scapole.",
+        "Riporta il peso a terra piegando le anche e controllando il peso durante la discesa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "schiena",
+      "lombare",
+      "forza"
+    ]
+  }
 }

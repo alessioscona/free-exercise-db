@@ -26,5 +26,25 @@
     "Circus_Bell/0.jpg",
     "Circus_Bell/1.jpg"
   ],
-  "id": "Circus_Bell"
+  "id": "Circus_Bell",
+  "translations": {
+    "it": {
+      "name": "Circus bell",
+      "instructions": [
+        "Il circus bell è un manubrio sovradimensionato con una maniglia spessa. Inizia con il manubrio tra i piedi e afferra la maniglia con entrambe le mani.",
+        "Esegui il clean del manubrio estendendo anca e ginocchia per portare l'attrezzo sulla spalla desiderata, rilasciando la presa con la mano in eccesso.",
+        "Assicurati di portare una delle teste del manubrio dietro la spalla per evitare di perdere l'equilibrio. Per sollevarlo sopra la testa, scendi flettendo le ginocchia e poi spingi verso l'alto mentre estendi il manubrio sopra la testa, inclinandoti leggermente dalla parte opposta.",
+        "Guida con cautela il manubrio di nuovo verso il pavimento, mantenendolo sotto controllo il più possibile. È preferibile eseguire questo esercizio su un tappetino di gomma spesso per evitare danni al pavimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "spalla",
+      "stabilizzazione",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -25,5 +25,24 @@
     "Hurdle_Hops/0.jpg",
     "Hurdle_Hops/1.jpg"
   ],
-  "id": "Hurdle_Hops"
+  "id": "Hurdle_Hops",
+  "translations": {
+    "it": {
+      "name": "Salti sugli ostacoli",
+      "instructions": [
+        "Prepara una fila di ostacoli o altre piccole barriere, disponendoli a una certa distanza l'uno dall'altro.",
+        "Posizionati davanti al primo ostacolo con i piedi alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Inizia saltando con entrambi i piedi oltre il primo ostacolo, oscillando entrambe le braccia durante il salto.",
+        "Assorbi l'impatto dell'atterraggio piegando le ginocchia e riparti dal primo balzo saltando oltre l'ostacolo successivo. Continua finché non hai superato tutti gli ostacoli."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "ginocchio"
+    ]
+  }
 }

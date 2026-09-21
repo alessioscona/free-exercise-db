@@ -20,5 +20,23 @@
     "One-Arm_Kettlebell_Floor_Press/0.jpg",
     "One-Arm_Kettlebell_Floor_Press/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Floor_Press"
+  "id": "One-Arm_Kettlebell_Floor_Press",
+  "translations": {
+    "it": {
+      "name": "Floor press con kettlebell a un braccio",
+      "instructions": [
+        "Sdraiati a terra tenendo un kettlebell con una mano, con il braccio superiore appoggiato al pavimento. Il palmo deve essere rivolto verso l'interno.",
+        "Spingi il kettlebell dritto verso il soffitto, ruotando il polso.",
+        "Abbassa il kettlebell tornando alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

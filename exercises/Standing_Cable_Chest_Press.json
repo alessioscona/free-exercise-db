@@ -22,5 +22,25 @@
     "Standing_Cable_Chest_Press/0.jpg",
     "Standing_Cable_Chest_Press/1.jpg"
   ],
-  "id": "Standing_Cable_Chest_Press"
+  "id": "Standing_Cable_Chest_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni per i pettorali in piedi ai cavi",
+      "instructions": [
+        "Posiziona due pulegge all'altezza del petto e seleziona un peso appropriato. Mettiti in piedi a uno o due piedi davanti ai cavi, tenendone uno in ciascuna mano. Puoi sfalsare la posizione dei piedi per una migliore stabilità.",
+        "Posiziona le braccia superiori a un angolo di 90 gradi con le scapole unite. Questa sarà la tua posizione di partenza.",
+        "Mantenendo fermo il resto del corpo, estendi i gomiti per spingere le maniglie in avanti, avvicinandole davanti a te.",
+        "Fai una pausa al culmine del movimento e riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "core",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -21,5 +21,22 @@
     "Frog_Hops/0.jpg",
     "Frog_Hops/1.jpg"
   ],
-  "id": "Frog_Hops"
+  "id": "Frog_Hops",
+  "translations": {
+    "it": {
+      "name": "Salti della Rana",
+      "instructions": [
+        "Stai in piedi con le mani dietro la testa e scendi in squat mantenendo il busto eretto e la testa alta. Questa sarà la tua posizione di partenza.",
+        "Salta in avanti di diversi passi, evitando di saltare inutilmente in alto. Quando i piedi toccano il terreno, assorbi l'impatto con le gambe e salta di nuovo. Ripeti questa azione 5-10 volte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "caviglia",
+      "equilibrio"
+    ]
+  }
 }

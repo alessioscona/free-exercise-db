@@ -21,5 +21,25 @@
     "Hip_Extension_with_Bands/0.jpg",
     "Hip_Extension_with_Bands/1.jpg"
   ],
-  "id": "Hip_Extension_with_Bands"
+  "id": "Hip_Extension_with_Bands",
+  "translations": {
+    "it": {
+      "name": "Estensione dell'anca con elastici",
+      "instructions": [
+        "Fissa un'estremità dell'elastico alla parte bassa di un palo e l'altra a una caviglia.",
+        "Rivolto verso il punto di ancoraggio dell'elastico, tieniti al palo per stabilizzarti.",
+        "Mantenendo la testa e il petto sollevati, porta indietro la gamba in resistenza il più possibile mantenendo il ginocchio disteso.",
+        "Riporta la gamba alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione",
+      "carico-progressivo"
+    ]
+  }
 }

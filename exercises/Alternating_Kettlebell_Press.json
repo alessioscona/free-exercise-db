@@ -20,5 +20,23 @@
     "Alternating_Kettlebell_Press/0.jpg",
     "Alternating_Kettlebell_Press/1.jpg"
   ],
-  "id": "Alternating_Kettlebell_Press"
+  "id": "Alternating_Kettlebell_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione Alternata con Kettlebell",
+      "instructions": [
+        "Esegui la girata di due kettlebell alle spalle. Esegui la girata dei kettlebell alle spalle estendendo gambe e anche mentre tiri i kettlebell verso le spalle. Ruota i polsi durante il movimento.",
+        "Spingi un kettlebell direttamente sopra la testa estendendo il gomito, ruotandolo in modo che il palmo sia rivolto in avanti, mentre mantieni fermo l'altro kettlebell.",
+        "Abbassa il kettlebell spinto alla posizione di partenza e spingi immediatamente con l'altro braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

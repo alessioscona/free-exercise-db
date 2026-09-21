@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Place a bench sideways in front of a high pulley machine.",
     "Hold a straight bar attachment above your head with your hands about 6 inches apart with your palms facing down.",
@@ -24,5 +22,26 @@
     "Kneeling_Cable_Triceps_Extension/0.jpg",
     "Kneeling_Cable_Triceps_Extension/1.jpg"
   ],
-  "id": "Kneeling_Cable_Triceps_Extension"
+  "id": "Kneeling_Cable_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti ai cavi in ginocchio",
+      "instructions": [
+        "Posiziona una panca di traverso davanti a una macchina con carrucola alta.",
+        "Tieni un'impugnatura a barra dritta sopra la testa con le mani a circa quindici centimetri di distanza e i palmi rivolti verso il basso.",
+        "Voltati dando le spalle alla macchina e inginocchiati.",
+        "Appoggia la testa e la parte posteriore delle braccia sulla panca. I gomiti devono essere piegati con gli avambracci rivolti verso la carrucola alta. Questa sarà la tua posizione di partenza.",
+        "Mantenendo sempre le braccia vicine alla testa con i gomiti stretti, spingi la barra con un movimento semicircolare fino a bloccare i gomiti e portare le braccia parallele al pavimento. Contrai energicamente i tricipiti e mantieni questa posizione per un secondo. Espira durante l'esecuzione di questo movimento.",
+        "Riporta lentamente alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

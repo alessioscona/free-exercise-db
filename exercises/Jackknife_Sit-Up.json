@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie flat on the floor (or exercise mat) on your back with your arms extended straight back behind your head and your legs extended also. This will be your starting position.",
     "As you exhale, bend at the waist while simultaneously raising your legs and arms to meet in a jackknife position. Tip: The legs should be extended and lifted at approximately a 35-45 degree angle from the floor and the arms should be extended and parallel to your legs. The upper torso should be off the floor.",
@@ -21,5 +19,23 @@
     "Jackknife_Sit-Up/0.jpg",
     "Jackknife_Sit-Up/1.jpg"
   ],
-  "id": "Jackknife_Sit-Up"
+  "id": "Jackknife_Sit-Up",
+  "translations": {
+    "it": {
+      "name": "Sit-up a coltello",
+      "instructions": [
+        "Sdraiati supino sul pavimento (o su un tappetino) con le braccia estese indietro dietro la testa e le gambe anch'esse estese. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, fletti il busto a livello della vita sollevando contemporaneamente gambe e braccia fino a incontrarsi in una posizione a coltello. Consiglio: le gambe devono essere estese e sollevate a circa 35-45 gradi rispetto al pavimento e le braccia devono essere estese e parallele alle gambe. La parte alta del busto deve essere sollevata dal pavimento.",
+        "Mentre inspiri, abbassa braccia e gambe tornando alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza"
+    ]
+  }
 }

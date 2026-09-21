@@ -19,5 +19,22 @@
     "Crucifix/0.jpg",
     "Crucifix/1.jpg"
   ],
-  "id": "Crucifix"
+  "id": "Crucifix",
+  "translations": {
+    "it": {
+      "name": "Crocifisso",
+      "instructions": [
+        "Nel crocifisso si tengono staticamente dei pesi ai lati per un tempo determinato. Sebbene l'evento possa essere allenato con i manubri, è meglio usare uno dei vari attrezzi impiegati, come asce e martelli, poiché la sensazione è diversa.",
+        "Inizia in piedi e solleva le braccia ai lati tenendo gli attrezzi. Le braccia devono essere parallele al terreno. In gara, giudici o sensori segnalano quando perdi il parallelismo. Mantieni il più a lungo possibile. Di norma i pesi devono essere abbastanza pesanti da portarti al cedimento in 30-60 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "isometria",
+      "forza"
+    ]
+  }
 }

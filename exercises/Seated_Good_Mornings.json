@@ -21,5 +21,24 @@
     "Seated_Good_Mornings/0.jpg",
     "Seated_Good_Mornings/1.jpg"
   ],
-  "id": "Seated_Good_Mornings"
+  "id": "Seated_Good_Mornings",
+  "translations": {
+    "it": {
+      "name": "Good morning da seduto",
+      "instructions": [
+        "Posiziona un box in un power rack. I perni devono essere regolati a un'altezza adeguata. Inizia mettendoti sotto il bilanciere e appoggiandolo sulla parte posteriore delle spalle, non sopra i trapezi. Contrai le scapole tra loro e ruota i gomiti in avanti, cercando di piegare il bilanciere sulle spalle.",
+        "Stacca il bilanciere dal rack, creando un arco ben saldo nella zona lombare. Mantieni la testa rivolta in avanti. Con schiena, spalle e core contratti, spingi ginocchia e glutei verso l'esterno e inizia la discesa. Porta indietro le anche fino a sederti sul box. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il bilanciere saldo, piegati in avanti dalle anche il più possibile. Se imposti i perni all'altezza del parallelo, non solo hai una sicurezza in caso di cedimento, ma sai anche quando fermarti.",
+        "Fermati appena sopra i perni e inverti il movimento fino a riportare il busto in posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "catena-cinetica",
+      "carico-progressivo"
+    ]
+  }
 }

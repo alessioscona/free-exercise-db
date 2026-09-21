@@ -20,5 +20,22 @@
     "Jerk_Dip_Squat/0.jpg",
     "Jerk_Dip_Squat/1.jpg"
   ],
-  "id": "Jerk_Dip_Squat"
+  "id": "Jerk_Dip_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat con dip per lo slancio",
+      "instructions": [
+        "Questo movimento rinforza la fase di dip dello slancio. Inizia con il bilanciere in appoggio nella posizione dello slancio, con le spalle in avanti per creare un appoggio e il bilanciere a leggero contatto con la gola. I piedi devono essere direttamente sotto le anche, con le punte rivolte verso l'esterno in modo confortevole.",
+        "Mantenendo il busto verticale, esegui il dip flettendo le ginocchia, lasciandole avanzare in avanti e senza spostare le anche all'indietro. Il dip non deve essere eccessivo. Riporta il peso alla posizione di partenza spingendo con forza attraverso i piedi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

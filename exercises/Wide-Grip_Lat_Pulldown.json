@@ -25,5 +25,27 @@
     "Wide-Grip_Lat_Pulldown/0.jpg",
     "Wide-Grip_Lat_Pulldown/1.jpg"
   ],
-  "id": "Wide-Grip_Lat_Pulldown"
+  "id": "Wide-Grip_Lat_Pulldown",
+  "translations": {
+    "it": {
+      "name": "Lat machine a presa larga",
+      "instructions": [
+        "Siediti sulla lat machine con una barra larga agganciata alla carrucola superiore. Assicurati di regolare il cuscinetto per le ginocchia della macchina in base alla tua altezza. Questi cuscinetti impediscono che il corpo venga sollevato dalla resistenza applicata alla barra.",
+        "Afferra la barra con i palmi rivolti in avanti usando la presa prescritta. Nota sulle prese: per una presa larga, le mani devono essere distanziate a una distanza superiore alla larghezza delle spalle. Per una presa media, le mani devono essere distanziate a una distanza pari alla larghezza delle spalle, mentre per una presa stretta a una distanza inferiore alla larghezza delle spalle.",
+        "Con entrambe le braccia estese davanti a te che tengono la barra alla larghezza di presa scelta, porta il busto indietro di circa 30 gradi creando una curvatura nella zona lombare e spingendo il petto in fuori. Questa è la posizione di partenza.",
+        "Espirando, porta la barra verso il basso finché non tocca la parte superiore del petto, portando le spalle e le braccia verso il basso e indietro. Consiglio: concentrati sulla contrazione dei muscoli dorsali una volta raggiunta la posizione di massima contrazione. La parte superiore del busto deve rimanere ferma e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro se non quello di tenere la barra; pertanto non cercare di tirare la barra verso il basso usando gli avambracci.",
+        "Dopo un secondo nella posizione di contrazione, contraendo le scapole tra loro, solleva lentamente la barra fino alla posizione di partenza, quando le braccia sono completamente estese e i dorsali completamente allungati. Inspira durante questa fase del movimento.",
+        "Ripeti questo movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "schiena",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

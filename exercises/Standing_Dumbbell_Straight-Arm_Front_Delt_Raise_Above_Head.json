@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Hold the dumbbells in front of your thighs, palms facing your thighs.",
     "Keep your arms straight with a slight bend at the elbows but keep them locked. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/0.jpg",
     "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head/1.jpg"
   ],
-  "id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head"
+  "id": "Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head",
+  "translations": {
+    "it": {
+      "name": "Sollevamento Frontale a Braccia Distese con Manubri Sopra la Testa in Piedi",
+      "instructions": [
+        "Tieni i manubri davanti alle cosce, con i palmi rivolti verso le cosce.",
+        "Mantieni le braccia distese con una leggera flessione dei gomiti, ma bloccati. Questa sarà la tua posizione di partenza.",
+        "Solleva i manubri con un movimento semicircolare fino a distendere le braccia sopra la testa mentre espiri.",
+        "Riporta lentamente alla posizione di partenza seguendo lo stesso percorso mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

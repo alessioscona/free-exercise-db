@@ -23,5 +23,26 @@
     "Side_Laterals_to_Front_Raise/0.jpg",
     "Side_Laterals_to_Front_Raise/1.jpg"
   ],
-  "id": "Side_Laterals_to_Front_Raise"
+  "id": "Side_Laterals_to_Front_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzate laterali e frontali",
+      "instructions": [
+        "In posizione eretta, tieni un paio di manubri ai lati. Questa sarà la tua posizione di partenza.",
+        "Mantenendo i gomiti leggermente flessi, solleva i pesi direttamente davanti a te fino all'altezza delle spalle, evitando oscillazioni o compensi.",
+        "Nel punto più alto dell'esercizio sposta i pesi in avanti, mantenendo le braccia distese.",
+        "Abbassa i pesi con un movimento controllato.",
+        "Alla ripetizione successiva, solleva i pesi davanti a te fino all'altezza delle spalle prima di spostarli lateralmente ai lati.",
+        "Abbassa i pesi fino alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

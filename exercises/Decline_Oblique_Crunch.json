@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Secure your legs at the end of the decline bench and slowly lay down on the bench.",
     "Raise your upper body off the bench until your torso is about 35-45 degrees if measured from the floor.",
@@ -23,5 +21,27 @@
     "Decline_Oblique_Crunch/0.jpg",
     "Decline_Oblique_Crunch/1.jpg"
   ],
-  "id": "Decline_Oblique_Crunch"
+  "id": "Decline_Oblique_Crunch",
+  "translations": {
+    "it": {
+      "name": "Crunch obliquo su panca declinata",
+      "instructions": [
+        "Fissa le gambe all'estremità della panca declinata e sdraiati lentamente sulla panca.",
+        "Solleva la parte superiore del corpo dalla panca finché il busto raggiunge circa 35-45 gradi se misurati dal pavimento.",
+        "Metti una mano accanto alla testa e l'altra sulla coscia. Questa sarà la tua posizione di partenza.",
+        "Solleva lentamente la parte superiore del corpo dalla posizione di partenza ruotando il busto verso sinistra. Continua a sollevarti mentre espiri finché il gomito destro tocca il ginocchio sinistro. Mantieni questa posizione di contrazione per un secondo. Suggerimento: concentrati sul mantenere gli addominali contratti e il movimento lento e controllato.",
+        "Abbassa lentamente il corpo tornando alla posizione di partenza mentre inspiri.",
+        "Dopo aver completato una serie sul lato destro per il numero di ripetizioni consigliato, passa al lato sinistro. Suggerimento: concentrati sul ruotare davvero il busto e sul sentire la contrazione quando sei nella posizione alta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "forza",
+      "bassa-intensita"
+    ]
+  }
 }

@@ -29,5 +29,24 @@
     "Snatch_from_Blocks/0.jpg",
     "Snatch_from_Blocks/1.jpg"
   ],
-  "id": "Snatch_from_Blocks"
+  "id": "Snatch_from_Blocks",
+  "translations": {
+    "it": {
+      "name": "Snatch dai blocchi",
+      "instructions": [
+        "Inizia con un bilanciere carico su box o supporti dell'altezza desiderata. Impugna il bilanciere con una presa ampia. I piedi devono essere direttamente sotto le anche, con le punte rivolte verso l'esterno secondo necessità. Abbassa le anche, con il petto in alto e lo sguardo rivolto in avanti. Le spalle devono essere appena davanti al bilanciere, con i gomiti rivolti verso l'esterno. Questa sarà la posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso la parte anteriore dei talloni, sollevando il bilanciere dai box.",
+        "Passa alla seconda tirata estendendo attraverso anche, ginocchia e caviglie, spingendo il bilanciere verso l'alto il più rapidamente possibile. Il bilanciere deve restare vicino al corpo. Al culmine dell'estensione, solleva le spalle e lascia che i gomiti si flettano lateralmente.",
+        "Mentre sposti i piedi nella posizione di ricezione, tira te stesso con forza sotto il bilanciere mentre lo elevi sopra la testa. I piedi devono spostarsi appena fuori dalle anche, ruotati verso l'esterno secondo necessità. Ricevi il bilanciere con il corpo il più basso possibile e le braccia completamente estese sopra la testa.",
+        "Mantenendo il bilanciere allineato sopra la parte anteriore dei talloni, con testa e petto in alto, spingi attraverso i talloni dei piedi per passare alla posizione eretta. Riporta con cautela il peso sui box."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

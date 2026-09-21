@@ -23,5 +23,25 @@
     "Close-Grip_Barbell_Bench_Press/0.jpg",
     "Close-Grip_Barbell_Bench_Press/1.jpg"
   ],
-  "id": "Close-Grip_Barbell_Bench_Press"
+  "id": "Close-Grip_Barbell_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Panca con bilanciere a presa stretta",
+      "instructions": [
+        "Sdraiati supino su una panca piana. Con una presa stretta (circa alla larghezza delle spalle), solleva il bilanciere dal supporto e tienilo dritto sopra di te con le braccia bloccate. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, scendi lentamente finché non senti il bilanciere sul centro del petto. Consiglio: assicurati che - a differenza di una panca normale - tu mantenga i gomiti vicini al busto in ogni momento per massimizzare il coinvolgimento dei tricipiti.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza mentre espiri e spingi il bilanciere usando i tricipiti. Blocca le braccia nella posizione di contrazione, mantieni per un secondo e poi inizia a scendere di nuovo lentamente. Consiglio: la fase di discesa deve durare almeno il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Al termine, riponi il bilanciere nel supporto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza"
+    ]
+  }
 }

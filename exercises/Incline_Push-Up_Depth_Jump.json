@@ -22,5 +22,24 @@
     "Incline_Push-Up_Depth_Jump/0.jpg",
     "Incline_Push-Up_Depth_Jump/1.jpg"
   ],
-  "id": "Incline_Push-Up_Depth_Jump"
+  "id": "Incline_Push-Up_Depth_Jump",
+  "translations": {
+    "it": {
+      "name": "Piegamenti inclinati con balzo in profondità",
+      "instructions": [
+        "Per questo esercizio ti servono un box alto circa 30 cm e due tappetini spessi o step per aerobica.",
+        "Posiziona gli step appena all'esterno delle spalle e appoggia i piedi sopra il box in modo da trovarti in posizione di piegamento inclinato, con le mani appena all'interno degli step. Questa sarà la tua posizione di partenza.",
+        "Inizia piegando i gomiti per abbassare il corpo, invertendo rapidamente la posizione per spingere il corpo da terra. Mentre ti stacchi da terra, sposta le mani sugli step, piegando i gomiti per assorbire l'impatto.",
+        "Ripeti il movimento per tornare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "forza"
+    ]
+  }
 }

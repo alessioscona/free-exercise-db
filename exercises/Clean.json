@@ -29,5 +29,27 @@
     "Clean/0.jpg",
     "Clean/1.jpg"
   ],
-  "id": "Clean"
+  "id": "Clean",
+  "translations": {
+    "it": {
+      "name": "Girata",
+      "instructions": [
+        "Con un bilanciere sul pavimento vicino agli stinchi, impugna con presa prona (o a gancio) appena fuori dalle gambe. Abbassa le anche con il peso concentrato sui talloni, schiena dritta, testa rivolta in avanti, petto in fuori, con le spalle appena davanti al bilanciere. Questa sarà la tua posizione di partenza.",
+        "",
+        "Inizia la prima tirata spingendo attraverso i talloni, estendendo le ginocchia. L'angolo della schiena dovrebbe rimanere lo stesso, e le braccia dovrebbero rimanere dritte. Muovi il peso con controllo mentre continui fino a sopra le ginocchia.",
+        "Poi viene la seconda tirata, la principale fonte di accelerazione per la girata. Quando il bilanciere si avvicina alla posizione a metà coscia, inizia a estendere attraverso le anche. In un movimento di salto, accelera estendendo anche, ginocchia e caviglie, usando la velocità per muovere il bilanciere verso l'alto. Non dovrebbe esserci bisogno di tirare attivamente con le braccia per accelerare il peso; alla fine della seconda tirata, il corpo dovrebbe essere completamente esteso, leggermente inclinato all'indietro, con le braccia ancora estese.",
+        "Quando si raggiunge la completa estensione, passa alla terza tirata alzando aggressivamente le spalle e flettendo le braccia con i gomiti in alto e verso l'esterno. Al picco dell'estensione, tira aggressivamente te stesso verso il basso, ruotando i gomiti sotto il bilanciere mentre lo fai. Ricevi il bilanciere in una posizione di front squat, la cui profondità dipende dall'altezza del bilanciere alla fine della terza tirata. Il bilanciere dovrebbe essere appoggiato sulle spalle protratte, toccando leggermente la gola con le mani rilassate. Continua a scendere fino alla posizione di squat profondo, che aiuterà nel recupero.",
+        "Recupera immediatamente spingendo attraverso i talloni, mantenendo il busto eretto e i gomiti in alto. Continua finché non ti sei alzato in posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

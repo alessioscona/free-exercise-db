@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Grab a dumbbell and either sit on a military press bench or a utility bench that has a back support on it as you place the dumbbells upright on top of your thighs or stand up straight.",
     "Clean the dumbbell up to bring it to shoulder height and then extend the arm over your head so that the whole arm is perpendicular to the floor and next to your head. The dumbbell should be on top of you. The other hand can be kept fully extended to the side, by the waist, supporting the upper arm that has the dumbbell or grabbing a fixed surface.",
@@ -23,5 +21,26 @@
     "Dumbbell_One-Arm_Triceps_Extension/0.jpg",
     "Dumbbell_One-Arm_Triceps_Extension/1.jpg"
   ],
-  "id": "Dumbbell_One-Arm_Triceps_Extension"
+  "id": "Dumbbell_One-Arm_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti a un braccio con manubrio",
+      "instructions": [
+        "Afferra un manubrio e siediti su una panca per military press o su una panca con schienale, appoggiando il manubrio in verticale sulla coscia, oppure resta in piedi con la schiena dritta.",
+        "Porta il manubrio all'altezza della spalla e poi estendi il braccio sopra la testa, in modo che tutto il braccio sia perpendicolare al pavimento e vicino alla testa. Il manubrio deve trovarsi sopra di te. L'altra mano può restare completamente estesa di lato, all'altezza della vita, a sostenere il braccio che impugna il manubrio, oppure afferrare una superficie fissa.",
+        "Ruota il polso in modo che il palmo della mano sia rivolto in avanti e il mignolo verso il soffitto. Questa sarà la tua posizione di partenza.",
+        "Abbassa lentamente il manubrio dietro la testa mantenendo fermo il braccio. Inspira durante questo movimento e fermati quando i tricipiti sono completamente allungati.",
+        "Riporta alla posizione di partenza flettendo i tricipiti mentre espiri. Consiglio: è fondamentale che si muova solo l'avambraccio. Il braccio deve restare sempre fermo accanto alla testa.",
+        "Ripeti per il numero di ripetizioni consigliato e cambia braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza"
+    ]
+  }
 }

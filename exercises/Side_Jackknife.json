@@ -7,16 +7,26 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
-  "instructions": [
-
-  ],
+  "secondaryMuscles": [],
+  "instructions": [],
   "category": "strength",
   "images": [
     "Side_Jackknife/0.jpg",
     "Side_Jackknife/1.jpg"
   ],
-  "id": "Side_Jackknife"
+  "id": "Side_Jackknife",
+  "translations": {
+    "it": {
+      "name": "Jackknife laterale",
+      "instructions": []
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

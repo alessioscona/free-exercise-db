@@ -20,5 +20,22 @@
     "Clean_Shrug/0.jpg",
     "Clean_Shrug/1.jpg"
   ],
-  "id": "Clean_Shrug"
+  "id": "Clean_Shrug",
+  "translations": {
+    "it": {
+      "name": "Scrollata di spalle da girata",
+      "instructions": [
+        "Inizia con una presa doppia prona o a gancio alla larghezza delle spalle, con il bilanciere che pende all'altezza della metà coscia. Mantieni la schiena dritta e leggermente inclinata in avanti.",
+        "Solleva le spalle verso le orecchie. Sebbene questo esercizio possa di solito essere caricato con un peso maggiore rispetto a una girata, evita di sovraccaricare al punto che l'esecuzione rallenti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "collo",
+      "spalla",
+      "forza"
+    ]
+  }
 }

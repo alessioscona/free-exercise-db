@@ -24,5 +24,23 @@
     "Fast_Skipping/0.jpg",
     "Fast_Skipping/1.jpg"
   ],
-  "id": "Fast_Skipping"
+  "id": "Fast_Skipping",
+  "translations": {
+    "it": {
+      "name": "Saltelli rapidi",
+      "instructions": [
+        "Inizia in posizione rilassata con una gamba leggermente in avanti. Questa sarà la tua posizione di partenza.",
+        "Esegui i saltelli con uno schema passo-salto destro-destro-passo verso sinistra-sinistra-passo, e così via, alternando avanti e indietro.",
+        "Esegui saltelli rapidi mantenendo un contatto ravvicinato con il suolo e riducendo il tempo in aria, muovendoti il più rapidamente possibile."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "caviglia",
+      "equilibrio",
+      "catena-cinetica"
+    ]
+  }
 }

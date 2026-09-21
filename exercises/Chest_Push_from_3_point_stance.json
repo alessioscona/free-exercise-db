@@ -22,5 +22,23 @@
     "Chest_Push_from_3_point_stance/0.jpg",
     "Chest_Push_from_3_point_stance/1.jpg"
   ],
-  "id": "Chest_Push_from_3_point_stance"
+  "id": "Chest_Push_from_3_point_stance",
+  "translations": {
+    "it": {
+      "name": "Spinta pettorali da posizione a tre punti",
+      "instructions": [
+        "Inizia in una posizione a tre punti, accovacciato con la schiena dritta e una mano a terra. Posiziona la palla medica direttamente davanti a te.",
+        "Per iniziare, fai il primo passo mentre tiri la palla al petto, posizionando entrambe le mani per prepararti al lancio.",
+        "Mentre esegui il secondo passo, rilascia la palla in avanti in modo esplosivo con la massima forza possibile."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -24,5 +24,26 @@
     "Weighted_Squat/0.jpg",
     "Weighted_Squat/1.jpg"
   ],
-  "id": "Weighted_Squat"
+  "id": "Weighted_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat con sovraccarico",
+      "instructions": [
+        "Inizia posizionando due panche piatte alla larghezza delle spalle l'una dall'altra. Sali sopra di esse e avvolgi la cintura zavorrata attorno alla vita con il carico che ritieni adeguato. Assicurati che le punte dei piedi siano rivolte verso l'esterno.",
+        "Una volta in piedi, ben eretto, con il peso che pende tra le gambe, posiziona le braccia completamente estese lungo i fianchi. Questa è la posizione di partenza.",
+        "Inizia piegando le ginocchia mantenendo una postura eretta con la testa alta. Continua a scendere finché l'angolo tra la coscia e i polpacci non diventa leggermente inferiore a 90 gradi (punto in cui le cosce sono sotto il parallelo rispetto al pavimento). Inspira durante questa fase del movimento. Consiglio: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia deve formare una linea immaginaria retta con le punte dei piedi, perpendicolare al fronte. Se le ginocchia superano quella linea immaginaria (se vanno oltre le punte dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a risalire con il corpo spingendo il piano della panca piana principalmente con l'avampiede, mentre distendi nuovamente le gambe e torni alla posizione di partenza. Espira durante questa fase dell'esercizio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

@@ -25,5 +25,23 @@
     "Deadlift_with_Bands/0.jpg",
     "Deadlift_with_Bands/1.jpg"
   ],
-  "id": "Deadlift_with_Bands"
+  "id": "Deadlift_with_Bands",
+  "translations": {
+    "it": {
+      "name": "Stacco con elastici",
+      "instructions": [
+        "Per eseguire lo stacco con elastici corti, è sufficiente farli passare ad anello sopra il bilanciere prima di iniziare e inserirvi i piedi per posizionarti. Per gli elastici lunghi, occorre ancorarli a una base sicura, come manubri pesanti o un rack.",
+        "Una volta impostati piedi e presa, fai un respiro profondo, poi abbassa le anche e piega le ginocchia finché gli stinchi non toccano il bilanciere. Guarda in avanti con la testa, mantieni il petto alto e la schiena inarcata, e inizia a spingere attraverso i talloni per sollevare il peso. Dopo che il bilanciere supera le ginocchia, tira con forza il bilanciere verso di te, avvicinando le scapole mentre spingi le anche in avanti contro il bilanciere.",
+        "Abbassa il bilanciere piegandoti alle anche e guidandolo fino al pavimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

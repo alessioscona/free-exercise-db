@@ -24,5 +24,26 @@
     "Romanian_Deadlift/0.jpg",
     "Romanian_Deadlift/1.jpg"
   ],
-  "id": "Romanian_Deadlift"
+  "id": "Romanian_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco rumeno",
+      "instructions": [
+        "Metti un bilanciere davanti a te a terra e afferralo con una presa prona (palmi rivolti verso il basso) poco più ampia della larghezza delle spalle. Consiglio: a seconda del peso utilizzato, potresti aver bisogno di fasce per i polsi per eseguire l'esercizio e anche di una piattaforma rialzata per consentire un range di movimento migliore.",
+        "Piega leggermente le ginocchia e mantieni le tibie verticali, le anche indietro e la schiena dritta. Questa sarà la tua posizione di partenza.",
+        "Mantenendo sempre la schiena e le braccia completamente dritte, usa le anche per sollevare il bilanciere mentre espiri. Consiglio: il movimento non deve essere veloce ma costante e sotto controllo.",
+        "Una volta in piedi completamente dritto, abbassa il bilanciere spingendo le anche indietro, flettendo solo leggermente le ginocchia, a differenza di quando si esegue lo squat. Consiglio: fai un respiro profondo all'inizio del movimento e mantieni il petto in alto. Trattieni il respiro mentre scendi ed espira quando completi il movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "schiena",
+      "forza",
+      "eccentrica"
+    ]
+  }
 }

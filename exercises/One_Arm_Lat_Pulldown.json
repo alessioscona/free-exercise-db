@@ -22,5 +22,25 @@
     "One_Arm_Lat_Pulldown/0.jpg",
     "One_Arm_Lat_Pulldown/1.jpg"
   ],
-  "id": "One_Arm_Lat_Pulldown"
+  "id": "One_Arm_Lat_Pulldown",
+  "translations": {
+    "it": {
+      "name": "Lat Pulldown a un braccio",
+      "instructions": [
+        "Seleziona un peso adeguato e regola il cuscinetto per le ginocchia per aiutarti a mantenerti in basso. Afferra la maniglia con presa prona. Questa sarà la tua posizione di partenza.",
+        "Tira la maniglia verso il basso, contraendo il gomito verso il fianco mentre fletti il gomito.",
+        "Mantieni la pausa in fondo al movimento, poi riporta lentamente la maniglia alla posizione di partenza.",
+        "Per più ripetizioni, evita di riportare completamente il peso per mantenere la tensione sui muscoli coinvolti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "forza",
+      "spalla",
+      "schiena",
+      "catena-cinetica"
+    ]
+  }
 }

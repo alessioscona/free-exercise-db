@@ -25,5 +25,24 @@
     "Rowing_Stationary/0.jpg",
     "Rowing_Stationary/1.jpg"
   ],
-  "id": "Rowing_Stationary"
+  "id": "Rowing_Stationary",
+  "translations": {
+    "it": {
+      "name": "Remo stazionario (vogatore)",
+      "instructions": [
+        "Per iniziare, siediti sulla macchina per il remo. Assicurati che i talloni siano appoggiati comodamente alla base dei pedali e che le cinghie siano allacciate. Seleziona il programma che desideri utilizzare, se previsto. Siediti dritto e piega il busto in avanti dalle anche.",
+        "Quando si usa la macchina per il remo ci sono tre fasi di movimento. La prima fase è quella in cui ti porti in avanti sulla macchina. Le ginocchia sono piegate e vicine al petto. La parte superiore del corpo è leggermente inclinata in avanti, mantenendo comunque una buona postura. Successivamente, spingi contro i pedali ed estendi le gambe portando le mani verso la parte alta dell'addome, contraendo le spalle all'indietro. Per evitare di affaticare la schiena, usa principalmente i muscoli delle gambe e delle anche.",
+        "La fase di recupero consiste semplicemente nel distendere le braccia, piegare le ginocchia e riportare il corpo in avanti mentre si ritorna alla prima fase."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "catena-cinetica",
+      "core",
+      "postura",
+      "forza"
+    ]
+  }
 }

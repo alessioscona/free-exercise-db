@@ -23,5 +23,25 @@
     "JM_Press/0.jpg",
     "JM_Press/1.jpg"
   ],
-  "id": "JM_Press"
+  "id": "JM_Press",
+  "translations": {
+    "it": {
+      "name": "JM Press",
+      "instructions": [
+        "Inizia l'esercizio come faresti con una panca presa stretta. Sdraiati su una panca piana tenendo un bilanciere a braccia distese (completamente estese) con i gomiti vicini al busto. Tuttavia, invece di avere le braccia perpendicolari al busto, assicurati che il bilanciere sia allineato direttamente sopra la parte alta del petto. Questa sarà la tua posizione di partenza.",
+        "Ora, partendo da una posizione completamente estesa, abbassa il bilanciere come se eseguissi un'estensione dei tricipiti da sdraiato. Inspira durante questo movimento. Quando raggiungi il punto intermedio, lascia che il bilanciere arretri di circa due centimetri e mezzo portando le braccia verso le gambe finché non sono perpendicolari al busto. Consiglio: mantieni costante la flessione dei gomiti mentre porti le braccia in avanti.",
+        "Mentre espiri, spingi il bilanciere verso l'alto usando i tricipiti per eseguire una panca presa stretta.",
+        "Ora torna alla posizione di partenza e ricomincia.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

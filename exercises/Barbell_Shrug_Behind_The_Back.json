@@ -22,5 +22,24 @@
     "Barbell_Shrug_Behind_The_Back/0.jpg",
     "Barbell_Shrug_Behind_The_Back/1.jpg"
   ],
-  "id": "Barbell_Shrug_Behind_The_Back"
+  "id": "Barbell_Shrug_Behind_The_Back",
+  "translations": {
+    "it": {
+      "name": "Shrug con bilanciere dietro la schiena",
+      "instructions": [
+        "Stai in piedi dritto con i piedi alla larghezza delle spalle e tieni un bilanciere con entrambe le mani dietro la schiena con presa prona (palmi rivolti all'indietro). Consiglio: le mani devono essere leggermente più larghe della larghezza delle spalle. Per questo esercizio puoi usare delle fasce per i polsi per una presa migliore. Questa sarà la tua posizione di partenza.",
+        "Solleva le spalle il più possibile mentre espiri e mantieni la contrazione per un secondo. Consiglio: evita di cercare di sollevare il bilanciere usando i bicipiti. Le braccia devono rimanere sempre distese.",
+        "Torna lentamente alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "collo",
+      "spalla",
+      "forza"
+    ]
+  }
 }

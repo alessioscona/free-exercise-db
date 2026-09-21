@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Attach a rope attachment to a low pulley and stand facing the machine about 12 inches away from it.",
     "Grasp the rope with a neutral (palms-in) grip and stand straight up keeping the natural arch of the back and your torso stationary.",
@@ -23,5 +21,26 @@
     "Cable_Hammer_Curls_-_Rope_Attachment/0.jpg",
     "Cable_Hammer_Curls_-_Rope_Attachment/1.jpg"
   ],
-  "id": "Cable_Hammer_Curls_-_Rope_Attachment"
+  "id": "Cable_Hammer_Curls_-_Rope_Attachment",
+  "translations": {
+    "it": {
+      "name": "Curl a martello ai cavi con corda",
+      "instructions": [
+        "Collega un attacco a corda a una carrucola bassa e posizionati di fronte alla macchina a circa 30 cm di distanza.",
+        "Afferra la corda con una presa neutra (palme verso l'interno) e raddrizzati mantenendo la curva naturale della schiena e il busto fermo.",
+        "Tieni i gomiti vicini ai fianchi e mantienili fermi per tutta la durata del movimento. Consiglio: solo gli avambracci devono muoversi, non le braccia. Questa sarà la tua posizione di partenza.",
+        "Usando i bicipiti, tira le braccia verso l'alto espirando finché i bicipiti non toccano gli avambracci. Consiglio: ricorda di mantenere i gomiti vicini al busto e le braccia ferme.",
+        "Dopo una contrazione di 1 secondo in cui contrai i bicipiti, riporta lentamente il peso alla posizione originale.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -26,5 +26,23 @@
     "Double_Kettlebell_Alternating_Hang_Clean/0.jpg",
     "Double_Kettlebell_Alternating_Hang_Clean/1.jpg"
   ],
-  "id": "Double_Kettlebell_Alternating_Hang_Clean"
+  "id": "Double_Kettlebell_Alternating_Hang_Clean",
+  "translations": {
+    "it": {
+      "name": "Hang clean alternato con doppio kettlebell",
+      "instructions": [
+        "Posiziona due kettlebell tra i piedi. Per portarti nella posizione di partenza, spingi il bacino indietro e guarda dritto davanti a te.",
+        "Esegui il clean di un kettlebell fino alla spalla e mantieni la presa sull'altro kettlebell.",
+        "Con un movimento fluido, abbassa il kettlebell in alto mentre spingi verso l'alto il kettlebell in basso."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

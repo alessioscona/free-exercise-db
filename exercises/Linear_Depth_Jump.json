@@ -23,5 +23,24 @@
     "Linear_Depth_Jump/0.jpg",
     "Linear_Depth_Jump/1.jpg"
   ],
-  "id": "Linear_Depth_Jump"
+  "id": "Linear_Depth_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto in profondità lineare",
+      "instructions": [
+        "Avrai bisogno di due box o panche distanziati di circa un metro. Inizia stando in piedi su un box rivolto verso l'altra piattaforma.",
+        "Per iniziare il movimento, lasciati cadere delicatamente a terra tra le due piattaforme, permettendo a ginocchia e anche di flettersi.",
+        "Inverti il movimento esplodendo, estendendo anche, ginocchia e caviglie per saltare sull'altra piattaforma.",
+        "Atterra morbidamente, assorbendo l'impatto attraverso le gambe."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica"
+    ]
+  }
 }

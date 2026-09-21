@@ -22,5 +22,24 @@
     "Single-Arm_Push-Up/0.jpg",
     "Single-Arm_Push-Up/1.jpg"
   ],
-  "id": "Single-Arm_Push-Up"
+  "id": "Single-Arm_Push-Up",
+  "translations": {
+    "it": {
+      "name": "Piegamenti a un braccio",
+      "instructions": [
+        "Inizia sdraiato prono a terra. Spostati in una posizione in cui sostieni il tuo peso sulle punte dei piedi e su un braccio. Il braccio di lavoro deve essere posizionato direttamente sotto la spalla, completamente esteso. Le gambe devono essere estese e, per questo movimento, potresti aver bisogno di una base più ampia, posizionando i piedi più distanti rispetto a un piegamento normale.",
+        "Mantieni una buona postura e posiziona la mano libera dietro la schiena. Questa sarà la tua posizione di partenza.",
+        "Abbassati lasciando che il gomito si fletta fino a toccare il suolo.",
+        "Scendi lentamente e inverti la direzione estendendo il braccio per riportare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "stabilizzazione"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Grab a dumbbell on each hand and lie face down on an incline bench with your shoulders near top of the incline. Your knees can rest on the seat or your legs can be straddled to the sides (my preferred way).",
     "Let your arms extend and hang naturally in front of you so that they are perpendicular to the floor.",
@@ -23,5 +21,26 @@
     "Dumbbell_Prone_Incline_Curl/0.jpg",
     "Dumbbell_Prone_Incline_Curl/1.jpg"
   ],
-  "id": "Dumbbell_Prone_Incline_Curl"
+  "id": "Dumbbell_Prone_Incline_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl su panca inclinata prona con manubri",
+      "instructions": [
+        "Afferra un manubrio per mano e sdraiati prono su una panca inclinata con le spalle vicine alla sommità dell'inclinazione. Le ginocchia possono appoggiare sul sedile oppure le gambe possono essere divaricate ai lati (la mia modalità preferita).",
+        "Lascia che le braccia si estendano e pendano naturalmente davanti a te, in modo che siano perpendicolari al pavimento.",
+        "Ora mantieni i gomiti vicini ai fianchi e rivolgì i palmi in avanti. Questa sarà la tua posizione di partenza.",
+        "Solleva i manubri contraendo i bicipiti fino a flettere completamente le braccia. Espira durante questa porzione del movimento e assicurati che si muovano solo gli avambracci. Le braccia devono rimanere ferme in ogni momento.",
+        "Abbassa i manubri fino a estendere completamente le braccia.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

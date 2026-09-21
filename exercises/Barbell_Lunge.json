@@ -24,5 +24,26 @@
     "Barbell_Lunge/0.jpg",
     "Barbell_Lunge/1.jpg"
   ],
-  "id": "Barbell_Lunge"
+  "id": "Barbell_Lunge",
+  "translations": {
+    "it": {
+      "name": "Affondi con bilanciere",
+      "instructions": [
+        "Per motivi di sicurezza, questo esercizio va eseguito preferibilmente all'interno di un rack per squat. Per iniziare, posiziona il bilanciere sul rack appena sotto il livello delle spalle. Una volta scelta l'altezza corretta e caricato il bilanciere, infilati sotto la barra e appoggia la parte posteriore delle spalle (poco sotto il collo) sotto di essa.",
+        "Afferra il bilanciere con entrambe le braccia ai lati e sollevalo dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack, fai un passo avanti con la gamba destra e scendi flettendo le anche, mantenendo il busto eretto e l'equilibrio. Inspira mentre scendi. Nota: non permettere al ginocchio di superare le punte dei piedi durante la discesa, poiché ciò sottoporrebbe l'articolazione del ginocchio a uno stress eccessivo.",
+        "Spingi verso l'alto usando principalmente il tallone del piede e torna alla posizione di partenza mentre espiri.",
+        "Ripeti il movimento per il numero di ripetizioni consigliato, poi esegui con la gamba sinistra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

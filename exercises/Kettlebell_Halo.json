@@ -1,5 +1,4 @@
 {
-  "id": "Kettlebell_Halo",
   "name": "Kettlebell Halo",
   "force": null,
   "level": "beginner",
@@ -22,5 +21,27 @@
     "Move slowly and keep your head, hips and lower back still. If your lower back arches or the bell drifts far from your head, use a lighter weight."
   ],
   "category": "strength",
-  "images": []
+  "images": [],
+  "id": "Kettlebell_Halo",
+  "translations": {
+    "it": {
+      "name": "Halo con kettlebell",
+      "instructions": [
+        "Stai in piedi eretto con i piedi alla larghezza delle anche. Tieni un kettlebell capovolto per le corna, con la campana sopra le mani e vicino al petto. Attiva gli addominali e contrai i glutei in modo che la gabbia toracica rimanga abbassata. Questa è la tua posizione di partenza.",
+        "Mantenendo i gomiti vicini alla testa, muovi il kettlebell in alto oltre un orecchio e attorno dietro la testa.",
+        "Continua il cerchio oltre l'orecchio opposto e torna giù alla posizione di partenza davanti al petto, lasciando che la campana passi vicino al corpo per tutto il movimento.",
+        "Completa il numero prescritto di cerchi in una direzione, poi ripeti lo stesso numero nella direzione opposta.",
+        "Muoviti lentamente e mantieni testa, anche e lombari fermi. Se i lombari si inarcano o la campana si allontana molto dalla testa, usa un peso più leggero."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "mobilita",
+      "controllo-motorio",
+      "core"
+    ]
+  }
 }

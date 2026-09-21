@@ -23,5 +23,24 @@
     "Advanced_Kettlebell_Windmill/0.jpg",
     "Advanced_Kettlebell_Windmill/1.jpg"
   ],
-  "id": "Advanced_Kettlebell_Windmill"
+  "id": "Advanced_Kettlebell_Windmill",
+  "translations": {
+    "it": {
+      "name": "Windmill avanzato con kettlebell",
+      "instructions": [
+        "Esegui un clean e un press di un kettlebell sopra la testa con un braccio.",
+        "Mantenendo il kettlebell sempre bloccato in alto, spingi il bacino in fuori nella direzione del kettlebell bloccato. Tieni il braccio non attivo dietro la schiena e ruota i piedi verso l'esterno con un angolo di quarantacinque gradi rispetto al braccio che regge il kettlebell.",
+        "Abbassati il più possibile.",
+        "Fai una pausa di un secondo e inverti il movimento tornando alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "spalla"
+    ]
+  }
 }

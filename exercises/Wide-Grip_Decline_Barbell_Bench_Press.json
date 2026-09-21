@@ -22,5 +22,25 @@
     "Wide-Grip_Decline_Barbell_Bench_Press/0.jpg",
     "Wide-Grip_Decline_Barbell_Bench_Press/1.jpg"
   ],
-  "id": "Wide-Grip_Decline_Barbell_Bench_Press"
+  "id": "Wide-Grip_Decline_Barbell_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni su panca declinata con bilanciere a presa larga",
+      "instructions": [
+        "Sdraiati supino su una panca declinata con i piedi ben bloccati nella parte anteriore della panca. Con una presa larga e prona (palmi in avanti), circa 7-8 cm più ampia della larghezza delle spalle per ciascuna mano, solleva il bilanciere dal supporto e tienilo dritto sopra di te con le braccia bloccate. Il bilanciere sarà perpendicolare al busto e al pavimento. Questa sarà la posizione di partenza.",
+        "Inspirando, scendi lentamente finché non senti il bilanciere sulla parte inferiore del petto.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza espirando e spingi il bilanciere usando i muscoli pettorali. Blocca le braccia e contrai il petto nella posizione di massima contrazione, mantieni per un secondo e poi inizia a scendere lentamente di nuovo. Consiglio: la fase di discesa deve durare almeno il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

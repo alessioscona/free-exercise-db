@@ -23,5 +23,25 @@
     "London_Bridges/0.jpg",
     "London_Bridges/1.jpg"
   ],
-  "id": "London_Bridges"
+  "id": "London_Bridges",
+  "translations": {
+    "it": {
+      "name": "London Bridges",
+      "instructions": [
+        "Fissa una corda da arrampicata a una trave alta o a un traverso. Sotto di essa, assicurati che la barra della smith machine sia bloccata in posizione con i fermi di sicurezza e non possa muoversi. In alternativa, si può utilizzare anche un box stabile.",
+        "Sali in piedi sulla barra, usando la corda per mantenere l'equilibrio. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il corpo dritto, inclinati indietro e abbassa il corpo avanzando lentamente mano dopo mano sulla corda. Continua finché non sei perpendicolare al terreno.",
+        "Mantenendo il corpo dritto, inverti il movimento, avanzando mano dopo mano fino alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

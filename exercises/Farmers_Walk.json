@@ -25,5 +25,24 @@
     "Farmers_Walk/0.jpg",
     "Farmers_Walk/1.jpg"
   ],
-  "id": "Farmers_Walk"
+  "id": "Farmers_Walk",
+  "translations": {
+    "it": {
+      "name": "Camminata del contadino",
+      "instructions": [
+        "Esistono vari attrezzi che possono essere utilizzati per la camminata del contadino. Questa può essere eseguita anche con manubri pesanti o barre corte se tali attrezzi non sono disponibili. Inizia stando in piedi tra gli attrezzi.",
+        "Dopo aver afferrato le maniglie, sollevale spingendo attraverso i talloni, mantenendo la schiena dritta e la testa alta.",
+        "Cammina con passi brevi e rapidi e non dimenticare di respirare. Percorri una distanza prestabilita, tipicamente 15-30 metri, il più velocemente possibile."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "forza",
+      "core",
+      "stabilizzazione",
+      "deambulazione"
+    ]
+  }
 }

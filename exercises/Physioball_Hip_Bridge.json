@@ -20,5 +20,24 @@
     "Physioball_Hip_Bridge/0.jpg",
     "Physioball_Hip_Bridge/1.jpg"
   ],
-  "id": "Physioball_Hip_Bridge"
+  "id": "Physioball_Hip_Bridge",
+  "translations": {
+    "it": {
+      "name": "Ponte dell'anca su fitball",
+      "instructions": [
+        "Sdraiati su una fitball in modo che la parte superiore della schiena sia appoggiata alla palla e le anche non siano sostenute. Entrambi i piedi devono essere appoggiati a terra, alla larghezza delle anche o più larghi. Questa sarà la tua posizione di partenza.",
+        "Inizia estendendo le anche con i glutei e i femorali, sollevando le anche verso l'alto mentre esegui il ponte.",
+        "Fai una pausa in cima al movimento e riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "stabilizzazione",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

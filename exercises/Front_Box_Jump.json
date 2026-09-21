@@ -25,5 +25,24 @@
     "Front_Box_Jump/0.jpg",
     "Front_Box_Jump/1.jpg"
   ],
-  "id": "Front_Box_Jump"
+  "id": "Front_Box_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto su Box Frontale",
+      "instructions": [
+        "Inizia con un box di altezza appropriata a 30-60 cm davanti a te. Stai in piedi con i piedi alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Esegui un breve squat in preparazione al salto, oscillando le braccia dietro di te.",
+        "Rimbalza fuori da questa posizione, estendendo attraverso anche, ginocchia e caviglie per saltare il più in alto possibile. Oscilla le braccia in avanti e verso l'alto.",
+        "Atterra sul box con le ginocchia piegate, assorbendo l'impatto attraverso le gambe. Puoi saltare dal box di nuovo a terra, oppure preferibilmente scendere un piede alla volta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica"
+    ]
+  }
 }

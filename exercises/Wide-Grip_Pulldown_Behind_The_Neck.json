@@ -25,5 +25,26 @@
     "Wide-Grip_Pulldown_Behind_The_Neck/0.jpg",
     "Wide-Grip_Pulldown_Behind_The_Neck/1.jpg"
   ],
-  "id": "Wide-Grip_Pulldown_Behind_The_Neck"
+  "id": "Wide-Grip_Pulldown_Behind_The_Neck",
+  "translations": {
+    "it": {
+      "name": "Lat Machine Presa Larga Dietro la Nuca",
+      "instructions": [
+        "Siediti sulla lat machine con una barra larga agganciata alla carrucola superiore. Assicurati di regolare il cuscinetto per le ginocchia della macchina in base alla tua altezza. Questi cuscinetti impediranno che il tuo corpo venga sollevato dalla resistenza applicata alla barra.",
+        "Afferra la barra con i palmi rivolti in avanti usando la presa prescritta. Nota sulle prese: per una presa larga, le mani devono essere distanziate a una distanza superiore alla larghezza delle spalle. Per una presa media, le mani devono essere distanziate a una distanza pari alla larghezza delle spalle e per una presa stretta a una distanza inferiore alla larghezza delle spalle.",
+        "Con entrambe le braccia estese davanti a te mentre tieni la barra alla larghezza di presa scelta, porta il busto e la testa in avanti. Immagina una linea immaginaria dal centro della barra fino alla parte posteriore del collo. Questa è la tua posizione di partenza.",
+        "Mentre espiri, porta la barra verso il basso finché non tocca la parte posteriore del collo, abbassando e portando indietro le spalle e le braccia. Consiglio: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione. Il busto superiore deve rimanere fermo e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro se non tenere la barra; pertanto non cercare di tirare giù la barra usando gli avambracci.",
+        "Dopo un secondo nella posizione di contrazione contraendo le scapole tra loro, solleva lentamente la barra tornando alla posizione di partenza, quando le braccia sono completamente estese e i dorsali completamente allungati. Inspira durante questa parte del movimento.",
+        "Ripeti questo movimento per il numero prescritto di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "collo",
+      "forza"
+    ]
+  }
 }

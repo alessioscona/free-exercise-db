@@ -25,5 +25,24 @@
     "Reverse_Band_Bench_Press/0.jpg",
     "Reverse_Band_Bench_Press/1.jpg"
   ],
-  "id": "Reverse_Band_Bench_Press"
+  "id": "Reverse_Band_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione su panca con elastici inversi",
+      "instructions": [
+        "Posiziona una panca all'interno di un power rack, con il bilanciere impostato all'altezza corretta. Inizia ancorando gli elastici ai pioli per elastici o alla parte superiore del rack. Assicurati di posizionarti correttamente sotto gli elastici. Fissa l'altra estremità al bilanciere.",
+        "Sdraiati sulla panca, porta i piedi sotto di te e inarca la schiena. Usando il bilanciere per sostenere il tuo peso, solleva le spalle dalla panca e retraile, stringendo le scapole tra loro. Usa i piedi per spingere i trapezi contro la panca. Mantieni questa posizione corporea compatta per tutto il movimento. Qualunque sia l'ampiezza della presa, deve coprire l'anello sul bilanciere.",
+        "Estrai il bilanciere dal rack senza protrarre le spalle. Concentrati sullo stringere il bilanciere e sul cercare di tirarlo ai lati. Abbassa il bilanciere verso la parte bassa del petto o la parte alta dell'addome. Bilanciere, polso e gomito devono rimanere allineati in ogni momento.",
+        "Fai una pausa quando il bilanciere tocca il busto, poi spingi il bilanciere verso l'alto con quanta più forza possibile. I gomiti devono rimanere vicini al busto fino al blocco."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza"
+    ]
+  }
 }

@@ -21,5 +21,25 @@
     "Seated_Cable_Shoulder_Press/0.jpg",
     "Seated_Cable_Shoulder_Press/1.jpg"
   ],
-  "id": "Seated_Cable_Shoulder_Press"
+  "id": "Seated_Cable_Shoulder_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione per le spalle ai cavi da seduto",
+      "instructions": [
+        "Regola il peso su un valore adeguato e siediti afferrando le maniglie. La parte superiore delle braccia deve essere a circa 90 gradi rispetto al corpo, con testa e petto in alto. Anche i gomiti devono essere piegati a circa 90 gradi. Questa sarà la posizione di partenza.",
+        "Inizia estendendo il gomito, spingendo le maniglie una verso l'altra sopra la testa.",
+        "Dopo una pausa in alto, riporta le maniglie alla posizione di partenza. Assicurati di mantenere la tensione sui cavi.",
+        "Puoi eseguire questo movimento anche con la schiena staccata dal cuscino e alternando le mani."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

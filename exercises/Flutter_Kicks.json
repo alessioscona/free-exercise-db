@@ -22,5 +22,25 @@
     "Flutter_Kicks/0.jpg",
     "Flutter_Kicks/1.jpg"
   ],
-  "id": "Flutter_Kicks"
+  "id": "Flutter_Kicks",
+  "translations": {
+    "it": {
+      "name": "Calci a forbice",
+      "instructions": [
+        "Su una panca piatta sdraiati prono con le anche sul bordo della panca, le gambe distese con le punte dei piedi sollevate da terra e le braccia appoggiate sulla panca che afferrano il bordo anteriore.",
+        "Contrai i glutei e i femorali e distendi le gambe finché non sono all'altezza delle anche. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento sollevando la gamba sinistra più in alto della destra.",
+        "Poi abbassa la gamba sinistra mentre sollevi la destra.",
+        "Continua ad alternare in questo modo (come se stessi facendo un calcio a forbice nell'acqua) finché non hai eseguito il numero di ripetizioni consigliato per ciascuna gamba. Assicurati di mantenere un movimento controllato in ogni momento. Suggerimento: respirerai normalmente durante l'esecuzione di questo movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "lombare",
+      "stabilizzazione"
+    ]
+  }
 }

@@ -21,5 +21,24 @@
     "Medicine_Ball_Full_Twist/0.jpg",
     "Medicine_Ball_Full_Twist/1.jpg"
   ],
-  "id": "Medicine_Ball_Full_Twist"
+  "id": "Medicine_Ball_Full_Twist",
+  "translations": {
+    "it": {
+      "name": "Rotazione completa con palla medica",
+      "instructions": [
+        "Per questo esercizio avrai bisogno di una palla medica e di un partner. Stai schiena contro schiena con il tuo partner, a una distanza di 60-90 cm. Questa sarà la tua posizione di partenza.",
+        "Tieni la palla davanti al tronco. Apri le anche e ruota le spalle nello stesso momento del tuo partner.",
+        "Per una rotazione completa, tu e il tuo partner dovete ruotare nella stessa direzione, cioè in senso antiorario.",
+        "Passa la palla al tuo partner e ora entrambi potete ruotare nella direzione opposta per ripetere la procedura."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "mobilita",
+      "catena-cinetica"
+    ]
+  }
 }

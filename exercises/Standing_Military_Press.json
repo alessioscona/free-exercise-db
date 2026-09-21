@@ -23,5 +23,26 @@
     "Standing_Military_Press/0.jpg",
     "Standing_Military_Press/1.jpg"
   ],
-  "id": "Standing_Military_Press"
+  "id": "Standing_Military_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni militari in piedi",
+      "instructions": [
+        "Inizia posizionando un bilanciere all'altezza circa del petto su un rack per squat. Una volta scelti i pesi, afferra il bilanciere con presa prona (palmi rivolti in avanti). Assicurati di impugnare la barra con una larghezza superiore a quella delle spalle.",
+        "Piega leggermente le ginocchia e appoggia il bilanciere sulla clavicola. Solleva il bilanciere mantenendolo appoggiato sul petto. Fai un passo indietro e posiziona i piedi alla larghezza delle spalle.",
+        "Una volta sollevato il bilanciere con la corretta larghezza di presa, solleva la barra sopra la testa bloccando le braccia. Mantienila all'altezza circa delle spalle e leggermente davanti alla testa. Questa è la posizione di partenza.",
+        "Abbassa la barra lentamente fino alla clavicola inspirando.",
+        "Solleva la barra di nuovo fino alla posizione di partenza espirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

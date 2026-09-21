@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "To begin, lie down with your back pressed against the floor or on an exercise mat (optional). Your arms should be fully extended to the sides with your palms facing down. Note: The arms should be stationary the entire time.",
     "With a slight bend at the knees, lift your legs up so that your heels are about 6 inches off the ground. This is the starting position.",
@@ -22,5 +20,26 @@
     "Scissor_Kick/0.jpg",
     "Scissor_Kick/1.jpg"
   ],
-  "id": "Scissor_Kick"
+  "id": "Scissor_Kick",
+  "translations": {
+    "it": {
+      "name": "Calcio a forbice",
+      "instructions": [
+        "Per iniziare, sdraiati con la schiena premuta contro il pavimento o su un tappetino per esercizi (opzionale). Le braccia devono essere completamente estese ai lati con i palmi rivolti verso il basso. Nota: le braccia devono rimanere ferme per tutto il tempo.",
+        "Con una leggera flessione delle ginocchia, solleva le gambe in modo che i talloni siano a circa 15 cm da terra. Questa è la posizione di partenza.",
+        "Ora solleva la gamba sinistra fino a un angolo di circa 45 gradi mentre la gamba destra viene abbassata finché il tallone è a circa 5-8 cm da terra.",
+        "Inverti il movimento sollevando la gamba destra e abbassando la gamba sinistra. Ricorda di respirare durante l'esecuzione di questo esercizio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "lombare",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Place a couple of dumbbells looking forward in front of a flat bench.",
     "Sit on the end of the bench with your legs together and the dumbbells behind your calves.",
@@ -23,5 +21,25 @@
     "Seated_Bent-Over_Rear_Delt_Raise/0.jpg",
     "Seated_Bent-Over_Rear_Delt_Raise/1.jpg"
   ],
-  "id": "Seated_Bent-Over_Rear_Delt_Raise"
+  "id": "Seated_Bent-Over_Rear_Delt_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzate posteriori per deltoidi da seduto a busto flesso",
+      "instructions": [
+        "Posiziona un paio di manubri rivolti in avanti davanti a una panca piana.",
+        "Siediti all'estremità della panca con le gambe unite e i manubri dietro i polpacci.",
+        "Fletti il busto in avanti mantenendo la schiena dritta per raccogliere i manubri. I palmi delle mani devono essere rivolti l'uno verso l'altro mentre li raccogli. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il busto in avanti e fermo, e le braccia leggermente piegate ai gomiti, solleva i manubri dritti di lato finché entrambe le braccia sono parallele al pavimento. Espira mentre sollevi i pesi. (Nota: evita di far oscillare il busto o di portare le braccia indietro invece che di lato.)",
+        "Dopo una contrazione di un secondo in alto, abbassa lentamente i manubri tornando alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

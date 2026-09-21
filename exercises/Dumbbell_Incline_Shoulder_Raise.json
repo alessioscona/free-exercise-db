@@ -22,5 +22,25 @@
     "Dumbbell_Incline_Shoulder_Raise/0.jpg",
     "Dumbbell_Incline_Shoulder_Raise/1.jpg"
   ],
-  "id": "Dumbbell_Incline_Shoulder_Raise"
+  "id": "Dumbbell_Incline_Shoulder_Raise",
+  "translations": {
+    "it": {
+      "name": "Scrollate su panca inclinata con manubri",
+      "instructions": [
+        "Siediti su una panca inclinata tenendo un manubrio in ciascuna mano sopra le cosce.",
+        "Solleva le gambe per portare i pesi alle spalle e inclinati indietro. Posiziona i manubri sopra le spalle con le braccia estese. Le braccia devono essere perpendicolari al pavimento con i palmi rivolti in avanti e le nocche rivolte verso il soffitto. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia dritte e bloccate, solleva i manubri alzando le spalle dalla panca mentre espiri.",
+        "Riporta i manubri alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "collo",
+      "forza"
+    ]
+  }
 }

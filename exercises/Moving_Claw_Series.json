@@ -21,5 +21,23 @@
     "Moving_Claw_Series/0.jpg",
     "Moving_Claw_Series/1.jpg"
   ],
-  "id": "Moving_Claw_Series"
+  "id": "Moving_Claw_Series",
+  "translations": {
+    "it": {
+      "name": "Serie della chela in movimento",
+      "instructions": [
+        "Questo movimento aiuta a preparare la tua forma di corsa per eccellere nello sprint. Mentre corri, assicurati di flettere il ginocchio, cercando di calciare i glutei mentre l'anca si estende.",
+        "Ricarica il quadricipite mentre la gamba torna in avanti, attaccando il terreno al passo successivo.",
+        "Assicurati che, mentre corri, blocchi con le braccia, spingendo con un rapido movimento 1-2."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "catena-cinetica"
+    ]
+  }
 }

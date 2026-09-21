@@ -19,5 +19,22 @@
     "Shoulder_Circles/0.jpg",
     "Shoulder_Circles/1.jpg"
   ],
-  "id": "Shoulder_Circles"
+  "id": "Shoulder_Circles",
+  "translations": {
+    "it": {
+      "name": "Circonduzioni delle spalle",
+      "instructions": [
+        "Con le spalle rilassate e le braccia appoggiate liberamente lungo i fianchi (o in grembo se sei seduto), ruota delicatamente le spalle in avanti, verso l'alto, indietro e verso il basso.",
+        "Inverti la direzione. Puoi eseguire questo esercizio alternando le spalle o muovendole entrambe contemporaneamente."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "mobilita",
+      "controllo-motorio"
+    ]
+  }
 }

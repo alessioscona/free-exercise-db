@@ -24,5 +24,23 @@
     "Alternating_Renegade_Row/0.jpg",
     "Alternating_Renegade_Row/1.jpg"
   ],
-  "id": "Alternating_Renegade_Row"
+  "id": "Alternating_Renegade_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore Renegade Alternato",
+      "instructions": [
+        "Posiziona due kettlebell a terra a una distanza pari alla larghezza delle spalle. Mettiti sugli avampiedi e sulle mani come se stessi eseguendo un pushup, con il corpo dritto ed esteso. Usa le maniglie dei kettlebell per sostenere la parte superiore del corpo. Potresti dover posizionare i piedi larghi per maggiore stabilità.",
+        "Spingi un kettlebell verso il pavimento ed esegui il rematore con l'altro kettlebell, retraendo la scapola del lato in lavoro mentre fletti il gomito, tirandolo al fianco.",
+        "Poi abbassa il kettlebell a terra e inizia con il kettlebell nella mano opposta. Ripeti per diverse ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "dorsali medi",
+      "stabilizzazione"
+    ]
+  }
 }

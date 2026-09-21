@@ -22,5 +22,24 @@
     "Sled_Overhead_Backward_Walk/0.jpg",
     "Sled_Overhead_Backward_Walk/1.jpg"
   ],
-  "id": "Sled_Overhead_Backward_Walk"
+  "id": "Sled_Overhead_Backward_Walk",
+  "translations": {
+    "it": {
+      "name": "Camminata all'indietro con slitta sopra la testa",
+      "instructions": [
+        "Fissa due maniglie a una slitta collegate da una corda o una catena. Carica la slitta con un peso leggero.",
+        "Posizionati di fronte alla slitta, indietreggiando finché la corda non è in tensione. Tieni le mani direttamente sopra la testa con i gomiti estesi. Questa sarà la tua posizione di partenza.",
+        "Cammina all'indietro, mantenendo le braccia sollevate sopra la testa. Evita movimenti bruschi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "controllo-motorio",
+      "deambulazione"
+    ]
+  }
 }

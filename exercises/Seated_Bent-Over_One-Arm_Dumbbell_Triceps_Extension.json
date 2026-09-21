@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit down at the end of a flat bench with a dumbbell in one arm using a neutral grip (palms of the hand facing you).",
     "Bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up.",
@@ -24,5 +22,26 @@
     "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/0.jpg",
     "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/1.jpg"
   ],
-  "id": "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension"
+  "id": "Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con un manubrio da seduto a busto flesso",
+      "instructions": [
+        "Siediti all'estremità di una panca piana con un manubrio in una mano usando una presa neutra (palmo della mano rivolto verso di te).",
+        "Piega leggermente le ginocchia e porta il busto in avanti, flettendoti a livello della vita, mantenendo la schiena dritta finché non è quasi parallela al pavimento. Assicurati di mantenere la testa sollevata.",
+        "Il braccio con il manubrio deve essere vicino al busto e allineato con esso (sollevato finché è parallelo al pavimento mentre l'avambraccio punta verso il pavimento mentre la mano tiene il peso). Suggerimento: deve esserci un angolo di 90 gradi tra avambraccio e braccio. Questa è la tua posizione di partenza.",
+        "Mantenendo il braccio fermo, usa i tricipiti per sollevare il peso mentre espiri finché l'avambraccio è parallelo al pavimento e l'intero braccio è esteso. Come in molti altri esercizi per le braccia, si muove solo l'avambraccio.",
+        "Dopo una contrazione di un secondo in alto, abbassa lentamente il manubrio tornando alla posizione di partenza mentre inspiri.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Cambia braccio e ripeti l'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

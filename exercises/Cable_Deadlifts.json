@@ -24,5 +24,25 @@
     "Cable_Deadlifts/0.jpg",
     "Cable_Deadlifts/1.jpg"
   ],
-  "id": "Cable_Deadlifts"
+  "id": "Cable_Deadlifts",
+  "translations": {
+    "it": {
+      "name": "Stacchi ai cavi",
+      "instructions": [
+        "Sposta i cavi alla base delle colonne e seleziona un peso adeguato. Posizionati direttamente tra i montanti.",
+        "Per iniziare, accovacciati flettendo le anche e le ginocchia finché non raggiungi le maniglie.",
+        "Dopo averle afferrate, inizia la risalita. Spingendo sui talloni estendi le anche e le ginocchia mantenendo le mani distese lungo i fianchi. Mantieni la testa e il petto sollevati per tutto il movimento.",
+        "Dopo aver raggiunto la posizione eretta completa, riporta alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "catena-cinetica",
+      "carico-progressivo"
+    ]
+  }
 }

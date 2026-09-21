@@ -23,5 +23,24 @@
     "Bench_Sprint/0.jpg",
     "Bench_Sprint/1.jpg"
   ],
-  "id": "Bench_Sprint"
+  "id": "Bench_Sprint",
+  "translations": {
+    "it": {
+      "name": "Sprint sulla Panca",
+      "instructions": [
+        "Stai in piedi a terra con un piede appoggiato su una panca o un box, con il tallone vicino al bordo.",
+        "Spingi con il piede appoggiato sopra la panca, estendendo attraverso anca e ginocchio.",
+        "Atterra con il piede opposto sopra il box, riportando l'altro piede alla posizione di partenza.",
+        "Continua alternando un piede e l'altro per completare la serie."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "concentrica"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie down on a flat bench holding two dumbbells directly above your shoulders. Your arms should be fully extended and form a 90 degree angle from your torso and the floor.",
     "The palms of your hands should be facing forward, and your elbows should be tucked in. This will be your starting position.",
@@ -21,5 +19,24 @@
     "Dumbbell_Tricep_Extension_-Pronated_Grip/0.jpg",
     "Dumbbell_Tricep_Extension_-Pronated_Grip/1.jpg"
   ],
-  "id": "Dumbbell_Tricep_Extension_-Pronated_Grip"
+  "id": "Dumbbell_Tricep_Extension_-Pronated_Grip",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con manubri - presa prona",
+      "instructions": [
+        "Sdraiati su una panca piana tenendo due manubri direttamente sopra le spalle. Le braccia devono essere completamente estese e formare un angolo di 90 gradi rispetto al busto e al pavimento.",
+        "I palmi delle mani devono essere rivolti in avanti e i gomiti devono essere tenuti vicini al busto. Questa sarà la posizione di partenza.",
+        "Ora inspira e abbassa lentamente i manubri finché non sono vicini alle orecchie. Assicurati di mantenere ferma la parte superiore delle braccia e i gomiti vicini al busto.",
+        "Poi espira e usa i tricipiti per riportare il peso alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

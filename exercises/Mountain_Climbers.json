@@ -21,5 +21,22 @@
     "Mountain_Climbers/0.jpg",
     "Mountain_Climbers/1.jpg"
   ],
-  "id": "Mountain_Climbers"
+  "id": "Mountain_Climbers",
+  "translations": {
+    "it": {
+      "name": "Mountain climber",
+      "instructions": [
+        "Inizia in posizione di push-up, con il peso sostenuto dalle mani e dalle punte dei piedi. Flettendo ginocchio e anca, porta una gamba fino a che il ginocchio sia approssimativamente sotto l'anca. Questa sarà la tua posizione di partenza.",
+        "Inverti in modo esplosivo le posizioni delle gambe, estendendo la gamba piegata fino a raddrizzarla e sostenendola con la punta del piede, e portando l'altro piede in avanti con anca e ginocchio flessi. Ripeti in modo alternato per 20-30 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "catena-cinetica",
+      "concentrica"
+    ]
+  }
 }

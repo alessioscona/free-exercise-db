@@ -23,5 +23,24 @@
     "Supine_Two-Arm_Overhead_Throw/0.jpg",
     "Supine_Two-Arm_Overhead_Throw/1.jpg"
   ],
-  "id": "Supine_Two-Arm_Overhead_Throw"
+  "id": "Supine_Two-Arm_Overhead_Throw",
+  "translations": {
+    "it": {
+      "name": "Lancio sopra la testa a due braccia in posizione supina",
+      "instructions": [
+        "Sdraiati a terra sulla schiena con le ginocchia piegate.",
+        "Mantieni la palla con entrambe le mani, estendendo completamente le braccia dietro la testa. Questa sarà la posizione di partenza.",
+        "Inizia il movimento dalla spalla, lanciando la palla direttamente davanti a te mentre ti sollevi in posizione seduta, cercando di raggiungere la massima distanza.",
+        "La palla può essere lanciata a un partner o fatta rimbalzare contro un muro."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

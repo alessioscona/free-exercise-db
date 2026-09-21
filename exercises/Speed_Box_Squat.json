@@ -24,5 +24,24 @@
     "Speed_Box_Squat/0.jpg",
     "Speed_Box_Squat/1.jpg"
   ],
-  "id": "Speed_Box_Squat"
+  "id": "Speed_Box_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat veloce su box",
+      "instructions": [
+        "Fissa gli elastici al bilanciere, ancorati saldamente vicino al terreno. Potresti dover avvolgere gli elastici per ottenere una tensione adeguata.",
+        "Usa un box di altezza appropriata per questo esercizio. Carica il bilanciere con un peso che richieda comunque impegno, ma non così pesante da compromettere la velocità. Tipicamente, sarà tra il 50-70% del tuo massimale su una ripetizione.",
+        "Posiziona il bilanciere sulla parte alta della schiena, scapole retratte, schiena inarcata e tutto contratto dalla testa ai piedi. Questa sarà la posizione di partenza.",
+        "Sfila il bilanciere dal rack e posizionati davanti al box. Siediti indietro con le anche finché non sei seduto sul box, assicurandoti di scendere in modo controllato e di non schiantarti sulla superficie.",
+        "Fai una breve pausa, poi esplodi dal box, estendendo attraverso anche e ginocchia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

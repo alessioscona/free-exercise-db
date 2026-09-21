@@ -22,5 +22,26 @@
     "Leverage_Shrug/0.jpg",
     "Leverage_Shrug/1.jpg"
   ],
-  "id": "Leverage_Shrug"
+  "id": "Leverage_Shrug",
+  "translations": {
+    "it": {
+      "name": "Scrollata alla macchina a leva",
+      "instructions": [
+        "Carica i perni con un peso adeguato. Posizionati direttamente tra le maniglie.",
+        "Afferra le maniglie superiori con una presa comoda, poi abbassa le anche mentre inspiri. Guarda avanti con la testa e mantieni il petto in alto.",
+        "Spingi sul pavimento con i talloni, estendendo anche e ginocchia mentre ti alzi in posizione eretta. Mantieni le braccia distese per tutto il movimento, terminando con le spalle indietro. Questa sarà la tua posizione di partenza.",
+        "Solleva il peso scrollando le spalle verso le orecchie, muovendoti dritto verso l'alto e verso il basso.",
+        "Fermati in cima al movimento, poi riporta il peso alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "collo",
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

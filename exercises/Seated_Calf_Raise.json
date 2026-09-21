@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit on the machine and place your toes on the lower portion of the platform provided with the heels extending off. Choose the toe positioning of your choice (forward, in, or out) as per the beginning of this chapter.",
     "Place your lower thighs under the lever pad, which will need to be adjusted according to the height of your thighs. Now place your hands on top of the lever pad in order to prevent it from slipping forward.",
@@ -23,5 +21,26 @@
     "Seated_Calf_Raise/0.jpg",
     "Seated_Calf_Raise/1.jpg"
   ],
-  "id": "Seated_Calf_Raise"
+  "id": "Seated_Calf_Raise",
+  "translations": {
+    "it": {
+      "name": "Sollevamento dei polpacci da seduto",
+      "instructions": [
+        "Siediti sulla macchina e appoggia le punte dei piedi sulla parte inferiore della piattaforma in dotazione, con i talloni che sporgono. Scegli la posizione delle punte dei piedi che preferisci (in avanti, verso l'interno o verso l'esterno) come indicato all'inizio di questo capitolo.",
+        "Posiziona la parte inferiore delle cosce sotto il cuscinetto della leva, che dovrà essere regolato in base all'altezza delle cosce. Ora appoggia le mani sopra il cuscinetto della leva per evitare che scivoli in avanti.",
+        "Solleva leggermente la leva spingendo i talloni verso l'alto e rilascia la barra di sicurezza. Questa sarà la posizione di partenza.",
+        "Abbassa lentamente i talloni flettendo le caviglie fino a quando i polpacci sono completamente allungati. Inspira durante questo movimento.",
+        "Solleva i talloni estendendo le caviglie il più possibile mentre contrai i polpacci ed espiri. Mantieni la contrazione in alto per un secondo.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

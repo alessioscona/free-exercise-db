@@ -27,5 +27,25 @@
     "Hang_Clean_-_Below_the_Knees/0.jpg",
     "Hang_Clean_-_Below_the_Knees/1.jpg"
   ],
-  "id": "Hang_Clean_-_Below_the_Knees"
+  "id": "Hang_Clean_-_Below_the_Knees",
+  "translations": {
+    "it": {
+      "name": "Girata da sospensione sotto le ginocchia",
+      "instructions": [
+        "Inizia con una presa alla larghezza delle spalle, doppia presa prona o presa a uncino, con il bilanciere appeso appena sotto le ginocchia. La schiena deve essere dritta e leggermente inclinata in avanti.",
+        "Inizia estendendo in modo aggressivo attraverso anche, ginocchia e caviglie, spingendo il peso verso l'alto. Mentre lo fai, solleva le spalle verso le orecchie. Quando raggiungi la completa estensione, passa alla terza tirata alzando e flettendo le braccia in modo aggressivo con i gomiti in alto e verso l'esterno.",
+        "Al culmine dell'estensione, tira te stesso verso il basso in modo aggressivo, ruotando i gomiti sotto il bilanciere mentre lo fai. Ricevi il bilanciere in posizione di front squat, la cui profondità dipende dall'altezza del bilanciere alla fine della terza tirata. Il bilanciere deve essere appoggiato sulle spalle protratte, toccando leggermente la gola con le mani rilassate. Continua a scendere fino alla posizione di squat profondo, che aiuterà nel recupero.",
+        "Recupera immediatamente spingendo attraverso i talloni, mantenendo il busto eretto e i gomiti in alto. Continua finché non ti sei alzato in posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

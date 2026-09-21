@@ -22,5 +22,25 @@
     "One-Arm_Kettlebell_Split_Snatch/0.jpg",
     "One-Arm_Kettlebell_Split_Snatch/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Split_Snatch"
+  "id": "One-Arm_Kettlebell_Split_Snatch",
+  "translations": {
+    "it": {
+      "name": "Snatch in split a un braccio con kettlebell",
+      "instructions": [
+        "Tieni un kettlebell in una mano per la maniglia.",
+        "Accovacciati verso il pavimento, poi inverti il movimento, estendendo anche, ginocchia e infine caviglie, per sollevare il kettlebell sopra la testa.",
+        "Dopo aver esteso completamente il corpo, scendi in posizione di affondo per ricevere il peso sopra la testa, una gamba avanti e una indietro. Assicurati di spingere con le anche e bloccare il kettlebell sopra la testa in un unico movimento ininterrotto.",
+        "Torna in posizione eretta, mantenendo il peso sopra la testa, e unisci i piedi. Abbassa il peso per tornare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "equilibrio",
+      "catena-cinetica"
+    ]
+  }
 }

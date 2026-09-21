@@ -25,5 +25,23 @@
     "Rickshaw_Carry/0.jpg",
     "Rickshaw_Carry/1.jpg"
   ],
-  "id": "Rickshaw_Carry"
+  "id": "Rickshaw_Carry",
+  "translations": {
+    "it": {
+      "name": "Trasporto rickshaw",
+      "instructions": [
+        "Posiziona il telaio al punto di partenza e caricalo con il peso appropriato. In piedi al centro del telaio, inizia afferrando le maniglie e spingendo attraverso i talloni per sollevare il telaio. Assicurati che il petto e la testa siano sollevati e la schiena dritta.",
+        "Inizia immediatamente a camminare a passo svelto con passi rapidi e controllati. Mantieni il petto sollevato e la testa in avanti, e assicurati di continuare a respirare. Riporta il telaio a terra dopo aver raggiunto il punto finale."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza",
+      "stabilizzazione",
+      "deambulazione"
+    ]
+  }
 }

@@ -26,5 +26,25 @@
     "Lateral_Box_Jump/0.jpg",
     "Lateral_Box_Jump/1.jpg"
   ],
-  "id": "Lateral_Box_Jump"
+  "id": "Lateral_Box_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto laterale sul box",
+      "instructions": [
+        "Assumi una posizione eretta comoda, con un box basso posizionato accanto a te. Questa sarà la tua posizione di partenza.",
+        "Scendi rapidamente in un quarto di squat per attivare il riflesso da stiramento e inverti immediatamente la direzione per saltare in alto e lateralmente.",
+        "Solleva le ginocchia abbastanza in alto da garantire ai piedi un buon margine di superamento del box.",
+        "Atterra al centro del box, usando le gambe per assorbire l'impatto.",
+        "Salta giù con attenzione dall'altro lato del box e continua avanti e indietro per diverse ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "forza"
+    ]
+  }
 }

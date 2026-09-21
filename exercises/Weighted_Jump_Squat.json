@@ -24,5 +24,25 @@
     "Weighted_Jump_Squat/0.jpg",
     "Weighted_Jump_Squat/1.jpg"
   ],
-  "id": "Weighted_Jump_Squat"
+  "id": "Weighted_Jump_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat con salto con peso",
+      "instructions": [
+        "Posiziona un bilanciere leggermente carico sulla parte posteriore delle spalle. Puoi anche usare un gilet zavorrato, un sacco di sabbia o un altro tipo di resistenza per questo esercizio.",
+        "Il peso deve essere abbastanza leggero da non rallentarti in modo significativo. I piedi devono essere poco più larghi della larghezza delle spalle, con testa e petto in alto. Questa sarà la tua posizione di partenza.",
+        "Con un contromovimento, scendi parzialmente in squat e inverti immediatamente la direzione per esplodere da terra, estendendo attraverso anche, ginocchia e caviglie. Mantieni una buona postura durante tutto il salto.",
+        "Quando torni a terra, assorbi l'impatto con le gambe."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

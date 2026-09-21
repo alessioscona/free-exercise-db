@@ -25,5 +25,27 @@
     "Decline_Close-Grip_Bench_To_Skull_Crusher/0.jpg",
     "Decline_Close-Grip_Bench_To_Skull_Crusher/1.jpg"
   ],
-  "id": "Decline_Close-Grip_Bench_To_Skull_Crusher"
+  "id": "Decline_Close-Grip_Bench_To_Skull_Crusher",
+  "translations": {
+    "it": {
+      "name": "Panca in declino presa stretta verso skull crusher",
+      "instructions": [
+        "Fissa le gambe all'estremità della panca declinata e sdraiati lentamente sulla panca.",
+        "Con una presa stretta (una presa leggermente inferiore alla larghezza delle spalle), solleva il bilanciere dal rack e tienilo dritto sopra di te con le braccia bloccate e i gomiti vicini al busto. Le braccia devono essere perpendicolari al pavimento. Questa sarà la tua posizione di partenza. Consiglio: per proteggere la cuffia dei rotatori, è meglio farsi aiutare da uno spotter per sollevare il bilanciere dal rack.",
+        "Ora abbassa il bilanciere verso la parte bassa del petto mentre inspiri. Mantieni i gomiti vicini al busto durante questo movimento.",
+        "Usando i tricipiti per spingere il bilanciere verso l'alto, spingilo di nuovo alla posizione di partenza mentre espiri.",
+        "Mentre inspiri e mantieni fermi i bracci, porta il bilanciere verso il basso lentamente muovendo gli avambracci con un movimento semicircolare verso di te finché non senti il bilanciere sfiorare la fronte. Inspira durante questa parte del movimento.",
+        "Solleva il bilanciere di nuovo alla posizione di partenza contraendo i tricipiti ed espirando.",
+        "Ripeti i passaggi da 3 a 6 fino a completare il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

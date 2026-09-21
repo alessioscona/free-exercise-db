@@ -21,5 +21,24 @@
     "Barbell_Hip_Thrust/0.jpg",
     "Barbell_Hip_Thrust/1.jpg"
   ],
-  "id": "Barbell_Hip_Thrust"
+  "id": "Barbell_Hip_Thrust",
+  "translations": {
+    "it": {
+      "name": "Hip Thrust con bilanciere",
+      "instructions": [
+        "Inizia seduto a terra con una panca direttamente dietro di te. Posiziona un bilanciere carico sopra le gambe. Usare un bilanciere di diametro maggiore o applicare un cuscinetto sulla barra può ridurre notevolmente il disagio causato da questo esercizio.",
+        "Fai rotolare il bilanciere fino a portarlo direttamente sopra le anche e appoggiati indietro contro la panca in modo che le scapole siano vicine al bordo superiore.",
+        "Inizia il movimento spingendo con i piedi ed estendendo le anche verticalmente contro il bilanciere. Il peso deve essere sostenuto dalle scapole e dai piedi. Estendi il più possibile, poi inverti il movimento per riportare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione",
+      "carico-progressivo"
+    ]
+  }
 }

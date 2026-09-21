@@ -24,5 +24,23 @@
     "Two-Arm_Kettlebell_Clean/0.jpg",
     "Two-Arm_Kettlebell_Clean/1.jpg"
   ],
-  "id": "Two-Arm_Kettlebell_Clean"
+  "id": "Two-Arm_Kettlebell_Clean",
+  "translations": {
+    "it": {
+      "name": "Clean con due kettlebell",
+      "instructions": [
+        "Posiziona due kettlebell tra i piedi. Per assumere la posizione di partenza, spingi indietro il bacino e guarda dritto davanti a te.",
+        "Porta i kettlebell alle spalle estendendo gambe e anche mentre sollevi i kettlebell verso le spalle. Ruota i polsi durante il movimento.",
+        "Abbassa i kettlebell tornando alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

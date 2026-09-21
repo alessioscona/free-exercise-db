@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on your side, with your upper arm against the foam roller. The upper arm should be more or less aligned with your body, with the outside of the bicep pressed against the foam roller.",
     "Raise your hips off of the floor, supporting your weight on your arm and on your feet. Hold for 10-30 seconds, and then switch sides."
@@ -19,5 +17,22 @@
     "Brachialis-SMR/0.jpg",
     "Brachialis-SMR/1.jpg"
   ],
-  "id": "Brachialis-SMR"
+  "id": "Brachialis-SMR",
+  "translations": {
+    "it": {
+      "name": "SMR del brachiale",
+      "instructions": [
+        "Sdraiati su un fianco, con la parte superiore del braccio contro il foam roller. La parte superiore del braccio dovrebbe essere più o meno allineata con il corpo, con la parte esterna del bicipite premuta contro il foam roller.",
+        "Solleva le anche da terra, sostenendo il peso sul braccio e sui piedi. Mantieni per 10-30 secondi, poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

@@ -20,5 +20,23 @@
     "Chair_Lower_Back_Stretch/0.jpg",
     "Chair_Lower_Back_Stretch/1.jpg"
   ],
-  "id": "Chair_Lower_Back_Stretch"
+  "id": "Chair_Lower_Back_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento lombare sulla sedia",
+      "instructions": [
+        "Siediti dritto su una sedia.",
+        "Piega su un lato con il braccio sopra la testa. Puoi tenerti alla sedia con la mano libera.",
+        "Mantieni per 10 secondi, poi ripeti dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "schiena",
+      "mobilita"
+    ]
+  }
 }

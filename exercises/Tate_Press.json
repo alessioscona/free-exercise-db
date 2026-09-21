@@ -23,5 +23,24 @@
     "Tate_Press/0.jpg",
     "Tate_Press/1.jpg"
   ],
-  "id": "Tate_Press"
+  "id": "Tate_Press",
+  "translations": {
+    "it": {
+      "name": "Tate Press",
+      "instructions": [
+        "Sdraiati su una panca piana con un manubrio in ciascuna mano sopra le cosce. I palmi delle mani saranno rivolti l'uno verso l'altro.",
+        "Usando le cosce per aiutarti a sollevare i manubri, porta i manubri in posizione con un braccio alla volta, in modo da tenerli davanti a te alla larghezza delle spalle. Nota: quando tieni i manubri davanti a te, assicurati che le braccia siano più larghe della larghezza delle spalle, con una presa prona (palmi in avanti). Lascia che i gomiti puntino verso l'esterno. Questa è la posizione di partenza.",
+        "Mantenendo fermi i bracci, muovi lentamente i manubri verso l'interno e verso il basso con un movimento semicircolare finché non toccano la parte superiore del petto, inspirando. Mantieni sempre il pieno controllo dei manubri, non muovere i bracci e non appoggiare i manubri sul petto.",
+        "Mentre espiri, solleva i manubri usando i tricipiti con lo stesso movimento semicircolare, ma invertito. Cerca di mantenere i manubri uniti durante la salita. Blocca le braccia nella posizione contratta, mantieni per un secondo e poi inizia a scendere di nuovo lentamente. Consiglio: la discesa dovrebbe richiedere almeno il doppio del tempo rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto dal tuo programma di allenamento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

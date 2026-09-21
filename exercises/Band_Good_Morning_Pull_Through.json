@@ -21,5 +21,23 @@
     "Band_Good_Morning_Pull_Through/0.jpg",
     "Band_Good_Morning_Pull_Through/1.jpg"
   ],
-  "id": "Band_Good_Morning_Pull_Through"
+  "id": "Band_Good_Morning_Pull_Through",
+  "translations": {
+    "it": {
+      "name": "Good morning con elastico (pull through)",
+      "instructions": [
+        "Fai passare l'elastico attorno a un palo. Mettiti in piedi a una certa distanza e fai passare l'estremità opposta attorno al collo. Le mani possono aiutare a mantenere l'elastico in posizione.",
+        "Inizia piegando le anche, portando il bacino il più indietro possibile. Mantieni la schiena piatta e piegati in avanti fino a circa 90 gradi. Le ginocchia devono essere solo leggermente piegate.",
+        "Riporta alla posizione di partenza spingendo con le anche per tornare in posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

@@ -25,5 +25,24 @@
     "Lateral_Cone_Hops/0.jpg",
     "Lateral_Cone_Hops/1.jpg"
   ],
-  "id": "Lateral_Cone_Hops"
+  "id": "Lateral_Cone_Hops",
+  "translations": {
+    "it": {
+      "name": "Saltelli laterali sui coni",
+      "instructions": [
+        "Posiziona diversi coni in fila a una distanza di circa un metro l'uno dall'altro.",
+        "Posizionati accanto all'estremità della fila di coni, con il corpo rivolto a 90 gradi rispetto alla direzione di spostamento. Questa sarà la tua posizione di partenza.",
+        "Inizia il salto flettendo le ginocchia per attivare il riflesso da stiramento e inverti immediatamente la direzione per spingere sul terreno, saltando in alto e lateralmente sopra il cono.",
+        "Usa le gambe per assorbire l'impatto all'atterraggio e rimbalza nel salto successivo, proseguendo lungo la fila di coni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "caviglia",
+      "equilibrio"
+    ]
+  }
 }

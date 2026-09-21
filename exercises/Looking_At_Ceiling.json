@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "quadriceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Kneel on the floor, holding your heels with both hands.",
     "Lift your buttocks up and forward while bringing your head back to look up at the ceiling, to give an arch in your back."
@@ -19,5 +17,23 @@
     "Looking_At_Ceiling/0.jpg",
     "Looking_At_Ceiling/1.jpg"
   ],
-  "id": "Looking_At_Ceiling"
+  "id": "Looking_At_Ceiling",
+  "translations": {
+    "it": {
+      "name": "Sguardo al soffitto",
+      "instructions": [
+        "Inginocchiati sul pavimento, afferrando i talloni con entrambe le mani.",
+        "Solleva i glutei in alto e in avanti mentre porti la testa indietro per guardare il soffitto, inarcando la schiena."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "mobilita",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

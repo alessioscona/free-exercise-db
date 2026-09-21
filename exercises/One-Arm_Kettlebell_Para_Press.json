@@ -20,5 +20,23 @@
     "One-Arm_Kettlebell_Para_Press/0.jpg",
     "One-Arm_Kettlebell_Para_Press/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Para_Press"
+  "id": "One-Arm_Kettlebell_Para_Press",
+  "translations": {
+    "it": {
+      "name": "Para press con kettlebell a un braccio",
+      "instructions": [
+        "Porta un kettlebell alla spalla (clean). Porta il kettlebell alla spalla estendendo gambe e anche mentre tiri il kettlebell verso la spalla. Ruota il polso durante il movimento, in modo che il palmo sia rivolto in avanti. Questa sarà la tua posizione di partenza.",
+        "Tieni il kettlebell con il gomito verso l'esterno e spingilo verso l'alto e verso l'esterno fino al blocco sopra la testa.",
+        "Abbassa il kettlebell tornando alla spalla in modo controllato e ripeti. Assicurati di contrarre con forza dorsali, glutei e addome per maggiore stabilità e forza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

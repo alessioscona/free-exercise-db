@@ -20,5 +20,24 @@
     "Standing_Gastrocnemius_Calf_Stretch/0.jpg",
     "Standing_Gastrocnemius_Calf_Stretch/1.jpg"
   ],
-  "id": "Standing_Gastrocnemius_Calf_Stretch"
+  "id": "Standing_Gastrocnemius_Calf_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento del Gastrocnemio in Piedi",
+      "instructions": [
+        "Appoggia il tallone destro su un gradino con il ginocchio esteso e piegati in avanti per afferrare l'alluce destro con la mano destra. Il ginocchio sinistro deve essere leggermente flesso e la schiena dritta.",
+        "Sostieni il peso sulla gamba sinistra e appoggia la mano sinistra sulla coscia sinistra.",
+        "Tira le dita del piede destro verso il ginocchio finché non avverti un allungamento nel polpaccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "caviglia",
+      "piede",
+      "mobilita"
+    ]
+  }
 }

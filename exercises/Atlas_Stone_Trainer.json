@@ -25,5 +25,24 @@
     "Atlas_Stone_Trainer/0.jpg",
     "Atlas_Stone_Trainer/1.jpg"
   ],
-  "id": "Atlas_Stone_Trainer"
+  "id": "Atlas_Stone_Trainer",
+  "translations": {
+    "it": {
+      "name": "Trainer per Atlas Stone",
+      "instructions": [
+        "Questo attrezzo è efficace per sviluppare la forza necessaria per le Atlas Stone in chi non ha accesso alle pietre, ed è tipicamente realizzato con estremità di bilanciere o tubi pesanti.",
+        "Inizia caricando il peso desiderato sul bilanciere. Mettiti a cavalcioni del peso, avvolgendo le braccia attorno all'attrezzo e piegandoti a livello delle anche.",
+        "Inizia tirando il peso verso l'alto oltre le ginocchia, estendendo le anche. Quando il peso supera le ginocchia, puoi appoggiarlo sulle cosce e sederti indietro, stringendolo saldamente al petto.",
+        "Concludi il movimento estendendo anche e ginocchia per sollevare il peso il più in alto possibile. Il peso può essere riportato sulle cosce o a terra per le ripetizioni successive."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

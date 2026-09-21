@@ -21,5 +21,24 @@
     "Straight_Bar_Bench_Mid_Rows/0.jpg",
     "Straight_Bar_Bench_Mid_Rows/1.jpg"
   ],
-  "id": "Straight_Bar_Bench_Mid_Rows"
+  "id": "Straight_Bar_Bench_Mid_Rows",
+  "translations": {
+    "it": {
+      "name": "Rematore medio su panca con bilanciere",
+      "instructions": [
+        "Posiziona un bilanciere carico sull'estremità di una panca. In piedi sulla panca dietro la barra, impugna con una presa media e prona. Stai con i fianchi indietro e il petto in alto, mantenendo una colonna neutra. Questa sarà la tua posizione di partenza.",
+        "Tira la barra verso il busto retraendo le scapole e flettendo i gomiti. Usa un movimento controllato, senza strattoni.",
+        "Dopo una breve pausa, riporta lentamente la barra alla posizione di partenza, assicurandoti di scendere completamente."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "postura",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

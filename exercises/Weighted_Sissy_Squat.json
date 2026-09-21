@@ -23,5 +23,24 @@
     "Weighted_Sissy_Squat/0.jpg",
     "Weighted_Sissy_Squat/1.jpg"
   ],
-  "id": "Weighted_Sissy_Squat"
+  "id": "Weighted_Sissy_Squat",
+  "translations": {
+    "it": {
+      "name": "Sissy squat con peso",
+      "instructions": [
+        "In piedi, con i piedi alla larghezza delle spalle e le punte sollevate, usa una mano per tenerti ai montanti di un rack per squat e il braccio opposto per tenere un disco sopra il petto. Questa è la tua posizione di partenza.",
+        "Mentre usi un braccio per sostenerti, piega le ginocchia e abbassa lentamente il busto verso il suolo portando il bacino e le ginocchia in avanti. Inspira mentre scendi e fermati quando cosce e gambe formano quasi un angolo di 90 gradi. Mantieni la posizione di allungamento per un secondo.",
+        "Dopo un secondo di mantenimento, usa i muscoli della coscia per riportare il busto alla posizione di partenza. Espira mentre sali.",
+        "Ripeti per il numero di volte consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "eccentrica"
+    ]
+  }
 }

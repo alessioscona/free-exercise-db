@@ -20,5 +20,24 @@
     "Overhead_Triceps/0.jpg",
     "Overhead_Triceps/1.jpg"
   ],
-  "id": "Overhead_Triceps"
+  "id": "Overhead_Triceps",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei tricipiti sopra la testa",
+      "instructions": [
+        "Siediti dritto sul pavimento con il partner dietro di te. Solleva un braccio dritto verso l'alto e fletti il gomito, cercando di toccare la schiena con la mano. Il tuo partner deve tenere il gomito e il polso. Questa sarà la tua posizione di partenza.",
+        "Cerca di estendere il braccio dritto verso l'alto mentre il partner te lo impedisce.",
+        "Dopo 10-20 secondi, rilascia il braccio e lascia che il partner allunghi ulteriormente il tricipite applicando una pressione delicata sul polso. Mantieni per 10-20 secondi, poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "gomito",
+      "spalla",
+      "mobilita"
+    ]
+  }
 }

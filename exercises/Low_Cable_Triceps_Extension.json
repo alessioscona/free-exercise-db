@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Select the desired weight and lay down face up on the bench of a seated row machine that has a rope attached to it. Your head should be pointing towards the attachment.",
     "Grab the outside of the rope ends with your palms facing each other (neutral grip).",
@@ -23,5 +21,26 @@
     "Low_Cable_Triceps_Extension/0.jpg",
     "Low_Cable_Triceps_Extension/1.jpg"
   ],
-  "id": "Low_Cable_Triceps_Extension"
+  "id": "Low_Cable_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti ai cavi bassi",
+      "instructions": [
+        "Seleziona il peso desiderato e sdraiati supino sulla panca di una macchina per rematore seduto dotata di una corda. La testa deve essere rivolta verso l'attacco.",
+        "Afferra l'esterno delle estremità della corda con i palmi rivolti l'uno verso l'altro (presa neutra).",
+        "Posiziona i gomiti in modo che siano flessi a 90 gradi e le braccia siano perpendicolari (angolo di 90 gradi) al busto. Consiglio: mantieni i gomiti vicini al corpo e assicurati che le braccia puntino verso il soffitto mentre gli avambracci puntano verso la carrucola sopra la testa. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, estendi gli avambracci fino a renderli dritti e verticali. Le braccia e i gomiti rimangono fermi per tutta l'esecuzione del movimento. Solo gli avambracci devono muoversi. Contrai con forza i tricipiti per un secondo.",
+        "Mentre inspiri, ritorna lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "gomito",
+      "concentrica"
+    ]
+  }
 }

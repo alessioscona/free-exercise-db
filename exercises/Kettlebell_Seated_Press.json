@@ -20,5 +20,23 @@
     "Kettlebell_Seated_Press/0.jpg",
     "Kettlebell_Seated_Press/1.jpg"
   ],
-  "id": "Kettlebell_Seated_Press"
+  "id": "Kettlebell_Seated_Press",
+  "translations": {
+    "it": {
+      "name": "Press da seduto con kettlebell",
+      "instructions": [
+        "Siediti a terra e divarica le gambe in modo confortevole.",
+        "Porta un kettlebell alla spalla con il clean.",
+        "Spingi il kettlebell verso l'alto e in fuori fino al blocco sopra la testa. Riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -23,5 +23,25 @@
     "One_Half_Locust/0.jpg",
     "One_Half_Locust/1.jpg"
   ],
-  "id": "One_Half_Locust"
+  "id": "One_Half_Locust",
+  "translations": {
+    "it": {
+      "name": "Mezza Locusta",
+      "instructions": [
+        "Sdraiati prono sul pavimento.",
+        "Metti la mano sinistra sotto l'anca sinistra per proteggere l'anca e il pube.",
+        "Piega il ginocchio destro in modo da poter afferrare il piede con la mano destra.",
+        "Solleva il piede in aria e contemporaneamente solleva le spalle dal pavimento. Questo allunga anche il flessore dell'anca destro, il petto e le spalle. Cambia lato. Se non dà fastidio alla schiena, puoi provarlo con entrambe le braccia e le gambe contemporaneamente."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "schiena",
+      "postura"
+    ]
+  }
 }

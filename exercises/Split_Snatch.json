@@ -31,5 +31,26 @@
     "Split_Snatch/0.jpg",
     "Split_Snatch/1.jpg"
   ],
-  "id": "Split_Snatch"
+  "id": "Split_Snatch",
+  "translations": {
+    "it": {
+      "name": "Strappo in split",
+      "instructions": [
+        "Inizia con un bilanciere carico a terra. Il bilanciere deve essere vicino o a contatto con gli stinchi e va impugnato con presa ampia. I piedi devono essere direttamente sotto le anche, con le punte rivolte verso l'esterno secondo necessità. Abbassa le anche, con il petto in alto e lo sguardo rivolto in avanti. Le spalle devono essere appena davanti al bilanciere. Questa sarà la posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso la parte anteriore dei talloni, sollevando il bilanciere da terra. L'angolo della schiena deve rimanere invariato finché il bilanciere non supera le ginocchia.",
+        "Passa alla seconda tirata estendendo anche, ginocchia e caviglie, spingendo il bilanciere verso l'alto il più rapidamente possibile. Il bilanciere deve restare vicino al corpo. Al culmine dell'estensione, alza le spalle e lascia che i gomiti si flettano verso l'esterno.",
+        "Mentre sposti i piedi nella posizione di ricezione, tira con forza il corpo sotto il bilanciere mentre lo sollevi sopra la testa. I piedi devono spostarsi con forza in una posizione di split, un piede avanti e uno indietro. Ricevi il bilanciere con il corpo il più basso possibile e le braccia completamente distese sopra la testa.",
+        "Mantenendo il bilanciere allineato sopra la parte anteriore dei talloni, con testa e petto in alto, spingi attraverso i talloni per passare alla posizione eretta, unendo i piedi.",
+        "Riporta con cautela il peso a terra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }

@@ -23,5 +23,26 @@
     "Incline_Push-Up_Close-Grip/0.jpg",
     "Incline_Push-Up_Close-Grip/1.jpg"
   ],
-  "id": "Incline_Push-Up_Close-Grip"
+  "id": "Incline_Push-Up_Close-Grip",
+  "translations": {
+    "it": {
+      "name": "Piegamenti inclinati a presa stretta",
+      "instructions": [
+        "Mettiti in piedi di fronte alla barra di una Smith machine o a una piattaforma rialzata stabile a un'altezza adeguata.",
+        "Appoggia le mani una accanto all'altra sulla barra.",
+        "Posiziona i piedi indietro rispetto alla barra con le braccia e il corpo distesi. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il corpo dritto, abbassa il petto verso la barra piegando le braccia.",
+        "Riporta alla posizione di partenza estendendo i gomiti e spingendoti di nuovo verso l'alto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "gomito",
+      "core",
+      "forza"
+    ]
+  }
 }

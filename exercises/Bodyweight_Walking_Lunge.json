@@ -23,5 +23,25 @@
     "Bodyweight_Walking_Lunge/0.jpg",
     "Bodyweight_Walking_Lunge/1.jpg"
   ],
-  "id": "Bodyweight_Walking_Lunge"
+  "id": "Bodyweight_Walking_Lunge",
+  "translations": {
+    "it": {
+      "name": "Affondo camminato a corpo libero",
+      "instructions": [
+        "Inizia in piedi con i piedi alla larghezza delle spalle e le mani sui fianchi.",
+        "Fai un passo avanti con una gamba, flettendo le ginocchia per abbassare il bacino. Scendi finché il ginocchio posteriore non sfiora quasi il terreno. La postura deve rimanere eretta e il ginocchio anteriore deve restare sopra il piede anteriore.",
+        "Spingi attraverso il tallone del piede anteriore ed estendi entrambe le ginocchia per risollevarti.",
+        "Fai un passo avanti con il piede posteriore, ripetendo l'affondo sulla gamba opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

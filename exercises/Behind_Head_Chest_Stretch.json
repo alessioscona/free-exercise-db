@@ -21,5 +21,25 @@
     "Behind_Head_Chest_Stretch/0.jpg",
     "Behind_Head_Chest_Stretch/1.jpg"
   ],
-  "id": "Behind_Head_Chest_Stretch"
+  "id": "Behind_Head_Chest_Stretch",
+  "translations": {
+    "it": {
+      "name": "Stretching del petto dietro la testa",
+      "instructions": [
+        "Siediti dritto sul pavimento con il partner dietro di te.",
+        "Posiziona le mani dietro la testa e spingi i gomiti indietro il più possibile. Il partner deve tenere i tuoi gomiti. Questa sarà la tua posizione di partenza.",
+        "Tenta delicatamente di tirare i gomiti in avanti con le mani ancora dietro la testa per 10 secondi o più. Il partner deve impedire ai gomiti di muoversi.",
+        "Ora rilascia i muscoli e fai tirare delicatamente i gomiti indietro dal partner fino a dove è confortevole per te. Assicurati di avvisare il partner quando lo stretching è adeguato per evitare allungamenti eccessivi o infortuni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "allungamento",
+      "mobilita",
+      "bassa-intensita"
+    ]
+  }
 }

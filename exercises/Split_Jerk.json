@@ -24,5 +24,24 @@
     "Split_Jerk/0.jpg",
     "Split_Jerk/1.jpg"
   ],
-  "id": "Split_Jerk"
+  "id": "Split_Jerk",
+  "translations": {
+    "it": {
+      "name": "Slancio in split",
+      "instructions": [
+        "In piedi con il peso appoggiato sulla parte anteriore delle spalle, inizia con la flessione (dip). Con i piedi direttamente sotto le anche, fletti le ginocchia senza spostare le anche all'indietro.",
+        "Scendi solo leggermente e inverti la direzione con la massima potenza possibile. Spingi attraverso i talloni generando quanta più velocità e forza possibile e assicurati di spostare la testa fuori dalla traiettoria quando il bilanciere lascia le spalle. In questo momento, mentre i piedi lasciano il pavimento, i piedi devono essere portati nella posizione di ricezione il più rapidamente possibile.",
+        "Nel breve istante in cui i piedi non spingono attivamente contro la pedana, lo sforzo dell'atleta di spingere il bilanciere verso l'alto lo porterà verso il basso. I piedi devono essere portati in una posizione di split, un piede avanti e uno indietro, con le ginocchia parzialmente flesse. Ricevi il bilanciere con le braccia bloccate distese sopra la testa.",
+        "Riporta il corpo in posizione eretta, unendo i piedi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

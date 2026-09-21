@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "adductors"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit on the floor with your knees bent and feet together.",
     "Interlock your fingers behind your head. This will be your starting position.",
@@ -20,5 +18,24 @@
     "Groin_and_Back_Stretch/0.jpg",
     "Groin_and_Back_Stretch/1.jpg"
   ],
-  "id": "Groin_and_Back_Stretch"
+  "id": "Groin_and_Back_Stretch",
+  "translations": {
+    "it": {
+      "name": "Stretching per inguine e schiena",
+      "instructions": [
+        "Siediti sul pavimento con le ginocchia piegate e i piedi uniti.",
+        "Intreccia le dita dietro la testa. Questa sarà la tua posizione di partenza.",
+        "Fletti il busto verso il basso, portando i gomiti all'interno delle cosce. Dopo una breve pausa, torna alla posizione di partenza con la testa alta e la schiena dritta. Ripeti per 10-20 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "mobilita",
+      "lombare",
+      "schiena"
+    ]
+  }
 }

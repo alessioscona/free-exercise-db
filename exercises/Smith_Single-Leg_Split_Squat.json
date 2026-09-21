@@ -26,5 +26,28 @@
     "Smith_Single-Leg_Split_Squat/0.jpg",
     "Smith_Single-Leg_Split_Squat/1.jpg"
   ],
-  "id": "Smith_Single-Leg_Split_Squat"
+  "id": "Smith_Single-Leg_Split_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat split a una gamba alla macchina Smith",
+      "instructions": [
+        "Per iniziare, posiziona una panca piatta a 60-90 cm dietro la macchina Smith. Poi imposta il bilanciere all'altezza che meglio corrisponde alla tua statura. Una volta scelta l'altezza corretta e caricato il bilanciere, entra sotto la barra e appoggia il retro delle spalle (poco sotto il collo) sotto di essa.",
+        "Afferra il bilanciere con entrambe le braccia ai lati (palmi rivolti in avanti), sbloccalo e sollevalo dal supporto spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Posiziona le gambe mettendo un piede leggermente avanti sotto il bilanciere ed estendendo l'altra gamba indietro, appoggiando il collo del piede sulla panca. Questa sarà la tua posizione di partenza.",
+        "Inizia ad abbassare lentamente il bilanciere piegando il ginocchio mentre mantieni una postura dritta con la testa in alto. Continua a scendere finché l'angolo tra la coscia e il polpaccio diventa poco meno di 90 gradi (punto in cui le cosce sono sotto il parallelo rispetto al pavimento). Inspira durante questa porzione del movimento. Consiglio: se hai eseguito l'esercizio correttamente, la parte anteriore del ginocchio deve formare una linea immaginaria retta con le dita dei piedi, perpendicolare al fronte. Se il ginocchio supera quella linea immaginaria (se va oltre le dita dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a sollevare il bilanciere mentre espiri, spingendo il pavimento principalmente con il tallone del piede, raddrizzando di nuovo la gamba e tornando alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia gamba e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "carico-progressivo",
+      "controllo-motorio"
+    ]
+  }
 }

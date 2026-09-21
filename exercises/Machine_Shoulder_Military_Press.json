@@ -22,5 +22,25 @@
     "Machine_Shoulder_Military_Press/0.jpg",
     "Machine_Shoulder_Military_Press/1.jpg"
   ],
-  "id": "Machine_Shoulder_Military_Press"
+  "id": "Machine_Shoulder_Military_Press",
+  "translations": {
+    "it": {
+      "name": "Military press alla macchina",
+      "instructions": [
+        "Siediti sulla macchina per la shoulder press e seleziona il carico.",
+        "Afferra le maniglie ai tuoi lati mantenendo i gomiti piegati e allineati al busto. Questa sarà la tua posizione di partenza.",
+        "Ora solleva le maniglie mentre espiri ed estendi completamente le braccia. In cima alla posizione assicurati di mantenere la contrazione per un secondo.",
+        "Abbassa lentamente le maniglie tornando alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

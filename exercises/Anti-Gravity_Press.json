@@ -23,5 +23,24 @@
     "Anti-Gravity_Press/0.jpg",
     "Anti-Gravity_Press/1.jpg"
   ],
-  "id": "Anti-Gravity_Press"
+  "id": "Anti-Gravity_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione antigravità",
+      "instructions": [
+        "Posiziona un bilanciere a terra dietro la testa di una panca inclinata.",
+        "Sdraiati sulla panca a faccia in giù. Con presa prona, solleva il bilanciere da terra. Fletti i gomiti eseguendo un curl inverso per portare il bilanciere vicino al petto. Questa sarà la tua posizione di partenza.",
+        "Per iniziare, spingi il bilanciere in avanti davanti alla testa estendendo i gomiti. Mantieni le braccia parallele al suolo per tutto il movimento.",
+        "Riporta alla posizione di partenza e ripeti per completare la serie."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

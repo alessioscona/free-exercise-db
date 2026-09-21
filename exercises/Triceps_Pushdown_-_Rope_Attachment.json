@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Attach a rope attachment to a high pulley and grab with a neutral grip (palms facing each other).",
     "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the rope with the palms facing each other. This is your starting position.",
@@ -22,5 +20,26 @@
     "Triceps_Pushdown_-_Rope_Attachment/0.jpg",
     "Triceps_Pushdown_-_Rope_Attachment/1.jpg"
   ],
-  "id": "Triceps_Pushdown_-_Rope_Attachment"
+  "id": "Triceps_Pushdown_-_Rope_Attachment",
+  "translations": {
+    "it": {
+      "name": "Estensione per tricipiti verso il basso con corda",
+      "instructions": [
+        "Fissa un accessorio a corda a una puleggia alta e afferralo con presa neutra (palmi rivolti l'uno verso l'altro).",
+        "Rimani in piedi con il busto dritto e una piccolissima inclinazione in avanti, porta le parti superiori delle braccia vicine al corpo e perpendicolari al pavimento. Gli avambracci devono puntare verso l'alto in direzione della puleggia mentre tengono la corda con i palmi rivolti l'uno verso l'altro. Questa è la tua posizione di partenza.",
+        "Usando i tricipiti, porta la corda verso il basso mentre porti ciascun lato della corda al fianco delle cosce. Alla fine del movimento le braccia sono completamente estese e perpendicolari al pavimento. Le parti superiori delle braccia devono rimanere sempre ferme accanto al busto e devono muoversi solo gli avambracci. Espira mentre esegui questo movimento.",
+        "Dopo aver mantenuto per un secondo la posizione di contrazione, riporta lentamente la corda al punto di partenza. Inspira mentre esegui questo passaggio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "forza",
+      "controllo-motorio",
+      "carico-progressivo"
+    ]
+  }
 }

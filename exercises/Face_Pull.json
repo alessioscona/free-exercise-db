@@ -18,5 +18,21 @@
     "Face_Pull/0.jpg",
     "Face_Pull/1.jpg"
   ],
-  "id": "Face_Pull"
+  "id": "Face_Pull",
+  "translations": {
+    "it": {
+      "name": "Face Pull",
+      "instructions": [
+        "Di fronte a una carrucola alta con una corda o doppie maniglie, tira il peso direttamente verso il viso, separando le mani mentre lo fai. Mantieni i bracci paralleli al terreno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "postura",
+      "stabilizzazione"
+    ]
+  }
 }

@@ -21,5 +21,25 @@
     "Ab_Roller/0.jpg",
     "Ab_Roller/1.jpg"
   ],
-  "id": "Ab_Roller"
+  "id": "Ab_Roller",
+  "translations": {
+    "it": {
+      "name": "Ab Roller",
+      "instructions": [
+        "Impugna l'Ab Roller con entrambe le mani e inginocchiati a terra.",
+        "Ora posiziona l'Ab Roller a terra davanti a te, in modo da trovarti in appoggio su mani e ginocchia (come nella posizione di push up in ginocchio). Questa sarà la tua posizione di partenza.",
+        "Fai rotolare lentamente l'Ab Roller in avanti, distendendo il corpo in posizione allineata. Consiglio: scendi il più possibile senza toccare il suolo con il corpo. Inspira durante questa fase del movimento.",
+        "Dopo una pausa nella posizione di massima estensione, inizia a riportarti alla posizione di partenza mentre espiri. Consiglio: procedi lentamente e mantieni gli addominali contratti in ogni momento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "carico-progressivo"
+    ]
+  }
 }

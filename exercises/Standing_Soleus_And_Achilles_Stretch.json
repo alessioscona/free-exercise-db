@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand with your feet hip-distance apart, one foot slightly in front of the other.",
     "Bend both knees, keeping your back heel on the floor. Switch sides."
@@ -19,5 +17,22 @@
     "Standing_Soleus_And_Achilles_Stretch/0.jpg",
     "Standing_Soleus_And_Achilles_Stretch/1.jpg"
   ],
-  "id": "Standing_Soleus_And_Achilles_Stretch"
+  "id": "Standing_Soleus_And_Achilles_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento di soleo e Achille in piedi",
+      "instructions": [
+        "Inizia in piedi con i piedi alla distanza dei fianchi, un piede leggermente davanti all'altro.",
+        "Piega entrambe le ginocchia, mantenendo il tallone posteriore a terra. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

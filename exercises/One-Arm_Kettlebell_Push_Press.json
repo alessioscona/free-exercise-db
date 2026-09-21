@@ -22,5 +22,23 @@
     "One-Arm_Kettlebell_Push_Press/0.jpg",
     "One-Arm_Kettlebell_Push_Press/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Push_Press"
+  "id": "One-Arm_Kettlebell_Push_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione con slancio a un braccio con kettlebell",
+      "instructions": [
+        "Tieni un kettlebell per la maniglia. Porta il kettlebell alla spalla estendendo gambe e anche mentre tiri il kettlebell verso la spalla. Ruota il polso durante il movimento, in modo che il palmo sia rivolto in avanti. Questa sarà la tua posizione di partenza.",
+        "Abbassa il corpo flettendo le ginocchia, mantenendo il busto eretto.",
+        "Inverti immediatamente il movimento, spingendo attraverso i talloni, in pratica saltando per creare slancio. Mentre lo fai, spingi il kettlebell sopra la testa fino a completa estensione estendendo le braccia, usando lo slancio del corpo per muovere il peso. Abbassa il peso per eseguire la ripetizione successiva."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

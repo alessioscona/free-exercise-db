@@ -23,5 +23,25 @@
     "Smith_Machine_Decline_Press/0.jpg",
     "Smith_Machine_Decline_Press/1.jpg"
   ],
-  "id": "Smith_Machine_Decline_Press"
+  "id": "Smith_Machine_Decline_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni su panca declinata alla Smith Machine",
+      "instructions": [
+        "Posiziona una panca declinata nel rack in modo che il bilanciere sia sopra il petto. Carica un peso adeguato e prendi posto sulla panca.",
+        "Ruota il bilanciere per sganciarlo dal rack ed estendi completamente le braccia. La schiena deve essere leggermente inarcata e le scapole retratte. Questa sarà la posizione di partenza.",
+        "Inizia il movimento flettendo le braccia, abbassando il bilanciere al petto.",
+        "Fai una breve pausa, poi estendi le braccia per spingere il peso alla posizione di partenza.",
+        "Dopo aver completato il numero desiderato di ripetizioni, ruota il bilanciere per riporre il peso nel rack."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

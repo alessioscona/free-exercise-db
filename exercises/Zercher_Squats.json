@@ -25,5 +25,27 @@
     "Zercher_Squats/0.jpg",
     "Zercher_Squats/1.jpg"
   ],
-  "id": "Zercher_Squats"
+  "id": "Zercher_Squats",
+  "translations": {
+    "it": {
+      "name": "Squat Zercher",
+      "instructions": [
+        "Questo esercizio va eseguito preferibilmente all'interno di un rack per squat per motivi di sicurezza. Per iniziare, posiziona prima il bilanciere su un rack all'altezza più adatta alla tua statura. L'altezza corretta deve essere al di sopra della vita ma al di sotto del petto. Una volta scelta l'altezza corretta e caricato il bilanciere, intreccia le mani e appoggia il bilanciere sopra le braccia, tra l'avambraccio e la parte superiore del braccio.",
+        "Solleva il bilanciere in modo che sia appoggiato sopra gli avambracci. Se tieni il bilanciere correttamente, deve sembrare che tu abbia le braccia incrociate ma con un bilanciere che le attraversa.",
+        "Allontanati dal rack e posiziona le gambe con una stance media alla larghezza delle spalle e le punte dei piedi leggermente rivolte verso l'esterno. Mantieni sempre la testa alta, perché guardare in basso ti farà perdere l'equilibrio, e mantieni anche la schiena dritta. Questa sarà la tua posizione di partenza. (Nota: ai fini di questa descrizione utilizzeremo la stance media sopra descritta, che mira a uno sviluppo generale; tuttavia puoi scegliere una qualsiasi delle tre stance descritte nella sezione dedicata alla posizione dei piedi).",
+        "Inizia ad abbassare il bilanciere piegando le ginocchia mentre mantieni una postura dritta con la testa alta. Continua a scendere finché l'angolo tra la coscia e i polpacci diventa leggermente inferiore a 90 gradi (punto in cui le cosce sono sotto il parallelo rispetto al pavimento). Inspira durante questa porzione del movimento. Consiglio: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia deve formare una linea retta immaginaria con le punte dei piedi, perpendicolare alla parte anteriore. Se le ginocchia superano quella linea immaginaria (se vanno oltre le punte dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a sollevare il bilanciere espirando, spingendo il pavimento principalmente con l'avampiede mentre distendi di nuovo le gambe e torni alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

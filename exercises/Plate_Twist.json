@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie down on the floor or an exercise mat with your legs fully extended and your upper body upright. Grab the plate by its sides with both hands out in front of your abdominals with your arms slightly bent.",
     "Slowly cross your legs near your ankles and lift them up off the ground. Your knees should also be bent slightly. Note: Move your upper body back slightly to help keep you balanced turning this exercise. This is the starting position.",
@@ -22,5 +20,25 @@
     "Plate_Twist/0.jpg",
     "Plate_Twist/1.jpg"
   ],
-  "id": "Plate_Twist"
+  "id": "Plate_Twist",
+  "translations": {
+    "it": {
+      "name": "Torsione con disco",
+      "instructions": [
+        "Sdraiati sul pavimento o su un tappetino con le gambe completamente estese e il busto eretto. Afferra il disco ai lati con entrambe le mani davanti agli addominali e le braccia leggermente piegate.",
+        "Incrocia lentamente le gambe all'altezza delle caviglie e sollevale da terra. Anche le ginocchia devono essere leggermente piegate. Nota: sposta leggermente il busto indietro per aiutarti a mantenere l'equilibrio durante questo esercizio. Questa è la posizione di partenza.",
+        "Sposta il disco verso il lato sinistro e tocca il pavimento con esso. Espira mentre esegui questo movimento.",
+        "Riporta alla posizione di partenza inspirando, poi ripeti il movimento ma questa volta verso il lato destro del corpo. Consiglio: usa sempre un movimento lento e controllato. I movimenti bruschi possono lesionare la schiena.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "schiena"
+    ]
+  }
 }

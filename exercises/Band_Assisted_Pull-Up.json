@@ -23,5 +23,25 @@
     "Band_Assisted_Pull-Up/0.jpg",
     "Band_Assisted_Pull-Up/1.jpg"
   ],
-  "id": "Band_Assisted_Pull-Up"
+  "id": "Band_Assisted_Pull-Up",
+  "translations": {
+    "it": {
+      "name": "Trazioni assistite con elastico",
+      "instructions": [
+        "Avvolgi l'elastico attorno al centro della sbarra per trazioni. Puoi usare elastici diversi per ottenere livelli di assistenza differenti.",
+        "Tira verso il basso l'estremità dell'elastico e inserisci un ginocchio piegato nell'asola, assicurandoti che non scivoli fuori. Impugna la sbarra con presa da media a larga. Questa sarà la tua posizione di partenza.",
+        "Tirati verso l'alto contraendo i dorsali mentre fletti i gomiti. I gomiti devono essere portati verso i fianchi. Tira verso la parte anteriore, cercando di portare il mento sopra la sbarra. Evita movimenti di oscillazione o strattoni.",
+        "Dopo una breve pausa, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

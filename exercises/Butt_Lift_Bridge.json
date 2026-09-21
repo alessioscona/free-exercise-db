@@ -20,5 +20,24 @@
     "Butt_Lift_Bridge/0.jpg",
     "Butt_Lift_Bridge/1.jpg"
   ],
-  "id": "Butt_Lift_Bridge"
+  "id": "Butt_Lift_Bridge",
+  "translations": {
+    "it": {
+      "name": "Sollevamento dei glutei (ponte)",
+      "instructions": [
+        "Sdraiati supino sul pavimento con le mani lungo i fianchi e le ginocchia piegate. I piedi devono essere posizionati circa alla larghezza delle spalle. Questa sarà la posizione di partenza.",
+        "Spingendo principalmente con i talloni, solleva i fianchi da terra mantenendo la schiena dritta. Espira durante questa parte del movimento e mantieni in alto per un secondo.",
+        "Torna lentamente alla posizione di partenza mentre inspiri."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "core",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

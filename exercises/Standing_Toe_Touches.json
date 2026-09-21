@@ -19,5 +19,22 @@
     "Standing_Toe_Touches/0.jpg",
     "Standing_Toe_Touches/1.jpg"
   ],
-  "id": "Standing_Toe_Touches"
+  "id": "Standing_Toe_Touches",
+  "translations": {
+    "it": {
+      "name": "Tocco delle punte dei piedi in piedi",
+      "instructions": [
+        "Inizia in piedi con un po' di spazio davanti e dietro di te.",
+        "Piega il busto in avanti, mantenendo le gambe dritte, finché puoi rilassarti e lasciare che la parte superiore del corpo penda davanti a te. Lascia che le braccia e le mani pendano naturalmente. Mantieni per 10-20 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "lombare",
+      "schiena"
+    ]
+  }
 }

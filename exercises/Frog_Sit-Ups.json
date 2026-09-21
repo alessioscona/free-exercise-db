@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie with your back flat on the floor (or exercise mat) and your legs extended in front of you.",
     "Now bend at the knees and place your outer thighs by the floor (or mat) as you make the soles of your feet touch each other.",
@@ -24,5 +22,27 @@
     "Frog_Sit-Ups/0.jpg",
     "Frog_Sit-Ups/1.jpg"
   ],
-  "id": "Frog_Sit-Ups"
+  "id": "Frog_Sit-Ups",
+  "translations": {
+    "it": {
+      "name": "Sit-Up della Rana",
+      "instructions": [
+        "Sdraiati con la schiena piatta sul pavimento (o sul tappetino) e le gambe estese davanti a te.",
+        "Ora piega le ginocchia e appoggia la parte esterna delle cosce al pavimento (o al tappetino) facendo toccare tra loro le piante dei piedi.",
+        "Ora cerca di spingere entrambe le piante dei piedi e di avvicinarle il più possibile a te mantenendo la parte esterna delle cosce sul pavimento (o almeno quasi a contatto). Suggerimento: in questa posizione le gambe devono formare una figura a rombo.",
+        "Ora incrocia le braccia davanti a te toccando le spalle opposte. Questa sarà la tua posizione di partenza.",
+        "Espirando, appiattisci i lombari sul pavimento mentre sollevi il busto con una flessione. Suggerimento: sarà come eseguire il primo quarto di movimento di un sit-up. Mantieni la posizione in alto per un secondo.",
+        "Inspirando, torna lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

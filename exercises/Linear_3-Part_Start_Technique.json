@@ -22,5 +22,24 @@
     "Linear_3-Part_Start_Technique/0.jpg",
     "Linear_3-Part_Start_Technique/1.jpg"
   ],
-  "id": "Linear_3-Part_Start_Technique"
+  "id": "Linear_3-Part_Start_Technique",
+  "translations": {
+    "it": {
+      "name": "Tecnica di partenza lineare in 3 fasi",
+      "instructions": [
+        "Questo esercizio ti aiuta ad accelerare il più rapidamente possibile in uno sprint da fermo. È utile partire da una linea. Inizia con entrambi i piedi sulla linea. Posiziona il piede sinistro con l'alluce accanto alla caviglia destra. Posiziona il piede destro 10-15 cm dietro il sinistro.",
+        "Appoggia la mano destra sulla linea e avvicina il naso al ginocchio sinistro.",
+        "Accovacciati mentre ti inclini in avanti, con la testa più bassa delle anche e il peso caricato sulla gamba sinistra. Questa sarà la tua posizione di partenza.",
+        "Solleva la mano sinistra in modo che sia parallela al terreno, puntata dietro di te, ed esplodi quando sei pronto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "catena-cinetica"
+    ]
+  }
 }

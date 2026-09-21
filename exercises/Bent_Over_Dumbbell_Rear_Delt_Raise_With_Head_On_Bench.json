@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand up straight while holding a dumbbell in each hand and with an incline bench in front of you.",
     "While keeping your back straight and maintaining the natural arch of your back, lean forward until your forehead touches the bench in front of you. Let the arms hang in front of you perpendicular to the ground. The palms of your hands should be facing each other and your torso should be parallel to the floor. This will be your starting position.",
@@ -22,5 +20,26 @@
     "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/0.jpg",
     "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/1.jpg"
   ],
-  "id": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench"
+  "id": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench",
+  "translations": {
+    "it": {
+      "name": "Alzate Posteriori con Manubri a Busto Flesso con la Testa sulla Panca",
+      "instructions": [
+        "Stai in piedi dritto tenendo un manubrio in ciascuna mano, con una panca inclinata davanti a te.",
+        "Mantenendo la schiena dritta e la sua curva naturale, piegati in avanti finché la fronte non tocca la panca davanti a te. Lascia pendere le braccia davanti a te, perpendicolari al terreno. I palmi delle mani devono essere rivolti l'uno verso l'altro e il busto deve essere parallelo al pavimento. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il busto in avanti e fermo, con le braccia distese e una leggera piega ai gomiti, solleva i manubri lateralmente finché entrambe le braccia non sono parallele al pavimento. Espira mentre sollevi i pesi. Attenzione: evita di far oscillare il busto o di portare le braccia indietro invece che di lato.",
+        "Dopo una contrazione di un secondo nella fase alta, abbassa lentamente i manubri alla posizione di partenza.",
+        "Ripeti il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "postura",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

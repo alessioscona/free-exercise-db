@@ -25,5 +25,22 @@
     "Snatch_Deadlift/0.jpg",
     "Snatch_Deadlift/1.jpg"
   ],
-  "id": "Snatch_Deadlift"
+  "id": "Snatch_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco da terra snatch",
+      "instructions": [
+        "Lo stacco da terra snatch rinforza la prima tirata dello snatch. Inizia con una presa ampia da snatch con il bilanciere appoggiato sulla piattaforma. I piedi devono essere direttamente sotto le anche, con le punte rivolte verso l'esterno. Accovacciati verso il bilanciere, mantenendo la schiena in estensione assoluta con la testa rivolta in avanti.",
+        "Inizia il movimento spingendo attraverso i talloni e sollevando le anche. L'angolo della schiena deve rimanere invariato finché il bilanciere non supera le ginocchia.",
+        "A quel punto, spingi le anche in avanti contro il bilanciere mentre ti inclini indietro. Riporta il bilanciere sulla piattaforma invertendo il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

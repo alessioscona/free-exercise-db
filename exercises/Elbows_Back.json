@@ -20,5 +20,23 @@
     "Elbows_Back/0.jpg",
     "Elbows_Back/1.jpg"
   ],
-  "id": "Elbows_Back"
+  "id": "Elbows_Back",
+  "translations": {
+    "it": {
+      "name": "Gomiti indietro",
+      "instructions": [
+        "Stai in piedi dritto.",
+        "Appoggia entrambe le mani sulla zona lombare, con le dita rivolte verso il basso e i gomiti verso l'esterno.",
+        "Poi tira delicatamente i gomiti indietro cercando di avvicinarli tra loro."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "spalla",
+      "postura"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Take a slightly wider than hip distance stance with your knees slightly bent.",
     "Place your right hand on your right hip to support the spine.",
@@ -21,5 +19,25 @@
     "Standing_Lateral_Stretch/0.jpg",
     "Standing_Lateral_Stretch/1.jpg"
   ],
-  "id": "Standing_Lateral_Stretch"
+  "id": "Standing_Lateral_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento laterale in piedi",
+      "instructions": [
+        "Assumi una posizione con i piedi leggermente più larghi delle anche e le ginocchia leggermente piegate.",
+        "Appoggia la mano destra sull'anca destra per sostenere la colonna.",
+        "Solleva il braccio sinistro in linea verticale e porta la mano sinistra dietro la testa. Mantienila lì mentre inclini il busto verso destra.",
+        "Mantieni il peso distribuito uniformemente su entrambe le gambe (non caricare sull'anca sinistra). Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "allungamento",
+      "mobilita",
+      "postura"
+    ]
+  }
 }

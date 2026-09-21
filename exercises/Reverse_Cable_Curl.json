@@ -21,5 +21,25 @@
     "Reverse_Cable_Curl/0.jpg",
     "Reverse_Cable_Curl/1.jpg"
   ],
-  "id": "Reverse_Cable_Curl"
+  "id": "Reverse_Cable_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl inverso ai cavi",
+      "instructions": [
+        "Stai in piedi con il busto eretto mentre tieni un accessorio a barra collegato a una carrucola bassa usando una presa prona (palmi verso il basso) e alla larghezza delle spalle. Assicurati anche di mantenere i gomiti vicini al busto. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia superiori ferme, esegui il curl dei pesi contraendo i bicipiti mentre espiri. Solo gli avambracci devono muoversi. Continua il movimento finché i bicipiti non sono completamente contratti e la barra è all'altezza delle spalle. Mantieni la posizione contratta per un secondo mentre contrai il muscolo.",
+        "Inizia lentamente a riportare la barra alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "polso",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -23,5 +23,23 @@
     "Open_Palm_Kettlebell_Clean/0.jpg",
     "Open_Palm_Kettlebell_Clean/1.jpg"
   ],
-  "id": "Open_Palm_Kettlebell_Clean"
+  "id": "Open_Palm_Kettlebell_Clean",
+  "translations": {
+    "it": {
+      "name": "Clean con kettlebell a palmo aperto",
+      "instructions": [
+        "Posiziona un kettlebell tra i piedi. Esegui il clean del kettlebell estendendo gambe e anche mentre sollevi il kettlebell verso le spalle.",
+        "Rilascia il kettlebell mentre sale e lascialo ruotare in modo che la sfera del kettlebell atterri nei palmi delle mani.",
+        "Rilascia il kettlebell davanti a te e afferra la maniglia con entrambe le mani. Abbassa il kettlebell alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie sideways on a flat bench with one arm holding a dumbbell and the other hand on top of the bench folded so that you can rest your head on it.",
     "Bend the elbows of the arm holding the dumbbell so that it creates a 90-degree angle between the upper arm and the forearm. Tip: Keep the arm parallel to your torso.",
@@ -23,5 +21,26 @@
     "External_Rotation/0.jpg",
     "External_Rotation/1.jpg"
   ],
-  "id": "External_Rotation"
+  "id": "External_Rotation",
+  "translations": {
+    "it": {
+      "name": "Rotazione Esterna",
+      "instructions": [
+        "Sdraiati su un fianco su una panca piana con un braccio che impugna un manubrio e l'altra mano appoggiata sopra la panca, piegata in modo da potervi appoggiare la testa.",
+        "Piega il gomito del braccio che impugna il manubrio in modo da creare un angolo di 90 gradi tra braccio e avambraccio. Suggerimento: mantieni il braccio parallelo al busto.",
+        "Ora piega il gomito mantenendo fermo il braccio. In questo modo l'avambraccio sarà parallelo al pavimento e perpendicolare al busto (Suggerimento: quindi l'avambraccio sarà direttamente davanti a te). Il braccio resterà fermo accanto al busto e dovrà essere parallelo al pavimento (allineato al busto in ogni momento). Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, ruota esternamente l'avambraccio in modo che il manubrio venga sollevato con un movimento a semicerchio, mantenendo l'angolo di 90 gradi tra braccio e avambraccio. Continua questa rotazione esterna finché l'avambraccio è perpendicolare al pavimento e il busto è rivolto verso il soffitto. A questo punto mantieni la contrazione per un secondo.",
+        "Mentre inspiri, torna lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato, poi passa all'altro braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

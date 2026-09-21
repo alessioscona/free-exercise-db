@@ -20,5 +20,23 @@
     "Pull_Through/0.jpg",
     "Pull_Through/1.jpg"
   ],
-  "id": "Pull_Through"
+  "id": "Pull_Through",
+  "translations": {
+    "it": {
+      "name": "Trazione tra le gambe al cavo",
+      "instructions": [
+        "Inizia in piedi a qualche passo davanti a una carrucola bassa con una corda o una maniglia agganciata. Volgi le spalle alla macchina, a cavallo del cavo, con i piedi ben divaricati.",
+        "Inizia il movimento passando con le braccia tra le gambe il più possibile, flettendo le anche. Mantieni le ginocchia leggermente piegate. Mantenendo le braccia distese, estendi attraverso l'anca per raddrizzarti in piedi. Evita di tirare verso l'alto con le spalle; tutto il movimento deve originare dalle anche."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "catena-cinetica",
+      "controllo-motorio"
+    ]
+  }
 }

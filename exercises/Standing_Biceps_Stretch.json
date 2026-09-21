@@ -20,5 +20,23 @@
     "Standing_Biceps_Stretch/0.jpg",
     "Standing_Biceps_Stretch/1.jpg"
   ],
-  "id": "Standing_Biceps_Stretch"
+  "id": "Standing_Biceps_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei bicipiti in piedi",
+      "instructions": [
+        "Intreccia le mani dietro la schiena con i palmi uniti, raddrizza le braccia e poi ruotale in modo che i palmi siano rivolti verso il basso.",
+        "Solleva le braccia e mantieni finché non senti un allungamento nei bicipiti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "spalla",
+      "gomito",
+      "mobilita"
+    ]
+  }
 }

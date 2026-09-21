@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Adjust the barbell on the smith machine to fit your height and align a raised platform right under the bar.",
     "Stand on the platform with the heels of your feet secured on top of it with the balls of your feet extending off it. Position your toes facing forward with a shoulder width stance.",
@@ -23,5 +21,26 @@
     "Smith_Machine_Reverse_Calf_Raises/0.jpg",
     "Smith_Machine_Reverse_Calf_Raises/1.jpg"
   ],
-  "id": "Smith_Machine_Reverse_Calf_Raises"
+  "id": "Smith_Machine_Reverse_Calf_Raises",
+  "translations": {
+    "it": {
+      "name": "Sollevamenti dei polpacci inversi alla Smith Machine",
+      "instructions": [
+        "Regola il bilanciere sulla Smith Machine in base alla tua altezza e allinea una piattaforma rialzata proprio sotto il bilanciere.",
+        "Sali sulla piattaforma con i talloni dei piedi appoggiati sopra di essa e le punte dei piedi che sporgono oltre il bordo. Posiziona le dita dei piedi rivolte in avanti con una stance alla larghezza delle spalle.",
+        "Ora posiziona le spalle sotto il bilanciere mantenendo la posizione dei piedi descritta e spingi il bilanciere verso l'alto estendendo le anche e le ginocchia finché il busto è in posizione eretta. Le ginocchia devono rimanere leggermente piegate; mai bloccate. Questa sarà la tua posizione di partenza. Suggerimento: il bilanciere sulla schiena serve solo per l'equilibrio.",
+        "Solleva le punte dei piedi mentre espiri estendendo le dita dei piedi il più in alto possibile e contraendo i polpacci. Assicurati che il ginocchio rimanga fermo in ogni momento. Non deve esserci alcuna flessione in nessun momento. Mantieni la posizione di contrazione per un secondo prima di iniziare a scendere.",
+        "Torna lentamente alla posizione di partenza mentre inspiri abbassando le punte dei piedi e le dita.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "piede",
+      "forza"
+    ]
+  }
 }

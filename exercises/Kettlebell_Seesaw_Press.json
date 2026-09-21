@@ -20,5 +20,22 @@
     "Kettlebell_Seesaw_Press/0.jpg",
     "Kettlebell_Seesaw_Press/1.jpg"
   ],
-  "id": "Kettlebell_Seesaw_Press"
+  "id": "Kettlebell_Seesaw_Press",
+  "translations": {
+    "it": {
+      "name": "Press a seesaw con kettlebell",
+      "instructions": [
+        "Porta due kettlebell alle spalle con il clean.",
+        "Spingi un kettlebell.",
+        "Abbassa il kettlebell e spingi immediatamente l'altro. Assicurati di eseguire lo stesso numero di ripetizioni su entrambi i lati."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

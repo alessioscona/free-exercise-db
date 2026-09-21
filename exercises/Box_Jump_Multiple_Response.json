@@ -24,5 +24,23 @@
     "Box_Jump_Multiple_Response/0.jpg",
     "Box_Jump_Multiple_Response/1.jpg"
   ],
-  "id": "Box_Jump_Multiple_Response"
+  "id": "Box_Jump_Multiple_Response",
+  "translations": {
+    "it": {
+      "name": "Salto sul box (risposta multipla)",
+      "instructions": [
+        "Assumi una posizione rilassata rivolta verso il box o la piattaforma a circa un braccio di distanza. Le braccia devono essere distese lungo i fianchi e le gambe leggermente piegate.",
+        "Usa le braccia per aiutare lo slancio iniziale, salta verso l'alto e in avanti, atterrando con entrambi i piedi contemporaneamente sopra il box o la piattaforma.",
+        "Scendi o salta immediatamente giù verso il punto di partenza originale; poi ripeti la sequenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "concentrica"
+    ]
+  }
 }

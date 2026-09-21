@@ -22,5 +22,24 @@
     "Dips_-_Triceps_Version/0.jpg",
     "Dips_-_Triceps_Version/1.jpg"
   ],
-  "id": "Dips_-_Triceps_Version"
+  "id": "Dips_-_Triceps_Version",
+  "translations": {
+    "it": {
+      "name": "Dip - Versione per i tricipiti",
+      "instructions": [
+        "Per portarti nella posizione di partenza, mantieni il corpo a braccia distese con le braccia quasi bloccate sopra le parallele.",
+        "Ora inspira e abbassati lentamente verso il basso. Il busto deve rimanere eretto e i gomiti devono restare vicini al corpo. Questo aiuta a concentrare meglio il lavoro sui tricipiti. Abbassati finché non si forma un angolo di 90 gradi tra braccio e avambraccio.",
+        "Poi espira e spingi il busto verso l'alto usando i tricipiti per riportare il corpo alla posizione di partenza.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza"
+    ]
+  }
 }

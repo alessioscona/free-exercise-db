@@ -23,5 +23,25 @@
     "Weighted_Ball_Hyperextension/0.jpg",
     "Weighted_Ball_Hyperextension/1.jpg"
   ],
-  "id": "Weighted_Ball_Hyperextension"
+  "id": "Weighted_Ball_Hyperextension",
+  "translations": {
+    "it": {
+      "name": "Estensione del busto su fitball con peso",
+      "instructions": [
+        "Per iniziare, sdraiati su una fitball con il busto appoggiato alla palla e parallelo al pavimento. L'avampiede deve essere premuto contro il pavimento per aiutarti a mantenere l'equilibrio. Posiziona un disco pesato sotto il mento o dietro il collo. Questa è la posizione di partenza.",
+        "Solleva lentamente il busto flettendo la vita e la zona lombare. Ricorda di espirare durante questo movimento.",
+        "Mantieni la contrazione sui lombari per un secondo e abbassa il busto alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni raccomandato prescritto nel tuo programma."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "schiena",
+      "core",
+      "stabilizzazione"
+    ]
+  }
 }

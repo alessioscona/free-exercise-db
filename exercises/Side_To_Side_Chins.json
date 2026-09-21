@@ -27,5 +27,28 @@
     "Side_To_Side_Chins/0.jpg",
     "Side_To_Side_Chins/1.jpg"
   ],
-  "id": "Side_To_Side_Chins"
+  "id": "Side_To_Side_Chins",
+  "translations": {
+    "it": {
+      "name": "Trazioni alternate da un lato all'altro",
+      "instructions": [
+        "Afferra la sbarra per trazioni con i palmi rivolti in avanti e presa ampia.",
+        "Con entrambe le braccia estese davanti a te a impugnare la sbarra con presa ampia, porta il busto indietro di circa 30 gradi creando una curvatura nella zona lombare e spingendo il petto in fuori. Questa è la tua posizione di partenza.",
+        "Tira il busto verso l'alto inclinandoti verso il lato sinistro finché la sbarra non sfiora la parte superiore del petto, portando spalle e braccia verso il basso e indietro. Espira durante questa fase del movimento. Consiglio: concentrati sul contrarre i muscoli dorsali una volta raggiunta la posizione di massima contrazione. Il busto superiore deve rimanere fermo durante lo spostamento (nessuna oscillazione) e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro che tenere la sbarra.",
+        "Dopo un secondo di contrazione, inspira mentre torni alla posizione di partenza.",
+        "Ora tira il busto verso l'alto inclinandoti verso il lato destro finché la sbarra non sfiora la parte superiore del petto, portando spalle e braccia verso il basso e indietro. Espira durante questa fase del movimento. Consiglio: concentrati sul contrarre i muscoli dorsali una volta raggiunta la posizione di massima contrazione. Il busto superiore deve rimanere fermo durante lo spostamento e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro che tenere la sbarra.",
+        "Dopo un secondo di contrazione, inspira mentre torni alla posizione di partenza.",
+        "Ripeti i passaggi 3-6 fino a completare il numero prescritto di ripetizioni per ciascun lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

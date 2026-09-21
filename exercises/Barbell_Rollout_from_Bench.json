@@ -23,5 +23,24 @@
     "Barbell_Rollout_from_Bench/0.jpg",
     "Barbell_Rollout_from_Bench/1.jpg"
   ],
-  "id": "Barbell_Rollout_from_Bench"
+  "id": "Barbell_Rollout_from_Bench",
+  "translations": {
+    "it": {
+      "name": "Rollout con bilanciere dalla panca",
+      "instructions": [
+        "Posiziona un bilanciere carico a terra, vicino all'estremità di una panca. Inginocchiati con entrambe le gambe sulla panca e impugna il bilanciere con una presa da media a stretta. Questa sarà la tua posizione di partenza.",
+        "Per iniziare, estendi le anche per far rotolare lentamente il bilanciere in avanti. Mentre esegui il rollout, fletti la spalla per far rotolare il bilanciere sopra la testa. Assicurati che le braccia rimangano distese per tutto il movimento.",
+        "Quando il bilanciere è stato spostato il più avanti possibile, torna alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "lombare"
+    ]
+  }
 }

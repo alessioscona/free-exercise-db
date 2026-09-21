@@ -21,5 +21,25 @@
     "Single_Leg_Glute_Bridge/0.jpg",
     "Single_Leg_Glute_Bridge/1.jpg"
   ],
-  "id": "Single_Leg_Glute_Bridge"
+  "id": "Single_Leg_Glute_Bridge",
+  "translations": {
+    "it": {
+      "name": "Ponte per glutei su una gamba",
+      "instructions": [
+        "Sdraiati sul pavimento con i piedi piatti e le ginocchia piegate.",
+        "Solleva una gamba da terra, portando il ginocchio al petto. Questa sarà la posizione di partenza.",
+        "Esegui il movimento spingendo attraverso il tallone, estendendo l'anca verso l'alto e sollevando i glutei da terra.",
+        "Estendi il più possibile, fai una pausa e poi riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "core",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

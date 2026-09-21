@@ -19,5 +19,22 @@
     "One-Arm_Kettlebell_Row/0.jpg",
     "One-Arm_Kettlebell_Row/1.jpg"
   ],
-  "id": "One-Arm_Kettlebell_Row"
+  "id": "One-Arm_Kettlebell_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore a un braccio con kettlebell",
+      "instructions": [
+        "Posiziona un kettlebell davanti ai piedi. Piega leggermente le ginocchia e poi spingi il sedere indietro il più possibile mentre ti pieghi in avanti per assumere la posizione di partenza. Afferra il kettlebell e tiralo verso lo stomaco, retraendo la scapola e flettendo il gomito. Mantieni la schiena dritta. Abbassa e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "stabilizzazione",
+      "forza",
+      "postura"
+    ]
+  }
 }

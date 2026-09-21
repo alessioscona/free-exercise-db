@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Connect a standard handle attachment, and position the cable to a middle pulley position.",
     "Lie on a stability ball perpendicular to the cable and grab the handle with one hand. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable.",
@@ -24,5 +22,28 @@
     "Cable_Russian_Twists/0.jpg",
     "Cable_Russian_Twists/1.jpg"
   ],
-  "id": "Cable_Russian_Twists"
+  "id": "Cable_Russian_Twists",
+  "translations": {
+    "it": {
+      "name": "Russian twist ai cavi",
+      "instructions": [
+        "Collega un accessorio a maniglia standard e posiziona il cavo su una carrucola a metà altezza.",
+        "Sdraiati su una fitball perpendicolarmente al cavo e afferra la maniglia con una mano. Devi trovarti a circa la lunghezza di un braccio dalla carrucola, con la tensione del peso sul cavo.",
+        "Afferra la maniglia con entrambe le mani ed estendi completamente le braccia sopra il petto. Le mani devono essere direttamente in linea con la carrucola. In caso contrario, regola la carrucola verso l'alto o verso il basso finché non lo sono.",
+        "Mantieni i fianchi sollevati e gli addominali attivati. Ruota il busto lontano dalla carrucola per una rotazione di un quarto completo. Il corpo deve essere piatto dalla testa alle ginocchia.",
+        "Fermati per un momento e, in modo lento e controllato, torna alla posizione di partenza. Dovresti mantenere ancora tensione laterale sul cavo nella posizione di riposo.",
+        "Ripeti lo stesso movimento fino all'esaurimento.",
+        "Poi, riposizionati e ripeti la stessa serie di movimenti sul lato opposto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "stabilizzazione",
+      "schiena"
+    ]
+  }
 }

@@ -23,5 +23,25 @@
     "Dumbbell_Rear_Lunge/0.jpg",
     "Dumbbell_Rear_Lunge/1.jpg"
   ],
-  "id": "Dumbbell_Rear_Lunge"
+  "id": "Dumbbell_Rear_Lunge",
+  "translations": {
+    "it": {
+      "name": "Affondi posteriori con manubri",
+      "instructions": [
+        "Resta in piedi con il busto eretto tenendo due manubri ai lati del corpo. Questa sarà la tua posizione di partenza.",
+        "Fai un passo indietro con la gamba destra a circa due piedi dal piede sinistro e abbassa la parte superiore del corpo, mantenendo il busto eretto e l'equilibrio. Inspira mentre scendi. Suggerimento: come negli altri esercizi, non permettere al ginocchio di andare oltre le dita dei piedi mentre scendi, poiché ciò metterebbe uno stress eccessivo sull'articolazione del ginocchio. Assicurati di mantenere la tibia anteriore perpendicolare al terreno. Mantieni il busto eretto durante l'affondo; flessori dell'anca flessibili sono importanti. Un affondo lungo enfatizza il grande gluteo; un affondo corto enfatizza i quadricipiti.",
+        "Spingi verso l'alto e torna alla posizione di partenza mentre espiri. Suggerimento: usa l'avampiede per spingere in modo da accentuare i quadricipiti. Per concentrarti sui glutei, spingi con i talloni.",
+        "Ora ripeti con la gamba opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "equilibrio"
+    ]
+  }
 }

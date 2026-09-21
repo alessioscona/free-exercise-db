@@ -22,5 +22,24 @@
     "Single_Leg_Butt_Kick/0.jpg",
     "Single_Leg_Butt_Kick/1.jpg"
   ],
-  "id": "Single_Leg_Butt_Kick"
+  "id": "Single_Leg_Butt_Kick",
+  "translations": {
+    "it": {
+      "name": "Calcio al gluteo su una gamba",
+      "instructions": [
+        "Inizia stando in appoggio su una gamba, con il ginocchio piegato sollevato. Questa sarà la tua posizione di partenza.",
+        "Usando un salto con contromovimento, stacca verso l'alto estendendo l'anca, il ginocchio e la caviglia della gamba a terra.",
+        "Fletti immediatamente il ginocchio e cerca di toccare il gluteo con il tallone della gamba di salto.",
+        "Riporta la gamba in una posizione parzialmente piegata sotto le anche e atterra. La gamba opposta deve rimanere in una posizione relativamente invariata per tutta la durata dell'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

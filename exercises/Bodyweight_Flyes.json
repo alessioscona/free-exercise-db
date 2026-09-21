@@ -24,5 +24,26 @@
     "Bodyweight_Flyes/0.jpg",
     "Bodyweight_Flyes/1.jpg"
   ],
-  "id": "Bodyweight_Flyes"
+  "id": "Bodyweight_Flyes",
+  "translations": {
+    "it": {
+      "name": "Croci a corpo libero",
+      "instructions": [
+        "Posiziona a terra due bilancieri EZ caricati in modo uguale, uno accanto all'altro. Assicurati che possano rotolare.",
+        "Assumi una posizione di push-up sopra i bilancieri, sostenendo il tuo peso sulle punte dei piedi e sulle mani, con le braccia estese e il corpo dritto.",
+        "Appoggia le mani sui bilancieri. Questa sarà la tua posizione di partenza.",
+        "Con un movimento lento e controllato, allontana le mani dalla linea mediana del corpo, facendo rotolare i bilancieri in direzioni opposte. Inspira durante questa parte del movimento.",
+        "Dopo aver allontanato i bilancieri il più possibile, torna alla posizione di partenza riavvicinandoli. Espira durante questo movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

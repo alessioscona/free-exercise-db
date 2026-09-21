@@ -24,5 +24,24 @@
     "Stride_Jump_Crossover/0.jpg",
     "Stride_Jump_Crossover/1.jpg"
   ],
-  "id": "Stride_Jump_Crossover"
+  "id": "Stride_Jump_Crossover",
+  "translations": {
+    "it": {
+      "name": "Salto in passo incrociato",
+      "instructions": [
+        "Stai di fianco a un box con il piede interno appoggiato sopra di esso, vicino al bordo.",
+        "Inizia slanciando le braccia verso l'alto mentre spingi con la gamba appoggiata sopra, saltando verso l'alto il più possibile. Cerca di portare il ginocchio opposto verso l'alto.",
+        "Atterra nella posizione opposta a quella di partenza, sul lato opposto del box. Il piede che inizialmente era sul box ora sarà a terra, mentre il piede opposto sarà sul box.",
+        "Ripeti il movimento, incrociando di nuovo verso l'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -22,5 +22,24 @@
     "Bent_Over_Two-Dumbbell_Row_With_Palms_In/0.jpg",
     "Bent_Over_Two-Dumbbell_Row_With_Palms_In/1.jpg"
   ],
-  "id": "Bent_Over_Two-Dumbbell_Row_With_Palms_In"
+  "id": "Bent_Over_Two-Dumbbell_Row_With_Palms_In",
+  "translations": {
+    "it": {
+      "name": "Rematore a due manubri a busto flesso con palmi in dentro",
+      "instructions": [
+        "Con un manubrio in ciascuna mano (palmi rivolti l'uno verso l'altro), piega leggermente le ginocchia e porta il torso in avanti, flettendoti dal busto, mantenendo la schiena dritta finché non è quasi parallela al pavimento. Consiglio: assicurati di mantenere la testa alta. I pesi devono pendere direttamente davanti a te mentre le braccia pendono perpendicolari al pavimento e al torso. Questa è la tua posizione di partenza.",
+        "Mantenendo il torso fermo, solleva i manubri verso il fianco mentre espiri, avvicinando le scapole tra loro. Nella posizione di massima contrazione, contrai i muscoli della schiena e mantieni per un secondo.",
+        "Abbassa lentamente il peso tornando alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "postura"
+    ]
+  }
 }

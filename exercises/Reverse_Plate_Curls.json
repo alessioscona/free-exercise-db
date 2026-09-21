@@ -22,5 +22,25 @@
     "Reverse_Plate_Curls/0.jpg",
     "Reverse_Plate_Curls/1.jpg"
   ],
-  "id": "Reverse_Plate_Curls"
+  "id": "Reverse_Plate_Curls",
+  "translations": {
+    "it": {
+      "name": "Curl inversi con disco",
+      "instructions": [
+        "Inizia in piedi, con un disco zavorrato tenuto con entrambe le mani e le braccia completamente estese. Usa una presa prona (palmi rivolti verso il basso) e assicurati che le dita afferrino il lato ruvido del disco mentre il pollice afferra il lato liscio. Nota: per ottenere i migliori risultati, afferra il disco zavorrato in posizione corrispondente alle ore 11:00 e 1:00.",
+        "I piedi devono essere alla larghezza delle spalle e il disco zavorrato deve trovarsi vicino alla zona inguinale. Questa è la posizione di partenza.",
+        "Solleva lentamente il disco mantenendo i gomiti vicini al busto e le braccia superiori ferme finché i bicipiti e gli avambracci si toccano, espirando. A questo punto il disco deve essere allineato uniformemente con il busto.",
+        "Percepisci la contrazione per un secondo e inizia ad abbassare il peso riportandolo alla posizione di partenza, inspirando.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

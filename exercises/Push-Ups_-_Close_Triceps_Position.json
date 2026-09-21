@@ -22,5 +22,25 @@
     "Push-Ups_-_Close_Triceps_Position/0.jpg",
     "Push-Ups_-_Close_Triceps_Position/1.jpg"
   ],
-  "id": "Push-Ups_-_Close_Triceps_Position"
+  "id": "Push-Ups_-_Close_Triceps_Position",
+  "translations": {
+    "it": {
+      "name": "Piegamenti a terra con mani strette per i tricipiti",
+      "instructions": [
+        "Sdraiati a terra prono e posiziona le mani a una distanza inferiore alla larghezza delle spalle per una posizione delle mani stretta. Assicurati di sostenere il busto sollevato alla distanza delle braccia.",
+        "Abbassati finché il petto non sfiora quasi il pavimento mentre inspiri.",
+        "Usando i tricipiti e in parte i muscoli pettorali, spingi la parte superiore del corpo verso la posizione di partenza e contrai il petto. Espira mentre esegui questo passaggio.",
+        "Dopo una pausa di un secondo nella posizione di contrazione, ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

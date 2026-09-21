@@ -21,5 +21,23 @@
     "Full_Range-Of-Motion_Lat_Pulldown/0.jpg",
     "Full_Range-Of-Motion_Lat_Pulldown/1.jpg"
   ],
-  "id": "Full_Range-Of-Motion_Lat_Pulldown"
+  "id": "Full_Range-Of-Motion_Lat_Pulldown",
+  "translations": {
+    "it": {
+      "name": "Lat Pulldown a Range di Movimento Completo",
+      "instructions": [
+        "In piedi o seduto su una panca alta, afferra due cavi a staffa fissati alle carrucole alte. Afferra con la mano opposta in modo che le braccia siano incrociate davanti a te e i palmi siano rivolti in avanti.",
+        "Mantenendo il petto in alto e una leggera curva lombare, tira le maniglie verso il basso come in un pulldown normale. Il range di movimento sarà più ad arco. Durante il movimento, ruota le mani in modo che nella posizione bassa i palmi siano rivolti l'uno verso l'altro anziché in avanti. Riporta lentamente alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "schiena",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

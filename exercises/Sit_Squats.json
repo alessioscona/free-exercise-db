@@ -22,5 +22,24 @@
     "Sit_Squats/0.jpg",
     "Sit_Squats/1.jpg"
   ],
-  "id": "Sit_Squats"
+  "id": "Sit_Squats",
+  "translations": {
+    "it": {
+      "name": "Squat parziale",
+      "instructions": [
+        "Inizia in piedi con i piedi alla larghezza delle spalle. Questa sarà la posizione di partenza.",
+        "Inizia il movimento flettendo le ginocchia e le anche, spingendo indietro il bacino.",
+        "Continua finché non hai eseguito uno squat parziale, rimanendo sopra il parallelismo, quindi inverti rapidamente il movimento fino a tornare alla posizione di partenza. Ripeti per 5-10 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "mobilita",
+      "forza"
+    ]
+  }
 }

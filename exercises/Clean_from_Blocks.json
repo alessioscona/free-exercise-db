@@ -25,5 +25,24 @@
     "Clean_from_Blocks/0.jpg",
     "Clean_from_Blocks/1.jpg"
   ],
-  "id": "Clean_from_Blocks"
+  "id": "Clean_from_Blocks",
+  "translations": {
+    "it": {
+      "name": "Girata dai blocchi",
+      "instructions": [
+        "Con un bilanciere su box o supporti dell'altezza desiderata, impugna con presa prona o a gancio appena all'esterno delle gambe. Abbassa le anche con il peso concentrato sui talloni, schiena dritta, testa rivolta in avanti, petto in alto, con le spalle appena davanti al bilanciere. Questa sarà la tua posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso i talloni ed estendendo le ginocchia. L'angolo della schiena deve rimanere invariato e le braccia devono restare distese con i gomiti orientati verso l'esterno.",
+        "Raggiunta la completa estensione, passa alla posizione di ricezione sollevando con decisione le spalle e flettendo le braccia con i gomiti in alto e verso l'esterno. Tira con decisione il corpo verso il basso, ruotando i gomiti sotto il bilanciere. Ricevi il bilanciere in posizione di accosciata frontale, la cui profondità dipende dall'altezza del bilanciere al termine della terza tirata. Il bilanciere deve essere appoggiato sulle spalle protratte, sfiorando la gola con le mani rilassate. Continua a scendere fino alla posizione di accosciata completa, che aiuterà nella risalita.",
+        "Risali immediatamente spingendo attraverso i talloni, mantenendo il busto eretto e i gomiti in alto. Continua finché non ti sei alzato in posizione eretta. Riporta il peso sui box per la ripetizione successiva."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }

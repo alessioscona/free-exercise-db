@@ -23,5 +23,24 @@
     "Standing_Low-Pulley_One-Arm_Triceps_Extension/0.jpg",
     "Standing_Low-Pulley_One-Arm_Triceps_Extension/1.jpg"
   ],
-  "id": "Standing_Low-Pulley_One-Arm_Triceps_Extension"
+  "id": "Standing_Low-Pulley_One-Arm_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione del tricipite a un braccio al cavo basso in piedi",
+      "instructions": [
+        "Afferra una maniglia singola con il braccio sinistro accanto alla macchina a cavo basso. Gira le spalle alla macchina mantenendo la maniglia al fianco del corpo con il braccio completamente esteso. Ora usa entrambe le mani per sollevare la maniglia singola direttamente sopra la testa con il palmo rivolto in avanti. Mantieni il braccio superiore completamente verticale (perpendicolare al pavimento) e appoggia la mano destra sul gomito sinistro per aiutarti a mantenerlo stabile. Questa è la posizione di partenza.",
+        "Mantenendo i bracci superiori vicini alla testa (gomiti in dentro) e perpendicolari al pavimento, abbassa la resistenza con un movimento semicircolare dietro la testa finché gli avambracci non toccano i bicipiti. Consiglio: i bracci superiori devono rimanere fermi e solo gli avambracci devono muoversi. Inspira mentre esegui questo passaggio.",
+        "Torna alla posizione di partenza usando il tricipite per sollevare la maniglia singola. Espira mentre esegui questo passaggio.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia braccio e ripeti l'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

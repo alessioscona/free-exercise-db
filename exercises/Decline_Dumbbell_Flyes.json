@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "chest"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Secure your legs at the end of the decline bench and lie down with a dumbbell on each hand on top of your thighs. The palms of your hand will be facing each other.",
     "Once you are laying down, move the dumbbells in front of you at shoulder width. The palms of the hands should be facing each other and the arms should be perpendicular to the floor and fully extended. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Decline_Dumbbell_Flyes/0.jpg",
     "Decline_Dumbbell_Flyes/1.jpg"
   ],
-  "id": "Decline_Dumbbell_Flyes"
+  "id": "Decline_Dumbbell_Flyes",
+  "translations": {
+    "it": {
+      "name": "Croci con manubri su panca declinata",
+      "instructions": [
+        "Fissa le gambe all'estremità della panca declinata e sdraiati con un manubrio in ciascuna mano appoggiato sopra le cosce. I palmi delle mani saranno rivolti l'uno verso l'altro.",
+        "Una volta sdraiato, porta i manubri davanti a te alla larghezza delle spalle. I palmi delle mani devono essere rivolti l'uno verso l'altro e le braccia devono essere perpendicolari al pavimento e completamente estese. Questa sarà la tua posizione di partenza.",
+        "Con una leggera piega dei gomiti per evitare stress sul tendine del bicipite, abbassa le braccia ai lati con un ampio arco finché non senti un allungamento al petto. Inspira durante questa parte del movimento. Consiglio: tieni presente che durante tutto il movimento le braccia devono rimanere ferme; il movimento deve avvenire solo a livello dell'articolazione della spalla.",
+        "Riporta le braccia alla posizione di partenza contraendo i pettorali ed espirando. Consiglio: assicurati di usare lo stesso arco di movimento utilizzato per abbassare i pesi.",
+        "Mantieni per un secondo nella posizione di contrazione e ripeti il movimento per il numero di ripetizioni previsto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "allungamento"
+    ]
+  }
 }

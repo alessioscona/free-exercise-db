@@ -25,5 +25,25 @@
     "Squat_with_Chains/0.jpg",
     "Squat_with_Chains/1.jpg"
   ],
-  "id": "Squat_with_Chains"
+  "id": "Squat_with_Chains",
+  "translations": {
+    "it": {
+      "name": "Squat con Catene",
+      "instructions": [
+        "Per predisporre le catene, inizia facendo passare la catena di collegamento sopra le maniche del bilanciere. La catena pesante deve essere fissata tramite un moschettone. Regola la lunghezza della catena di collegamento in modo che alcuni anelli siano ancora a terra nella parte alta del movimento.",
+        "Inizia portandoti sotto il bilanciere e appoggiandolo sulla parte posteriore delle spalle. Contrai le scapole tra loro e ruota i gomiti in avanti, cercando di flettere il bilanciere sulle spalle. Rimuovi il bilanciere dal rack, creando un arco stretto nella zona lombare, e fai un passo indietro in posizione. Posiziona i piedi larghi per dare maggiore enfasi a schiena, glutei, adduttori e femorali. Mantieni la testa rivolta in avanti.",
+        "Con schiena, spalle e core in tensione, spingi ginocchia e glutei verso l'esterno e inizia la discesa. Porta indietro le anche il più possibile. Idealmente, le tibie dovrebbero essere perpendicolari al terreno. Una posizione più bassa del bilanciere richiede una maggiore inclinazione del busto per mantenere il bilanciere sopra i talloni. Continua finché non superi il parallelo, definito come la piega dell'anca allineata con la sommità del ginocchio.",
+        "Mantenendo il peso sui talloni e spingendo piedi e ginocchia verso l'esterno, risali guidando il movimento con la testa. Continua a salire, mantenendo la tensione dalla testa ai piedi, finché non sei tornato alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

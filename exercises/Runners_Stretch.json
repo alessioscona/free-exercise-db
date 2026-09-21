@@ -20,5 +20,23 @@
     "Runners_Stretch/0.jpg",
     "Runners_Stretch/1.jpg"
   ],
-  "id": "Runners_Stretch"
+  "id": "Runners_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento del corridore",
+      "instructions": [
+        "È più semplice entrare in questo allungamento partendo in piedi: porta una gamba dietro di te e abbassa lentamente il busto verso il pavimento.",
+        "Mantieni il tallone della gamba anteriore a terra (se si solleva, sposta ulteriormente indietro l'altra gamba).",
+        "Appoggia le mani ai lati della gamba anteriore. Per ottenere di più da questo allungamento, spingi i glutei verso il soffitto e poi abbassali gradualmente verso il pavimento. Allungherai i flessori dell'anca della gamba posteriore e i femorali e i glutei della gamba anteriore."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

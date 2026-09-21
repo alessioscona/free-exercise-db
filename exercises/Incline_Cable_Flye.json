@@ -23,5 +23,26 @@
     "Incline_Cable_Flye/0.jpg",
     "Incline_Cable_Flye/1.jpg"
   ],
-  "id": "Incline_Cable_Flye"
+  "id": "Incline_Cable_Flye",
+  "translations": {
+    "it": {
+      "name": "Croci ai cavi su panca inclinata",
+      "instructions": [
+        "Per portarti nella posizione di partenza, imposta le carrucole al livello del pavimento (il livello più basso possibile della macchina, al di sotto del busto).",
+        "Colloca una panca inclinata (regolata a 45 gradi) tra le carrucole, seleziona un peso su ciascuna e afferra una maniglia con ciascuna mano.",
+        "Con una maniglia in ciascuna mano, sdraiati sulla panca inclinata e unisci le mani a braccia distese davanti al viso. Questa sarà la posizione di partenza.",
+        "Con una leggera piega dei gomiti (per evitare stress sul tendine del bicipite), abbassa le braccia ai lati con un ampio arco fino a sentire un allungamento ai pettorali. Inspira durante questa parte del movimento. Suggerimento: tieni presente che durante tutto il movimento le braccia devono rimanere ferme. Il movimento deve avvenire solo a livello dell'articolazione della spalla.",
+        "Riporta le braccia alla posizione di partenza contraendo i pettorali ed espirando. Mantieni la posizione di contrazione per un secondo. Suggerimento: assicurati di usare lo stesso arco di movimento utilizzato per abbassare i pesi.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

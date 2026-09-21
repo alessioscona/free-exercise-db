@@ -27,5 +27,25 @@
     "Reverse_Band_Box_Squat/0.jpg",
     "Reverse_Band_Box_Squat/1.jpg"
   ],
-  "id": "Reverse_Band_Box_Squat"
+  "id": "Reverse_Band_Box_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat su box con elastici inversi",
+      "instructions": [
+        "Inizia in un power rack con un box all'altezza adeguata dietro di te. Posiziona gli elastici sui pioli portaelastici oppure fissali alla parte superiore del rack, assicurandoti che siano direttamente sopra il bilanciere durante lo squat. Fissa l'altra estremità al bilanciere.",
+        "Inizia portandoti sotto il bilanciere e appoggiandolo sulla parte posteriore delle spalle. Contrai le scapole tra loro e ruota i gomiti in avanti, cercando di piegare il bilanciere sulle spalle. Stacca il bilanciere dal rack, creando un arco stretto nella zona lombare, e fai un passo indietro per posizionarti. Posiziona i piedi più larghi per enfatizzare la schiena, i glutei, gli adduttori e i femorali, oppure più vicini per uno sviluppo maggiore dei quadricipiti. Mantieni la testa rivolta in avanti.",
+        "Con schiena, spalle e core in tensione, spingi le ginocchia e il sedere verso l'esterno e inizia la discesa. Porta indietro le anche fino a sederti sul box. Idealmente, le tibie dovrebbero essere perpendicolari al terreno. Fermati quando raggiungi il box e rilascia i flessori dell'anca. Non rimbalzare mai sul box.",
+        "Mantenendo il peso sui talloni e spingendo i piedi e le ginocchia verso l'esterno, risali dal box guidando il movimento con la testa. Continua a salire, mantenendo la tensione dalla testa ai piedi. Presta attenzione nel riportare il bilanciere al rack."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "anca",
+      "ginocchio",
+      "carico-progressivo"
+    ]
+  }
 }

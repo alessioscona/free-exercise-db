@@ -20,5 +20,22 @@
     "Side_Wrist_Pull/0.jpg",
     "Side_Wrist_Pull/1.jpg"
   ],
-  "id": "Side_Wrist_Pull"
+  "id": "Side_Wrist_Pull",
+  "translations": {
+    "it": {
+      "name": "Trazione laterale del polso",
+      "instructions": [
+        "Questo allungamento funziona meglio in piedi. Incrocia il braccio sinistro oltre la linea mediana del corpo e afferra il polso sinistro con la mano destra in basso, all'altezza delle anche. Inizia l'allungamento con il braccio sinistro piegato.",
+        "Estendi lentamente, tira e solleva il braccio fino all'altezza delle spalle, come illustrato. Senti che questo allungamento origina dalla schiena, non dalle spalle, e non tirare troppo sull'articolazione della spalla. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

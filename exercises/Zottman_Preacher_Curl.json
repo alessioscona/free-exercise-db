@@ -23,5 +23,26 @@
     "Zottman_Preacher_Curl/0.jpg",
     "Zottman_Preacher_Curl/1.jpg"
   ],
-  "id": "Zottman_Preacher_Curl"
+  "id": "Zottman_Preacher_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl Zottman alla panca preacher",
+      "instructions": [
+        "Afferra un manubrio in ciascuna mano e appoggia la parte superiore delle braccia sopra la panca per preacher curl o la panca inclinata. I manubri devono essere tenuti all'altezza delle spalle e i gomiti devono essere flessi. Tieni i manubri con i palmi delle mani rivolti verso il basso. Questa sarà la tua posizione di partenza.",
+        "Inspirando, abbassa lentamente i manubri mantenendo i palmi verso il basso finché il braccio superiore è esteso e i bicipiti sono completamente allungati.",
+        "Ora ruota i polsi una volta raggiunto il punto più basso del movimento, in modo che i palmi delle mani siano rivolti verso l'alto.",
+        "Espirando, usa i bicipiti per flettere i pesi verso l'alto finché sono completamente contratti e i manubri sono all'altezza delle spalle. Ricorda ancora che per garantire una contrazione completa devi portare il mignolo più in alto del pollice.",
+        "Contrai con forza i bicipiti per un secondo nella posizione contratta e ruota i polsi in modo che i palmi siano di nuovo rivolti verso il basso.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "eccentrica"
+    ]
+  }
 }

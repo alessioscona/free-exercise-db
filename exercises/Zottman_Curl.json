@@ -25,5 +25,29 @@
     "Zottman_Curl/0.jpg",
     "Zottman_Curl/1.jpg"
   ],
-  "id": "Zottman_Curl"
+  "id": "Zottman_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl Zottman",
+      "instructions": [
+        "Stai in piedi con il busto eretto e un manubrio in ciascuna mano tenuto a braccia distese. I gomiti devono essere vicini al busto.",
+        "Assicurati che i palmi delle mani siano rivolti l'uno verso l'altro. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il braccio superiore fermo, flette i pesi contraendo i bicipiti mentre espiri. Solo gli avambracci devono muoversi. Il polso deve ruotare in modo da avere una presa supinata (palmi verso l'alto). Continua il movimento finché i bicipiti sono completamente contratti e i manubri sono all'altezza delle spalle.",
+        "Mantieni la posizione contratta per un secondo mentre contri i bicipiti.",
+        "Ora, durante la posizione contratta, ruota il polso fino ad avere una presa prona (palmi rivolti verso il basso) con il pollice in posizione più alta rispetto al mignolo.",
+        "Inizia lentamente a riportare i manubri verso il basso usando la presa prona.",
+        "Quando i manubri si avvicinano alle cosce, inizia a ruotare il polso in modo da tornare a una presa neutra (palmi rivolti verso il corpo).",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica",
+      "eccentrica"
+    ]
+  }
 }

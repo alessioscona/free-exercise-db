@@ -25,5 +25,27 @@
     "Incline_Dumbbell_Press/0.jpg",
     "Incline_Dumbbell_Press/1.jpg"
   ],
-  "id": "Incline_Dumbbell_Press"
+  "id": "Incline_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni con manubri su panca inclinata",
+      "instructions": [
+        "Sdraiati su una panca inclinata con un manubrio in ciascuna mano appoggiato sopra le cosce. I palmi delle mani saranno rivolti l'uno verso l'altro.",
+        "Poi, usando le cosce per aiutarti a spingere i manubri verso l'alto, solleva i manubri uno alla volta in modo da poterli tenere alla larghezza delle spalle.",
+        "Una volta sollevati i manubri alla larghezza delle spalle, ruota i polsi in avanti in modo che i palmi delle mani siano rivolti in direzione opposta a te. Questa sarà la tua posizione di partenza.",
+        "Assicurati di mantenere sempre il pieno controllo dei manubri. Poi espira e spingi i manubri verso l'alto con il petto.",
+        "Blocca le braccia in alto, mantieni per un secondo e poi inizia ad abbassare lentamente il peso. Consiglio: idealmente, l'abbassamento dei pesi dovrebbe durare circa il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Al termine, appoggia i manubri sulle cosce e poi a terra. Questo è il modo più sicuro per posare i manubri."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

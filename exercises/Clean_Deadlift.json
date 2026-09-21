@@ -25,5 +25,24 @@
     "Clean_Deadlift/0.jpg",
     "Clean_Deadlift/1.jpg"
   ],
-  "id": "Clean_Deadlift"
+  "id": "Clean_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco da terra per girata",
+      "instructions": [
+        "Inizia in posizione eretta con un bilanciere vicino agli stinchi. I piedi devono trovarsi direttamente sotto le anche, leggermente ruotati verso l'esterno. Impugna il bilanciere con presa doppia prona o presa a gancio, circa alla larghezza delle spalle. Accovacciati verso il bilanciere. La colonna deve essere in completa estensione, con un angolo di schiena che ponga le spalle davanti al bilanciere e la schiena il più verticale possibile.",
+        "Inizia spingendo sul pavimento attraverso la parte anteriore dei talloni. Mentre il bilanciere sale, mantieni un angolo di schiena costante. Apri le ginocchia verso l'esterno per aiutarle a restare fuori dalla traiettoria del bilanciere.",
+        "Dopo che il bilanciere ha superato le ginocchia, completa il sollevamento spingendo le anche verso il bilanciere finché anche e ginocchia non sono estese."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "anca",
+      "schiena",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -23,5 +23,26 @@
     "Standing_Low-Pulley_Deltoid_Raise/0.jpg",
     "Standing_Low-Pulley_Deltoid_Raise/1.jpg"
   ],
-  "id": "Standing_Low-Pulley_Deltoid_Raise"
+  "id": "Standing_Low-Pulley_Deltoid_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzata per deltoidi al cavo basso in piedi",
+      "instructions": [
+        "Inizia posizionandoti a destra di un cavo basso. Con la mano sinistra attraversa il corpo e afferra una maniglia singola collegata al cavo basso con presa prona (palmi rivolti verso il basso). Appoggia il braccio davanti a te. La mano destra deve afferrare la macchina per un migliore supporto ed equilibrio.",
+        "Assicurati che la schiena sia eretta e che i piedi siano alla larghezza delle spalle. Questa è la posizione di partenza.",
+        "Inizia a usare la mano sinistra e attraversa il corpo verso l'esterno finché il braccio non è sollevato all'altezza della spalla, espirando.",
+        "Percepisci la contrazione in alto per un secondo e inizia a riabbassare lentamente la maniglia fino alla posizione di partenza originale, inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia braccio e ripeti l'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

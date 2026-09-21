@@ -23,5 +23,25 @@
     "Barbell_Walking_Lunge/0.jpg",
     "Barbell_Walking_Lunge/1.jpg"
   ],
-  "id": "Barbell_Walking_Lunge"
+  "id": "Barbell_Walking_Lunge",
+  "translations": {
+    "it": {
+      "name": "Affondo camminato con bilanciere",
+      "instructions": [
+        "Inizia in piedi con i piedi alla larghezza delle spalle e un bilanciere appoggiato sulla parte superiore della schiena.",
+        "Fai un passo avanti con una gamba, flettendo le ginocchia per abbassare le anche. Scendi finché il ginocchio posteriore non sfiora quasi il terreno. La postura deve rimanere eretta e il ginocchio anteriore deve restare sopra il piede anteriore.",
+        "Spingi con il tallone del piede anteriore ed estendi entrambe le ginocchia per risollevarti.",
+        "Fai un passo avanti con il piede posteriore, ripetendo l'affondo sulla gamba opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

@@ -22,5 +22,25 @@
     "Split_Squat_with_Dumbbells/0.jpg",
     "Split_Squat_with_Dumbbells/1.jpg"
   ],
-  "id": "Split_Squat_with_Dumbbells"
+  "id": "Split_Squat_with_Dumbbells",
+  "translations": {
+    "it": {
+      "name": "Split Squat con Manubri",
+      "instructions": [
+        "Posizionati in una stance sfalsata con il piede posteriore sollevato e il piede anteriore avanti.",
+        "Tieni un manubrio in ciascuna mano, lasciandoli pendere ai lati. Questa sarà la tua posizione di partenza.",
+        "Inizia scendendo, flettendo ginocchio e anca per abbassare il corpo. Mantieni una buona postura durante tutto il movimento. Mantieni il ginocchio anteriore allineato con il piede durante l'esecuzione dell'esercizio.",
+        "Nel punto più basso del movimento, spingi attraverso il tallone per estendere ginocchio e anca e riportarti alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

@@ -21,5 +21,25 @@
     "Alternating_Cable_Shoulder_Press/0.jpg",
     "Alternating_Cable_Shoulder_Press/1.jpg"
   ],
-  "id": "Alternating_Cable_Shoulder_Press"
+  "id": "Alternating_Cable_Shoulder_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni alternate per le spalle ai cavi",
+      "instructions": [
+        "Sposta i cavi nella parte bassa della torre e seleziona un peso adeguato.",
+        "Afferra i cavi e tienili all'altezza delle spalle, con i palmi rivolti in avanti. Questa sarà la posizione di partenza.",
+        "Mantenendo la testa e il petto in alto, estendi il gomito per spingere un lato direttamente sopra la testa.",
+        "Dopo una pausa in alto, torna alla posizione di partenza e ripeti sul lato opposto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione",
+      "carico-progressivo"
+    ]
+  }
 }

@@ -24,5 +24,24 @@
     "Front_Raise_And_Pullover/0.jpg",
     "Front_Raise_And_Pullover/1.jpg"
   ],
-  "id": "Front_Raise_And_Pullover"
+  "id": "Front_Raise_And_Pullover",
+  "translations": {
+    "it": {
+      "name": "Sollevamento frontale e pullover",
+      "instructions": [
+        "Sdraiati su una panca piana tenendo un bilanciere con presa prona, a una distanza di circa 38 cm tra le mani.",
+        "Appoggia il bilanciere sulla parte superiore delle cosce, estendi le braccia e bloccale mantenendo una leggera flessione dei gomiti. Questa sarà la tua posizione di partenza.",
+        "Ora solleva il peso con un movimento semicircolare, mantenendo le braccia distese, mentre inspiri. Continua lo stesso movimento finché il bilanciere non si trova dall'altra parte, sopra la testa. (Suggerimento: il bilanciere percorrerà circa 180 gradi). A questo punto le braccia devono essere parallele al pavimento con i palmi delle mani rivolti verso il soffitto.",
+        "Ora riporta il bilanciere alla posizione di partenza invertendo il movimento mentre espiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

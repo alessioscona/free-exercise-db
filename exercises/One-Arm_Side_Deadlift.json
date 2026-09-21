@@ -28,5 +28,27 @@
     "One-Arm_Side_Deadlift/0.jpg",
     "One-Arm_Side_Deadlift/1.jpg"
   ],
-  "id": "One-Arm_Side_Deadlift"
+  "id": "One-Arm_Side_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco laterale unilaterale",
+      "instructions": [
+        "Mettiti di fianco a un bilanciere, vicino al suo centro. Piega le ginocchia e abbassa il corpo finché riesci a raggiungere il bilanciere.",
+        "Afferra la barra come se stessi prendendo una valigetta (palmi rivolti verso di te poiché la barra è di lato). Potresti aver bisogno di una fascia per il polso se usi un peso considerevole. Questa è la tua posizione di partenza.",
+        "Usa le gambe per aiutarti a sollevare il bilanciere mentre espiri. Le braccia devono estendersi completamente mentre porti il bilanciere in alto fino alla posizione eretta.",
+        "Riporta lentamente il bilanciere in basso mentre inspiri. Consiglio: assicurati di piegare le ginocchia mentre abbassi il peso per evitare infortuni.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia braccio e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "core",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

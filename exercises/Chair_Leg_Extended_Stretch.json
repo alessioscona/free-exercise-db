@@ -21,5 +21,24 @@
     "Chair_Leg_Extended_Stretch/0.jpg",
     "Chair_Leg_Extended_Stretch/1.jpg"
   ],
-  "id": "Chair_Leg_Extended_Stretch"
+  "id": "Chair_Leg_Extended_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento della gamba estesa sulla sedia",
+      "instructions": [
+        "Siediti dritto su una sedia e afferra il sedile ai lati.",
+        "Solleva una gamba estendendo il ginocchio e flettendo la caviglia.",
+        "Sposta lentamente quella gamba verso l'esterno il più possibile, poi riportala al centro e abbassala.",
+        "Ripeti con l'altra gamba."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "ginocchio",
+      "mobilita"
+    ]
+  }
 }

@@ -19,5 +19,22 @@
     "Seated_Floor_Hamstring_Stretch/0.jpg",
     "Seated_Floor_Hamstring_Stretch/1.jpg"
   ],
-  "id": "Seated_Floor_Hamstring_Stretch"
+  "id": "Seated_Floor_Hamstring_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento femorali da seduto a terra",
+      "instructions": [
+        "Siediti su un tappetino con la gamba destra estesa davanti a te e la gamba sinistra piegata con il piede contro la parte interna della coscia destra.",
+        "Inclina il busto in avanti dalle anche e raggiungi la caviglia fino a sentire un allungamento ai femorali. Mantieni per 15 secondi, poi ripeti dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "bassa-intensita"
+    ]
+  }
 }

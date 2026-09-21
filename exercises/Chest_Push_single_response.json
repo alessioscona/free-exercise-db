@@ -22,5 +22,23 @@
     "Chest_Push_single_response/0.jpg",
     "Chest_Push_single_response/1.jpg"
   ],
-  "id": "Chest_Push_single_response"
+  "id": "Chest_Push_single_response",
+  "translations": {
+    "it": {
+      "name": "Spinta pettorali (risposta singola)",
+      "instructions": [
+        "Inizia in posizione in ginocchio tenendo la palla medica con entrambe le mani ben stretta al petto.",
+        "Esegui il passaggio esplodendo in avanti e verso l'esterno con le anche mentre spingi la palla il più lontano possibile.",
+        "Completa il movimento cadendo in avanti e attutendo la caduta con le mani."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

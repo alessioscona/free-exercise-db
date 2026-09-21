@@ -23,5 +23,25 @@
     "Dumbbell_Step_Ups/0.jpg",
     "Dumbbell_Step_Ups/1.jpg"
   ],
-  "id": "Dumbbell_Step_Ups"
+  "id": "Dumbbell_Step_Ups",
+  "translations": {
+    "it": {
+      "name": "Step up con manubri",
+      "instructions": [
+        "Stai in piedi dritto tenendo un manubrio in ciascuna mano (palmi rivolti verso il lato delle gambe).",
+        "Appoggia il piede destro sulla piattaforma rialzata. Sali sulla piattaforma estendendo l'anca e il ginocchio della gamba destra. Usa principalmente il tallone per sollevare il resto del corpo e appoggia anche il piede della gamba sinistra sulla piattaforma. Espira mentre esegui la forza necessaria per salire.",
+        "Scendi con la gamba sinistra flettendo l'anca e il ginocchio della gamba destra mentre inspiri. Torna alla posizione eretta originale appoggiando il piede destro accanto al piede sinistro nella posizione iniziale.",
+        "Ripeti con la gamba destra per il numero di ripetizioni consigliato e poi esegui con la gamba sinistra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "equilibrio",
+      "deambulazione"
+    ]
+  }
 }

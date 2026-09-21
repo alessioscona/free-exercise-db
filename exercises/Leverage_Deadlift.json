@@ -20,5 +20,23 @@
     "Leverage_Deadlift/0.jpg",
     "Leverage_Deadlift/1.jpg"
   ],
-  "id": "Leverage_Deadlift"
+  "id": "Leverage_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco con leva",
+      "instructions": [
+        "Carica i perni con un peso adeguato. Posizionati direttamente tra le maniglie. Afferra le maniglie inferiori con una presa comoda, poi abbassa le anche mentre inspiri. Guarda avanti con la testa e mantieni il petto in alto. Questa sarà la tua posizione di partenza.",
+        "Riporta il peso alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "forza",
+      "carico-progressivo",
+      "catena-cinetica",
+      "ginocchio"
+    ]
+  }
 }

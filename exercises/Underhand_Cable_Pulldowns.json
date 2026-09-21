@@ -25,5 +25,27 @@
     "Underhand_Cable_Pulldowns/0.jpg",
     "Underhand_Cable_Pulldowns/1.jpg"
   ],
-  "id": "Underhand_Cable_Pulldowns"
+  "id": "Underhand_Cable_Pulldowns",
+  "translations": {
+    "it": {
+      "name": "Lat machine presa supina",
+      "instructions": [
+        "Siediti su una lat machine con una barra larga agganciata alla carrucola superiore. Regola il cuscinetto per le ginocchia della macchina in base alla tua altezza. Questi cuscinetti impediscono che il corpo venga sollevato dalla resistenza applicata alla barra.",
+        "Afferra la barra della lat machine con i palmi rivolti verso il busto (presa supina). Assicurati che le mani siano posizionate a una distanza inferiore alla larghezza delle spalle.",
+        "Con entrambe le braccia estese davanti a te mentre impugni la barra alla larghezza di presa scelta, porta il busto indietro di circa 30 gradi creando una curvatura nella zona lombare e spingendo il petto in fuori. Questa è la tua posizione di partenza.",
+        "Mentre espiri, tira la barra verso il basso fino a toccare la parte alta del petto, portando le spalle e le braccia verso il basso e indietro. Consiglio: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione e mantieni i gomiti vicini al busto. La parte superiore del busto deve rimanere ferma mentre porti la barra verso di te e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro se non tenere la barra.",
+        "Dopo un secondo nella posizione di contrazione, inspirando, riporta lentamente la barra alla posizione di partenza, con le braccia completamente estese e i dorsali completamente allungati.",
+        "Ripeti questo movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "schiena",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

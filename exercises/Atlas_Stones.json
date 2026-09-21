@@ -30,5 +30,24 @@
     "Atlas_Stones/0.jpg",
     "Atlas_Stones/1.jpg"
   ],
-  "id": "Atlas_Stones"
+  "id": "Atlas_Stones",
+  "translations": {
+    "it": {
+      "name": "Atlas Stone",
+      "instructions": [
+        "Inizia con la Atlas Stone tra i piedi. Piega le anche per avvolgere le braccia verticalmente attorno alla Atlas Stone, cercando di infilare le dita sotto la pietra. Molte pietre presentano una piccola parte piatta sul fondo, che rende la presa più facile.",
+        "Tirando la pietra verso il busto, spingi con la parte posteriore dei piedi per staccare la pietra da terra.",
+        "Quando la pietra supera le ginocchia, appoggiala sedendoti indietro e portandola sopra le cosce.",
+        "Accovacciati, portando la pietra in alto sul petto mentre cambi la presa per raggiungere la parte superiore della pietra. Alzati spingendo con le anche. Avvicinati alla piattaforma di carico e inclinati indietro, estendendo le anche per portare la pietra il più in alto possibile."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "lombare",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

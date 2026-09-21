@@ -28,5 +28,25 @@
     "Sumo_Deadlift_with_Bands/0.jpg",
     "Sumo_Deadlift_with_Bands/1.jpg"
   ],
-  "id": "Sumo_Deadlift_with_Bands"
+  "id": "Sumo_Deadlift_with_Bands",
+  "translations": {
+    "it": {
+      "name": "Stacco Sumo con Elastici",
+      "instructions": [
+        "Per eseguire lo stacco con elastici corti, avvolgili semplicemente attorno al bilanciere prima di iniziare e infilaci i piedi per posizionarti. Assicurati che siano sotto la metà posteriore del piede, esattamente dove spingi contro il pavimento.",
+        "Inizia con un bilanciere caricato a terra. Avvicinati al bilanciere in modo che intersechi il centro dei piedi. I piedi devono essere molto divaricati, vicino ai collarini. Piega le anche per afferrare il bilanciere. Le braccia devono essere direttamente sotto le spalle, all'interno delle gambe, e puoi usare una presa prona, una presa mista o una presa a uncino.",
+        "Fai un respiro, poi abbassa le anche, guardando avanti con la testa e il petto in alto. Spingi attraverso il pavimento, allargando i piedi, con il peso sulla metà posteriore dei piedi. Estendi attraverso anche e ginocchia.",
+        "Quando il bilanciere supera le ginocchia, inclinati indietro e spingi le anche verso il bilanciere, avvicinando le scapole.",
+        "Riporta il peso a terra piegando le anche e controllando il peso durante la discesa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }

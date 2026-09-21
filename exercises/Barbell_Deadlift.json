@@ -29,5 +29,26 @@
     "Barbell_Deadlift/0.jpg",
     "Barbell_Deadlift/1.jpg"
   ],
-  "id": "Barbell_Deadlift"
+  "id": "Barbell_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco da terra con bilanciere",
+      "instructions": [
+        "Posizionati in piedi davanti a un bilanciere carico.",
+        "Mantenendo la schiena il più dritta possibile, piega le ginocchia, piegati in avanti e afferra il bilanciere con una presa prona media (alla larghezza delle spalle). Questa sarà la posizione di partenza dell'esercizio. Suggerimento: se è difficile mantenere la presa sul bilanciere, alterna la presa o usa delle fasce da polso.",
+        "Mantenendo la presa sul bilanciere, inizia il sollevamento spingendo con le gambe e portando contemporaneamente il busto in posizione eretta mentre espiri. In posizione eretta, spingi in fuori il petto e contrai la schiena portando le scapole indietro. Pensa a come appaiono i soldati sull'attenti.",
+        "Riporta alla posizione di partenza piegando le ginocchia e inclinando contemporaneamente il busto in avanti a livello della vita, mantenendo la schiena dritta. Quando i dischi del bilanciere toccano il pavimento sei di nuovo nella posizione di partenza, pronto per eseguire un'altra ripetizione.",
+        "Esegui il numero di ripetizioni prescritto nel programma."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "lombare",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

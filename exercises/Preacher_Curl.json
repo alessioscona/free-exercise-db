@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "To perform this movement you will need a preacher bench and an E-Z bar. Grab the E-Z curl bar at the close inner handle (either have someone hand you the bar which is preferable or grab the bar from the front bar rest provided by most preacher benches). The palm of your hands should be facing forward and they should be slightly tilted inwards due to the shape of the bar.",
     "With the upper arms positioned against the preacher bench pad and the chest against it, hold the E-Z Curl Bar at shoulder length. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Preacher_Curl/0.jpg",
     "Preacher_Curl/1.jpg"
   ],
-  "id": "Preacher_Curl"
+  "id": "Preacher_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl alla panca Scott",
+      "instructions": [
+        "Per eseguire questo movimento avrai bisogno di una panca Scott e di un bilanciere EZ. Afferra il bilanciere EZ dalla maniglia interna vicina (preferibilmente fatti passare il bilanciere da qualcuno oppure afferralo dal supporto anteriore fornito dalla maggior parte delle panche Scott). I palmi delle mani devono essere rivolti in avanti e leggermente inclinati verso l'interno a causa della forma del bilanciere.",
+        "Con le braccia superiori posizionate contro il cuscinetto della panca Scott e il petto contro di esso, tieni il bilanciere EZ alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, abbassa lentamente il bilanciere finché il braccio superiore è esteso e il bicipite è completamente allungato.",
+        "Mentre espiri, usa i bicipiti per sollevare il peso con un curl finché il bicipite è completamente contratto e il bilanciere è all'altezza delle spalle. Contrai forte i bicipiti e mantieni questa posizione per un secondo.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

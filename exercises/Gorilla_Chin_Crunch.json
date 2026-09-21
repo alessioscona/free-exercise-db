@@ -23,5 +23,25 @@
     "Gorilla_Chin_Crunch/0.jpg",
     "Gorilla_Chin_Crunch/1.jpg"
   ],
-  "id": "Gorilla_Chin_Crunch"
+  "id": "Gorilla_Chin_Crunch",
+  "translations": {
+    "it": {
+      "name": "Trazione Gorilla con Crunch",
+      "instructions": [
+        "Appenditi a una sbarra per trazioni con presa supina (palmi rivolti verso di te) leggermente più ampia della larghezza delle spalle.",
+        "Ora piega le ginocchia a 90 gradi in modo che i polpacci siano paralleli al pavimento mentre le cosce rimangono perpendicolari a esso. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, tira te stesso verso l'alto portando contemporaneamente le ginocchia in alto finché le ginocchia non raggiungono il livello del petto. Smetterai di salire non appena il naso sarà allo stesso livello della sbarra. Consiglio: quando arrivi a questo punto dovresti anche completare il crunch nello stesso momento.",
+        "Inizia lentamente a inspirare mentre torni alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

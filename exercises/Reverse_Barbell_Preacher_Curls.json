@@ -22,5 +22,25 @@
     "Reverse_Barbell_Preacher_Curls/0.jpg",
     "Reverse_Barbell_Preacher_Curls/1.jpg"
   ],
-  "id": "Reverse_Barbell_Preacher_Curls"
+  "id": "Reverse_Barbell_Preacher_Curls",
+  "translations": {
+    "it": {
+      "name": "Curl inverso alla panca Scott con bilanciere EZ",
+      "instructions": [
+        "Afferra un bilanciere EZ usando una presa alla larghezza delle spalle e con i palmi verso il basso (presa prona).",
+        "Ora appoggia la parte superiore di entrambe le braccia sopra la panca Scott e mantieni le braccia estese. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, usa i bicipiti per sollevare il peso con il curl finché i bicipiti non sono completamente contratti e il bilanciere è all'altezza delle spalle. Contrai forte i bicipiti per un secondo nella posizione contratta.",
+        "Mentre inspiri, abbassa lentamente il bilanciere finché le braccia superiori non sono estese e i bicipiti sono completamente allungati.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -23,5 +23,24 @@
     "Isometric_Wipers/0.jpg",
     "Isometric_Wipers/1.jpg"
   ],
-  "id": "Isometric_Wipers"
+  "id": "Isometric_Wipers",
+  "translations": {
+    "it": {
+      "name": "Tergicristalli isometrici",
+      "instructions": [
+        "Assumi una posizione di push-up, sostenendo il peso sulle mani e sulle punte dei piedi mantenendo il corpo dritto. Le mani devono essere appena oltre la larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Inizia spostando il peso del corpo il più possibile su un lato, permettendo al gomito di quel lato di flettersi mentre abbassi il corpo.",
+        "Inverti il movimento estendendo il braccio flesso, spingendoti verso l'alto e poi lasciandoti cadere sull'altro lato.",
+        "Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "core"
+    ]
+  }
 }

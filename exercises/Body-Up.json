@@ -22,5 +22,25 @@
     "Body-Up/0.jpg",
     "Body-Up/1.jpg"
   ],
-  "id": "Body-Up"
+  "id": "Body-Up",
+  "translations": {
+    "it": {
+      "name": "Sollevamento del corpo su avambracci",
+      "instructions": [
+        "Assumi una posizione di plank a terra. Devi sostenere il tuo peso sulle punte dei piedi e sugli avambracci, mantenendo il busto dritto. Gli avambracci devono essere alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Premendo i palmi con forza contro il terreno, estendi i gomiti per sollevare il corpo da terra. Mantieni il busto rigido durante l'esecuzione del movimento.",
+        "Abbassa lentamente gli avambracci verso il terreno flettendo i gomiti.",
+        "Ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "gomito",
+      "spalla"
+    ]
+  }
 }

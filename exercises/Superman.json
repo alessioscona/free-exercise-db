@@ -22,5 +22,25 @@
     "Superman/0.jpg",
     "Superman/1.jpg"
   ],
-  "id": "Superman"
+  "id": "Superman",
+  "translations": {
+    "it": {
+      "name": "Superman",
+      "instructions": [
+        "Per iniziare, sdraiati disteso e prono sul pavimento o sul tappetino. Le braccia devono essere completamente estese davanti a te. Questa è la posizione di partenza.",
+        "Solleva contemporaneamente braccia, gambe e petto dal pavimento e mantieni questa contrazione per 2 secondi. Consiglio: contrai i lombari per ottenere i migliori risultati da questo esercizio. Ricorda di espirare durante questo movimento. Nota: quando mantieni la posizione contratta, dovresti sembrare Superman mentre vola.",
+        "Inizia lentamente ad abbassare braccia, gambe e petto fino alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni raccomandato prescritto nel tuo programma."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "schiena",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

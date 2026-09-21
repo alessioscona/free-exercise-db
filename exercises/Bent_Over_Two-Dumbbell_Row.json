@@ -23,5 +23,24 @@
     "Bent_Over_Two-Dumbbell_Row/0.jpg",
     "Bent_Over_Two-Dumbbell_Row/1.jpg"
   ],
-  "id": "Bent_Over_Two-Dumbbell_Row"
+  "id": "Bent_Over_Two-Dumbbell_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore a due manubri a busto flesso",
+      "instructions": [
+        "Con un manubrio in ciascuna mano (palmi rivolti verso il torso), piega leggermente le ginocchia e porta il torso in avanti flettendoti dal busto; mentre ti pieghi assicurati di mantenere la schiena dritta finché non è quasi parallela al pavimento. Consiglio: assicurati di mantenere la testa alta. I pesi devono pendere direttamente davanti a te mentre le braccia pendono perpendicolari al pavimento e al torso. Questa è la tua posizione di partenza.",
+        "Mantenendo il torso fermo, solleva i manubri verso il fianco (mentre espiri), mantenendo i gomiti vicini al corpo (non esercitare alcuna forza con l'avambraccio oltre a sostenere i pesi). Nella posizione di massima contrazione, contrai i muscoli della schiena e mantieni per un secondo.",
+        "Abbassa lentamente il peso tornando alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "postura"
+    ]
+  }
 }

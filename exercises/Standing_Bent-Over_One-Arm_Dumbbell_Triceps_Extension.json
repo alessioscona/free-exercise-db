@@ -23,5 +23,25 @@
     "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/0.jpg",
     "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension/1.jpg"
   ],
-  "id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension"
+  "id": "Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con manubrio a un braccio in piedi, busto flesso",
+      "instructions": [
+        "Con un manubrio in una mano e il palmo rivolto verso il busto, piega leggermente le ginocchia e porta il busto in avanti flettendoti dall'anca, mantenendo la schiena dritta finché non è quasi parallela al pavimento. Assicurati di mantenere la testa alta.",
+        "Il braccio deve essere vicino al busto e parallelo al pavimento, mentre l'avambraccio è rivolto verso il pavimento con la mano che tiene il peso. Consiglio: tra avambraccio e braccio deve esserci un angolo di 90 gradi. Questa è la posizione di partenza.",
+        "Mantenendo il braccio fermo, usa i tricipiti per sollevare il peso espirando, finché l'avambraccio è parallelo al pavimento e tutto il braccio è esteso. Come in molti altri esercizi per le braccia, si muove solo l'avambraccio.",
+        "Dopo una contrazione di un secondo in alto, abbassa lentamente il manubrio fino alla posizione di partenza, inspirando.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Cambia braccio e ripeti l'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

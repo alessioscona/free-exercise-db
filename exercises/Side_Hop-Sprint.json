@@ -23,5 +23,23 @@
     "Side_Hop-Sprint/0.jpg",
     "Side_Hop-Sprint/1.jpg"
   ],
-  "id": "Side_Hop-Sprint"
+  "id": "Side_Hop-Sprint",
+  "translations": {
+    "it": {
+      "name": "Salto laterale con scatto",
+      "instructions": [
+        "Posizionati di fianco a un cono o a un ostacolo.",
+        "Inizia questo esercizio saltando lateralmente oltre l'ostacolo, rimbalzando dall'atterraggio per saltare di nuovo al punto di partenza.",
+        "Salta per un numero prestabilito di ripetizioni il più rapidamente possibile e concludi l'esercizio con uno scatto breve dopo l'atterraggio dell'ultimo salto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

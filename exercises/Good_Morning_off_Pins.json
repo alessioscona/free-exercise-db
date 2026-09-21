@@ -21,5 +21,23 @@
     "Good_Morning_off_Pins/0.jpg",
     "Good_Morning_off_Pins/1.jpg"
   ],
-  "id": "Good_Morning_off_Pins"
+  "id": "Good_Morning_off_Pins",
+  "translations": {
+    "it": {
+      "name": "Good Morning dai supporti",
+      "instructions": [
+        "Inizia con un bilanciere su un rack all'incirca alla stessa altezza del tuo stomaco. Piega il busto sotto il bilanciere e appoggia il bilanciere sulla parte posteriore delle spalle come faresti in uno squat da powerlifting, non sopra le spalle. All'altezza corretta, quando sei piegato devi essere quasi parallelo al pavimento. Mantieni la schiena compatta, le scapole unite e le ginocchia leggermente piegate. Mantieni la schiena inarcata e la colonna cervicale in corretto allineamento.",
+        "Inizia il movimento estendendo le anche con i glutei e i femorali, fino a trovarti in piedi con il peso. Abbassa lentamente il peso riportandolo sui supporti e torna alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "lombare",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

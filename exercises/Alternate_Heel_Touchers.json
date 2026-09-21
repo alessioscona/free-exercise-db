@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on the floor with the knees bent and the feet on the floor around 18-24 inches apart. Your arms should be extended by your side. This will be your starting position.",
     "Crunch over your torso forward and up about 3-4 inches to the right side and touch your right heel as you hold the contraction for a second. Exhale while performing this movement.",
@@ -22,5 +20,25 @@
     "Alternate_Heel_Touchers/0.jpg",
     "Alternate_Heel_Touchers/1.jpg"
   ],
-  "id": "Alternate_Heel_Touchers"
+  "id": "Alternate_Heel_Touchers",
+  "translations": {
+    "it": {
+      "name": "Tocchi alternati dei talloni",
+      "instructions": [
+        "Sdraiati a terra con le ginocchia piegate e i piedi appoggiati al suolo a una distanza di circa 45-60 cm. Le braccia devono essere distese lungo i fianchi. Questa sarà la posizione di partenza.",
+        "Solleva il busto in avanti e verso l'alto di circa 8-10 cm verso il lato destro e tocca il tallone destro mantenendo la contrazione per un secondo. Espira durante l'esecuzione di questo movimento.",
+        "Ora torna lentamente alla posizione di partenza mentre inspiri.",
+        "Ora solleva il busto in avanti e verso l'alto di circa 8-10 cm verso il lato sinistro e tocca il tallone sinistro mantenendo la contrazione per un secondo. Espira durante l'esecuzione di questo movimento, poi torna alla posizione di partenza mentre inspiri. Ora che entrambi i talloni sono stati toccati, si considera 1 ripetizione.",
+        "Continua ad alternare i lati in questo modo fino a completare tutte le ripetizioni prescritte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "bassa-intensita"
+    ]
+  }
 }

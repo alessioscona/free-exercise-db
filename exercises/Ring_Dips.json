@@ -22,5 +22,25 @@
     "Ring_Dips/0.jpg",
     "Ring_Dips/1.jpg"
   ],
-  "id": "Ring_Dips"
+  "id": "Ring_Dips",
+  "translations": {
+    "it": {
+      "name": "Dip agli anelli",
+      "instructions": [
+        "Afferra un anello in ciascuna mano, poi fai un piccolo salto per aiutarti a raggiungere la posizione di partenza con le braccia bloccate ed estese.",
+        "Inizia flettendo il gomito, abbassando il corpo finché le braccia superano i 90 gradi. Evita di oscillare e mantieni una buona postura durante tutta la discesa.",
+        "Inverti il movimento estendendo il gomito, spingendoti di nuovo verso l'alto nella posizione di partenza.",
+        "Ripeti per il numero desiderato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

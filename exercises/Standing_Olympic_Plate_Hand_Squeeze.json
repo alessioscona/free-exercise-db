@@ -21,5 +21,24 @@
     "Standing_Olympic_Plate_Hand_Squeeze/0.jpg",
     "Standing_Olympic_Plate_Hand_Squeeze/1.jpg"
   ],
-  "id": "Standing_Olympic_Plate_Hand_Squeeze"
+  "id": "Standing_Olympic_Plate_Hand_Squeeze",
+  "translations": {
+    "it": {
+      "name": "Schiacciamento manuale del disco olimpico in piedi",
+      "instructions": [
+        "Per iniziare, stai dritto tenendo un disco per il bordo a braccio teso in ciascuna mano con presa neutra (palmi rivolti verso l'interno). I piedi devono essere alla larghezza delle spalle. Questa sarà la posizione di partenza.",
+        "Abbassa i dischi finché le dita non sono quasi estese ma riescono ancora a trattenere i pesi. Inspira mentre abbassi i dischi.",
+        "Ora solleva i dischi di nuovo alla posizione di partenza espirando, chiudendo le mani.",
+        "Ripeti per il numero di ripetizioni consigliato nel tuo programma."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "mano",
+      "polso",
+      "forza"
+    ]
+  }
 }

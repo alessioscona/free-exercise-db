@@ -23,5 +23,26 @@
     "Ball_Leg_Curl/0.jpg",
     "Ball_Leg_Curl/1.jpg"
   ],
-  "id": "Ball_Leg_Curl"
+  "id": "Ball_Leg_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl femorale con fitball",
+      "instructions": [
+        "Inizia a terra sdraiato sulla schiena con i piedi appoggiati sopra la fitball.",
+        "Posiziona la fitball in modo che, quando le gambe sono estese, le caviglie siano sopra la fitball. Questa sarà la tua posizione di partenza.",
+        "Solleva le anche da terra, mantenendo il peso sulle scapole e sui piedi.",
+        "Fletti le ginocchia, tirando la fitball il più vicino possibile a te e contraendo i femorali.",
+        "Dopo una breve pausa, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "core",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

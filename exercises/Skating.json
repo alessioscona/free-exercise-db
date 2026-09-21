@@ -23,5 +23,22 @@
     "Skating/0.jpg",
     "Skating/1.jpg"
   ],
-  "id": "Skating"
+  "id": "Skating",
+  "translations": {
+    "it": {
+      "name": "Pattinaggio",
+      "instructions": [
+        "Il pattinaggio a rotelle è un'attività divertente che può essere efficace nel migliorare la capacità cardiorespiratoria e la resistenza muscolare. Richiede un equilibrio e una coordinazione relativamente buoni. È necessario imparare le basi del pattinaggio, incluse virate e arresto, e indossare protezioni per evitare possibili infortuni.",
+        "Puoi pattinare a un ritmo comodo per 30 minuti consecutivi. Se vuoi una sfida cardio, fai pattinaggio a intervalli: pattina veloce per due minuti ogni cinque minuti, usando i tre minuti rimanenti per recuperare. Una persona di 150 libbre brucia tipicamente circa 175 calorie in 30 minuti di pattinaggio a un ritmo comodo, simile a una camminata sostenuta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "equilibrio",
+      "propriocezione",
+      "controllo-motorio"
+    ]
+  }
 }

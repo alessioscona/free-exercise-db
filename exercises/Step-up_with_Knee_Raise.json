@@ -21,5 +21,24 @@
     "Step-up_with_Knee_Raise/0.jpg",
     "Step-up_with_Knee_Raise/1.jpg"
   ],
-  "id": "Step-up_with_Knee_Raise"
+  "id": "Step-up_with_Knee_Raise",
+  "translations": {
+    "it": {
+      "name": "Step-up con sollevamento del ginocchio",
+      "instructions": [
+        "Posizionati in piedi davanti a un box o a una panca di altezza adeguata con i piedi uniti. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento salendo, appoggiando il piede sinistro sulla sommità della panca. Estendi l'anca e il ginocchio della gamba anteriore per sollevarti sul box. Mentre ti alzi sul box con la gamba sinistra, flette il ginocchio e l'anca destri, portando il ginocchio il più in alto possibile.",
+        "Inverti il movimento per scendere dal box, poi ripeti la sequenza con la gamba opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "equilibrio",
+      "forza"
+    ]
+  }
 }

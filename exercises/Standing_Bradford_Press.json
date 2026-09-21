@@ -23,5 +23,27 @@
     "Standing_Bradford_Press/0.jpg",
     "Standing_Bradford_Press/1.jpg"
   ],
-  "id": "Standing_Bradford_Press"
+  "id": "Standing_Bradford_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni Bradford in piedi",
+      "instructions": [
+        "Posiziona un bilanciere carico all'altezza delle spalle in un rack. Con una presa prona alla larghezza delle spalle, inizia con il bilanciere appoggiato davanti alle spalle. Questa è la tua posizione di partenza.",
+        "Inizia il sollevamento estendendo i gomiti per spingere il bilanciere sopra la testa. Evita di bloccare completamente i gomiti mentre sposti il peso dietro la testa.",
+        "Abbassa il bilanciere fino alla parte posteriore della testa finché i gomiti formano un angolo retto.",
+        "Solleva il bilanciere di nuovo sopra la testa estendendo i gomiti.",
+        "Abbassa il bilanciere fino alla posizione di partenza.",
+        "Alterna in questo modo finché non completi il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione",
+      "catena-cinetica"
+    ]
+  }
 }

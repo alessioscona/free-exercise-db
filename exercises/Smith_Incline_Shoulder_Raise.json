@@ -23,5 +23,26 @@
     "Smith_Incline_Shoulder_Raise/0.jpg",
     "Smith_Incline_Shoulder_Raise/1.jpg"
   ],
-  "id": "Smith_Incline_Shoulder_Raise"
+  "id": "Smith_Incline_Shoulder_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzata delle spalle su panca inclinata alla Smith",
+      "instructions": [
+        "Posiziona una panca inclinata sotto la macchina Smith. Posiziona il bilanciere a un'altezza che puoi raggiungere quando sei sdraiato e le braccia sono quasi completamente estese. Una volta selezionato il peso necessario, sdraiati sulla panca inclinata e assicurati che le spalle siano allineate proprio sotto il bilanciere.",
+        "Usando una presa prona (palmi in avanti) alla larghezza delle spalle, solleva il bilanciere dal supporto e tienilo dritto sopra di te con una leggera flessione dei gomiti. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, solleva il bilanciere fino a quando le braccia sono completamente estese. Nota: la contrazione dovrebbe essere avvertita attorno alle spalle.",
+        "Dopo una pausa di un secondo, riporta il bilanciere giù alla posizione di partenza mentre inspiri.",
+        "Ripeti il movimento per il numero prescritto di ripetizioni.",
+        "Quando hai finito, riponi il bilanciere nel supporto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

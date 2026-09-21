@@ -22,5 +22,25 @@
     "Hip_Lift_with_Band/0.jpg",
     "Hip_Lift_with_Band/1.jpg"
   ],
-  "id": "Hip_Lift_with_Band"
+  "id": "Hip_Lift_with_Band",
+  "translations": {
+    "it": {
+      "name": "Sollevamento dell'anca con elastico",
+      "instructions": [
+        "Dopo aver scelto un elastico adatto, sdraiati al centro del rack, dopo aver fissato l'elastico su entrambi i lati. Se il rack non ha pioli, l'elastico può essere fissato usando manubri pesanti o oggetti simili, assicurandoti solo che non si muovano.",
+        "Regola la posizione in modo che l'elastico sia direttamente sopra i fianchi. Piega le ginocchia e appoggia i piedi piatti sul pavimento. Le mani possono essere sul pavimento o tenere l'elastico in posizione.",
+        "Mantenendo le spalle a terra, spingi attraverso i talloni per sollevare i fianchi, premendo contro l'elastico il più in alto possibile.",
+        "Fai una pausa in cima al movimento e riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -25,5 +25,23 @@
     "Heaving_Snatch_Balance/0.jpg",
     "Heaving_Snatch_Balance/1.jpg"
   ],
-  "id": "Heaving_Snatch_Balance"
+  "id": "Heaving_Snatch_Balance",
+  "translations": {
+    "it": {
+      "name": "Snatch balance con spinta",
+      "instructions": [
+        "Questo esercizio ti aiuta a imparare lo snatch. Inizia tenendo un carico leggero appoggiato dietro le spalle. I piedi devono essere leggermente più larghi della larghezza dei fianchi, con le punte rivolte verso l'esterno, nella stessa posizione in cui esegui uno squat.",
+        "Inizia con una leggera flessione delle ginocchia e risali rapidamente per scaricare brevemente il bilanciere. Spingiti sotto il bilanciere, sollevandolo sopra la testa mentre scendi in uno squat completo.",
+        "Torna in posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "controllo-motorio"
+    ]
+  }
 }

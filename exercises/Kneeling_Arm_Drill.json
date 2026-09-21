@@ -21,5 +21,24 @@
     "Kneeling_Arm_Drill/0.jpg",
     "Kneeling_Arm_Drill/1.jpg"
   ],
-  "id": "Kneeling_Arm_Drill"
+  "id": "Kneeling_Arm_Drill",
+  "translations": {
+    "it": {
+      "name": "Esercizio di oscillazione delle braccia in ginocchio",
+      "instructions": [
+        "Questo esercizio aiuta ad aumentare l'efficienza delle braccia durante la corsa. Inizia in ginocchio, con il piede sinistro davanti e il ginocchio destro a terra. Applica pressione attraverso il tallone anteriore per mantenere attivati glutei e femorali.",
+        "Inizia bloccando le braccia in oscillazioni lunghe, simili a un pendolo. Chiudi l'angolo delle braccia, bloccandole come faresti durante il jogging, progredendo verso la corsa e infine lo sprint.",
+        "Non appena le mani superano l'anca, accelerale in avanti durante il movimento di sprint per muoverle il più rapidamente possibile.",
+        "Cambia ginocchio e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica",
+      "deambulazione"
+    ]
+  }
 }

@@ -23,5 +23,24 @@
     "Kettlebell_Windmill/0.jpg",
     "Kettlebell_Windmill/1.jpg"
   ],
-  "id": "Kettlebell_Windmill"
+  "id": "Kettlebell_Windmill",
+  "translations": {
+    "it": {
+      "name": "Mulino con kettlebell",
+      "instructions": [
+        "Posiziona un kettlebell davanti al piede guida ed esegui un clean and press sopra la testa con il braccio opposto. Esegui il clean del kettlebell alla spalla estendendo attraverso gambe e anche mentre tiri il kettlebell verso le spalle. Ruota il polso mentre lo fai, in modo che il palmo sia rivolto in avanti. Spingilo sopra la testa estendendo il gomito.",
+        "Mantenendo il kettlebell bloccato in alto in ogni momento, spingi il sedere in fuori nella direzione del kettlebell bloccato. Ruota i piedi verso l'esterno a un angolo di quarantacinque gradi rispetto al braccio con il kettlebell bloccato. Flettendo l'anca su un lato, spingendo il sedere in fuori, inclinati lentamente finché riesci a toccare il pavimento con la mano libera. Mantieni gli occhi sul kettlebell che tieni sopra la testa in ogni momento.",
+        "Fai una pausa di un secondo dopo aver raggiunto il pavimento e inverti il movimento fino alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "core",
+      "mobilita",
+      "stabilizzazione"
+    ]
+  }
 }

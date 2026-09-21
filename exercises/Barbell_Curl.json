@@ -22,5 +22,25 @@
     "Barbell_Curl/0.jpg",
     "Barbell_Curl/1.jpg"
   ],
-  "id": "Barbell_Curl"
+  "id": "Barbell_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl con Bilanciere",
+      "instructions": [
+        "Stai in piedi con il busto eretto tenendo un bilanciere con una presa alla larghezza delle spalle. I palmi delle mani devono essere rivolti in avanti e i gomiti devono essere vicini al busto. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia superiori ferme, flette i pesi in avanti contraendo i bicipiti mentre espiri. Suggerimento: solo gli avambracci devono muoversi.",
+        "Continua il movimento finché i bicipiti non sono completamente contratti e il bilanciere è all'altezza delle spalle. Mantieni la posizione di contrazione per un secondo e contrai i bicipiti con forza.",
+        "Inizia lentamente a riportare il bilanciere alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

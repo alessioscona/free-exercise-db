@@ -22,5 +22,25 @@
     "Decline_Push-Up/0.jpg",
     "Decline_Push-Up/1.jpg"
   ],
-  "id": "Decline_Push-Up"
+  "id": "Decline_Push-Up",
+  "translations": {
+    "it": {
+      "name": "Piegamenti in declinazione",
+      "instructions": [
+        "Sdraiati a terra prono e posiziona le mani a circa 90 cm di distanza mantenendo il busto sollevato a braccia distese. Sposta i piedi su un box o una panca. Questa sarà la tua posizione di partenza.",
+        "Poi abbassati verso il basso finché il petto quasi tocca il pavimento mentre inspiri.",
+        "Ora espira e spingi la parte superiore del corpo verso l'alto tornando alla posizione di partenza contraendo i pettorali.",
+        "Dopo una breve pausa nella posizione alta di contrazione, puoi iniziare ad abbassarti di nuovo per tutte le ripetizioni necessarie."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

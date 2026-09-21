@@ -24,5 +24,26 @@
     "Smith_Machine_Pistol_Squat/0.jpg",
     "Smith_Machine_Pistol_Squat/1.jpg"
   ],
-  "id": "Smith_Machine_Pistol_Squat"
+  "id": "Smith_Machine_Pistol_Squat",
+  "translations": {
+    "it": {
+      "name": "Pistol squat alla Smith Machine",
+      "instructions": [
+        "Per iniziare, imposta prima il bilanciere a un'altezza che corrisponda meglio alla tua statura. Mettiti sotto di esso e posiziona il bilanciere sulla parte posteriore delle spalle.",
+        "Afferra il bilanciere con le mani rivolte in avanti, sbloccalo e sollevalo dal rack estendendo le gambe. 3",
+        "Porta un piede in avanti di circa 30 cm davanti al bilanciere. Estendi l'altra gamba davanti a te, tenendola sollevata da terra. Guarda sempre in avanti e mantieni la colonna neutra o leggermente inarcata. Questa sarà la tua posizione di partenza.",
+        "Mantenendo una buona postura, abbassati flettendo il ginocchio e l'anca, scendendo il più possibile in base alla tua flessibilità.",
+        "Fai una breve pausa in basso e poi riporta alla posizione di partenza spingendo con il tallone del piede, estendendo il ginocchio e l'anca."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "equilibrio",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand facing a wall from several feet away. Stagger your stance, placing one foot forward.",
     "Lean forward and rest your hands on the wall, keeping your heel, hip and head in a straight line.",
@@ -20,5 +18,23 @@
     "Calf_Stretch_Hands_Against_Wall/0.jpg",
     "Calf_Stretch_Hands_Against_Wall/1.jpg"
   ],
-  "id": "Calf_Stretch_Hands_Against_Wall"
+  "id": "Calf_Stretch_Hands_Against_Wall",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei polpacci con le mani contro il muro",
+      "instructions": [
+        "Posizionati in piedi di fronte a un muro a circa un metro di distanza. Metti i piedi sfalsati, posizionando un piede in avanti.",
+        "Piegati in avanti e appoggia le mani al muro, mantenendo tallone, anca e testa in linea retta.",
+        "Cerca di mantenere il tallone a terra. Mantieni per 10-20 secondi e poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "caviglia",
+      "mobilita"
+    ]
+  }
 }

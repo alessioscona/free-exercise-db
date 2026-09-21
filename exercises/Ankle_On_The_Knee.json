@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "glutes"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "From a lying position, bend your knees and keep your feet on the floor.",
     "Place your ankle of one foot on your opposite knee.",
@@ -20,5 +18,23 @@
     "Ankle_On_The_Knee/0.jpg",
     "Ankle_On_The_Knee/1.jpg"
   ],
-  "id": "Ankle_On_The_Knee"
+  "id": "Ankle_On_The_Knee",
+  "translations": {
+    "it": {
+      "name": "Caviglia sul ginocchio",
+      "instructions": [
+        "Da una posizione supina, piega le ginocchia e mantieni i piedi a terra.",
+        "Appoggia la caviglia di un piede sul ginocchio opposto.",
+        "Afferra la coscia o il ginocchio della gamba inferiore e tira entrambe le gambe verso il petto. Rilascia il collo e le spalle. Mantieni per 10-20 secondi, poi cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "allungamento",
+      "lombare"
+    ]
+  }
 }

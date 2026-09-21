@@ -21,5 +21,24 @@
     "Leverage_Incline_Chest_Press/0.jpg",
     "Leverage_Incline_Chest_Press/1.jpg"
   ],
-  "id": "Leverage_Incline_Chest_Press"
+  "id": "Leverage_Incline_Chest_Press",
+  "translations": {
+    "it": {
+      "name": "Chest press inclinata con leva",
+      "instructions": [
+        "Carica un peso adeguato sui perni e regola il sedile in base alla tua altezza. All'inizio del movimento le maniglie devono trovarsi vicino alla parte superiore dei pettorali. Il petto e la testa devono essere in alto e le scapole addotte. Questa sarà la tua posizione di partenza.",
+        "Spingi le maniglie in avanti estendendo il gomito.",
+        "Dopo una breve pausa in alto, riporta il peso appena sopra la posizione di partenza, mantenendo la tensione sui muscoli senza riportare il peso ai fermi fino al termine della serie."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "forza",
+      "spalla",
+      "carico-progressivo",
+      "concentrica"
+    ]
+  }
 }

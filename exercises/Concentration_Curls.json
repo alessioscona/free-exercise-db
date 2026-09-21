@@ -22,5 +22,25 @@
     "Concentration_Curls/0.jpg",
     "Concentration_Curls/1.jpg"
   ],
-  "id": "Concentration_Curls"
+  "id": "Concentration_Curls",
+  "translations": {
+    "it": {
+      "name": "Curl di concentrazione",
+      "instructions": [
+        "Siediti su una panca piana con un manubrio davanti a te, tra le gambe. Le gambe devono essere divaricate, con le ginocchia piegate e i piedi a terra.",
+        "Usa il braccio destro per raccogliere il manubrio. Appoggia la parte posteriore del braccio destro sulla parte superiore della coscia interna destra. Ruota il palmo della mano finché non è rivolto in avanti, lontano dalla coscia. Consiglio: il braccio deve essere esteso e il manubrio sollevato da terra. Questa sarà la tua posizione di partenza.",
+        "Mantenendo fermo il braccio, fletti il peso in avanti contraendo i bicipiti mentre espiri. Solo gli avambracci devono muoversi. Continua il movimento finché i bicipiti non sono completamente contratti e il manubrio è all'altezza della spalla. Consiglio: nella fase alta del movimento assicurati che il mignolo sia più in alto del pollice. Questo garantisce una buona contrazione. Mantieni la posizione contratta per un secondo mentre contrai i bicipiti.",
+        "Inizia lentamente a riportare il manubrio alla posizione di partenza mentre inspiri. Attenzione: evita in ogni momento movimenti di slancio.",
+        "Ripeti per il numero di ripetizioni consigliato. Poi ripeti il movimento con il braccio sinistro."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

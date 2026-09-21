@@ -23,5 +23,25 @@
     "Close-Grip_EZ-Bar_Press/0.jpg",
     "Close-Grip_EZ-Bar_Press/1.jpg"
   ],
-  "id": "Close-Grip_EZ-Bar_Press"
+  "id": "Close-Grip_EZ-Bar_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione con bilanciere EZ a presa stretta",
+      "instructions": [
+        "Sdraiati su una panca piana con un bilanciere EZ caricato con un peso adeguato.",
+        "Con una presa stretta solleva il bilanciere e tienilo dritto sopra il busto con i gomiti vicini al corpo. Le braccia devono essere perpendicolari al pavimento. Questa sarà la tua posizione di partenza.",
+        "Ora abbassa il bilanciere verso la parte bassa del petto mentre inspiri. Mantieni i gomiti vicini al busto durante questo movimento.",
+        "Usando i tricipiti per spingere il bilanciere verso l'alto, spingilo di nuovo alla posizione di partenza estendendo i gomiti mentre espiri.",
+        "Ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "spalla"
+    ]
+  }
 }

@@ -24,5 +24,27 @@
     "Lying_T-Bar_Row/0.jpg",
     "Lying_T-Bar_Row/1.jpg"
   ],
-  "id": "Lying_T-Bar_Row"
+  "id": "Lying_T-Bar_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore al T-bar da sdraiato",
+      "instructions": [
+        "Carica la macchina per rematore al T-bar con il peso desiderato e regola l'altezza delle gambe in modo che la parte superiore del petto sia all'altezza della sommità del cuscinetto. Suggerimento: in alcune macchine puoi solo salire sul gradino appropriato che ti consente di trovarti a un'altezza tale da avere la parte superiore del petto sulla sommità del cuscinetto.",
+        "Sdraiati prono sul cuscinetto e afferra le maniglie. Puoi usare una presa prona, supina o neutra a seconda della parte della schiena che vuoi enfatizzare.",
+        "Solleva il bilanciere dal supporto ed estendi le braccia davanti a te. Questa sarà la posizione di partenza.",
+        "Mentre espiri, tira lentamente il peso verso l'alto e contrai la schiena nella parte alta del movimento. Suggerimento: mantieni le braccia superiori il più vicino possibile al busto per tutto il movimento per coinvolgere meglio i muscoli della schiena. Inoltre, non sollevare il corpo dal cuscinetto in nessun momento ed evita di usare i bicipiti per sollevare il peso.",
+        "Dopo una contrazione di un secondo nella parte alta del movimento, mentre inspiri, torna lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "forza",
+      "stabilizzazione",
+      "catena-cinetica"
+    ]
+  }
 }

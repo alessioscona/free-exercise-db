@@ -24,5 +24,25 @@
     "Narrow_Stance_Leg_Press/0.jpg",
     "Narrow_Stance_Leg_Press/1.jpg"
   ],
-  "id": "Narrow_Stance_Leg_Press"
+  "id": "Narrow_Stance_Leg_Press",
+  "translations": {
+    "it": {
+      "name": "Leg press a stance stretta",
+      "instructions": [
+        "Usando una macchina per leg press, siediti sulla macchina e posiziona le gambe sulla pedana direttamente davanti a te con una stance stretta, inferiore alla larghezza delle spalle, con le punte dei piedi leggermente rivolte verso l'esterno. I piedi devono essere a circa 3 pollici o meno di distanza. Suggerimento: Mantieni la testa in alto in ogni momento e mantieni sempre la schiena sul cuscinetto.",
+        "Abbassa le barre di sicurezza che tengono in posizione la pedana caricata e spingi la pedana completamente verso l'alto finché le gambe sono completamente estese davanti a te. Suggerimento: Assicurati di non bloccare le ginocchia. Il busto e le gambe devono formare un angolo perfetto di 90 gradi. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, abbassa lentamente la pedana finché cosce e gambe formano un angolo di 90 gradi.",
+        "Spingendo principalmente con i talloni dei piedi e usando i quadricipiti, torna alla posizione di partenza mentre espiri.",
+        "Ripeti per il numero di ripetizioni raccomandato e assicurati di bloccare correttamente i perni di sicurezza una volta terminato. Non vuoi che la pedana ti cada addosso completamente carica."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

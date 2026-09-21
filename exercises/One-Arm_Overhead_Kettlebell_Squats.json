@@ -23,5 +23,24 @@
     "One-Arm_Overhead_Kettlebell_Squats/0.jpg",
     "One-Arm_Overhead_Kettlebell_Squats/1.jpg"
   ],
-  "id": "One-Arm_Overhead_Kettlebell_Squats"
+  "id": "One-Arm_Overhead_Kettlebell_Squats",
+  "translations": {
+    "it": {
+      "name": "Squat unilaterale sopra la testa con kettlebell",
+      "instructions": [
+        "Esegui un clean e un press con un kettlebell usando un braccio. Porta il kettlebell alla spalla estendendo gambe e anche mentre tiri il kettlebell verso la spalla. Ruota il polso nel farlo. Spingi il peso sopra la testa estendendo il gomito. Questa sarà la tua posizione di partenza.",
+        "Guardando dritto davanti a te e mantenendo il kettlebell bloccato sopra di te, fletti ginocchia e anche e abbassa il busto tra le gambe, mantenendo testa e petto in alto.",
+        "Fermati un secondo nella posizione più bassa prima di risalire in alto, spingendo attraverso i talloni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

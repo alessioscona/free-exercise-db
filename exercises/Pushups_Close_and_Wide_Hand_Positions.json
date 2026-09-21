@@ -22,5 +22,24 @@
     "Pushups_Close_and_Wide_Hand_Positions/0.jpg",
     "Pushups_Close_and_Wide_Hand_Positions/1.jpg"
   ],
-  "id": "Pushups_Close_and_Wide_Hand_Positions"
+  "id": "Pushups_Close_and_Wide_Hand_Positions",
+  "translations": {
+    "it": {
+      "name": "Piegamenti (posizione delle mani stretta e ampia)",
+      "instructions": [
+        "Sdraiati a terra prono con il corpo dritto, le punte dei piedi a terra e le mani più larghe della larghezza delle spalle per una posizione ampia delle mani, oppure più strette della larghezza delle spalle per una posizione stretta. Assicurati di mantenere il busto sollevato a braccia distese.",
+        "Abbassati fino a quando il petto quasi tocca il pavimento, inspirando.",
+        "Usando i muscoli pettorali, spingi la parte superiore del corpo di nuovo alla posizione di partenza e contrai i pettorali. Espira durante questo movimento.",
+        "Dopo una pausa di un secondo nella posizione di contrazione, ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

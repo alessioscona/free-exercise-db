@@ -26,5 +26,26 @@
     "Narrow_Stance_Squats/0.jpg",
     "Narrow_Stance_Squats/1.jpg"
   ],
-  "id": "Narrow_Stance_Squats"
+  "id": "Narrow_Stance_Squats",
+  "translations": {
+    "it": {
+      "name": "Squat a stance stretta",
+      "instructions": [
+        "Questo esercizio è meglio eseguirlo all'interno di un rack per squat per motivi di sicurezza. Per iniziare, posiziona prima il bilanciere sul rack all'altezza che meglio corrisponde alla tua statura. Una volta scelta l'altezza corretta e caricato il bilanciere, entra sotto il bilanciere e appoggia la parte posteriore delle spalle (leggermente sotto il collo) lungo di esso.",
+        "Afferra il bilanciere con entrambe le braccia su ciascun lato e sollevalo dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack e posiziona le gambe con una stance stretta, inferiore alla larghezza delle spalle, con le punte dei piedi leggermente rivolte verso l'esterno. I piedi devono essere a circa 3-6 pollici di distanza. Mantieni la testa in alto in ogni momento (guardare in basso ti farà perdere l'equilibrio) e mantieni la schiena dritta. Questa sarà la tua posizione di partenza. (Nota: ai fini di questa trattazione useremo la stance media descritta sopra, che mira a uno sviluppo generale; tuttavia puoi scegliere una qualsiasi delle tre stance discusse nella sezione sulle posizioni dei piedi).",
+        "Inizia ad abbassare lentamente il bilanciere piegando le ginocchia mantenendo una postura dritta con la testa in alto. Continua a scendere finché l'angolo tra la coscia e i polpacci diventa leggermente inferiore a 90 gradi (punto in cui le cosce sono sotto il parallelo rispetto al pavimento). Inspira mentre esegui questa parte del movimento. Suggerimento: Se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia deve formare una linea retta immaginaria con le punte dei piedi, perpendicolare alla parte frontale. Se le ginocchia superano quella linea immaginaria (se superano le punte dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a sollevare il bilanciere mentre espiri spingendo il pavimento principalmente con il tallone del piede, raddrizzando nuovamente le gambe e tornando alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni raccomandato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

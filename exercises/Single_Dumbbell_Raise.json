@@ -21,5 +21,24 @@
     "Single_Dumbbell_Raise/0.jpg",
     "Single_Dumbbell_Raise/1.jpg"
   ],
-  "id": "Single_Dumbbell_Raise"
+  "id": "Single_Dumbbell_Raise",
+  "translations": {
+    "it": {
+      "name": "Sollevamento con un singolo manubrio",
+      "instructions": [
+        "Con una posizione ampia dei piedi, tieni un manubrio con entrambe le mani, afferrando la testa del manubrio invece dell'impugnatura. Le braccia devono essere estese e pendere all'altezza della vita. Questa sarà la tua posizione di partenza.",
+        "Solleva il peso fino a portarlo sopra il livello delle spalle, mantenendo le braccia estese. Il busto e le anche devono rimanere fermi per tutta la durata del movimento.",
+        "Riporta alla posizione di partenza e ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica",
+      "controllo-motorio"
+    ]
+  }
 }

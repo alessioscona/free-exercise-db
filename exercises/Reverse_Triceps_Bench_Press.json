@@ -23,5 +23,26 @@
     "Reverse_Triceps_Bench_Press/0.jpg",
     "Reverse_Triceps_Bench_Press/1.jpg"
   ],
-  "id": "Reverse_Triceps_Bench_Press"
+  "id": "Reverse_Triceps_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Panca per tricipiti con presa inversa",
+      "instructions": [
+        "Sdraiati supino su una panca piana. Usando una presa stretta e supina (circa alla larghezza delle spalle), solleva il bilanciere dal supporto e tienilo dritto sopra di te con le braccia bloccate ed estese davanti a te, perpendicolari al pavimento. Questa sarà la tua posizione di partenza.",
+        "Inspirando, scendi lentamente finché senti il bilanciere sul centro del petto. Consiglio: assicurati che, a differenza di una normale distensione su panca, tu mantenga i gomiti vicini al busto in ogni momento per massimizzare il coinvolgimento dei tricipiti.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza espirando e spingi il bilanciere usando i muscoli tricipiti. Blocca le braccia nella posizione contratta, mantieni per un secondo e poi inizia a scendere lentamente di nuovo. Consiglio: scendere dovrebbe richiedere almeno il doppio del tempo rispetto a salire.",
+        "Ripeti il movimento per il numero prescritto di ripetizioni.",
+        "Quando hai finito, riponi il bilanciere nel supporto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

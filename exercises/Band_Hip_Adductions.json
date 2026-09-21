@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "adductors"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Anchor a band around a solid post or other object.",
     "Stand with your left side to the post, and put your right foot through the band, getting it around the ankle.",
@@ -23,5 +21,27 @@
     "Band_Hip_Adductions/0.jpg",
     "Band_Hip_Adductions/1.jpg"
   ],
-  "id": "Band_Hip_Adductions"
+  "id": "Band_Hip_Adductions",
+  "translations": {
+    "it": {
+      "name": "Adduzioni dell'anca con elastico",
+      "instructions": [
+        "Fissa un elastico attorno a un palo solido o a un altro oggetto.",
+        "Mettiti in piedi con il fianco sinistro verso il palo e inserisci il piede destro nell'elastico, facendolo passare attorno alla caviglia.",
+        "Mantieni la posizione eretta e tieniti al palo se necessario. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il ginocchio dritto, solleva la gamba destra lateralmente il più possibile.",
+        "Riporta alla posizione di partenza e ripeti per il numero di ripetizioni desiderato.",
+        "Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione",
+      "controllo-motorio"
+    ]
+  }
 }

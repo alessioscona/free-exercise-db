@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit next to a low pulley sideways (with legs stretched in front of you or crossed) and grasp the single hand cable attachment with the arm nearest to the cable. Tip: If you can adjust the pulley's height, you can use a flat bench to sit on instead.",
     "Position the elbow against your side with the elbow bent at 90° and the arm pointing towards the pulley. This will be your starting position.",
@@ -22,5 +20,26 @@
     "Cable_Internal_Rotation/0.jpg",
     "Cable_Internal_Rotation/1.jpg"
   ],
-  "id": "Cable_Internal_Rotation"
+  "id": "Cable_Internal_Rotation",
+  "translations": {
+    "it": {
+      "name": "Rotazione interna ai cavi",
+      "instructions": [
+        "Siediti di fianco a una puleggia bassa (con le gambe distese davanti a te o incrociate) e afferra l'accessorio a maniglia singola con il braccio più vicino al cavo. Suggerimento: se puoi regolare l'altezza della puleggia, puoi usare una panca piatta su cui sederti.",
+        "Posiziona il gomito contro il fianco con il gomito piegato a 90° e il braccio rivolto verso la puleggia. Questa sarà la posizione di partenza.",
+        "Tira l'accessorio a maniglia singola verso il corpo ruotando internamente la spalla finché l'avambraccio non attraversa gli addominali. Creerai un semicerchio immaginario. Suggerimento: l'avambraccio deve essere perpendicolare al busto in ogni momento.",
+        "Torna lentamente alla posizione iniziale.",
+        "Ripeti per il numero raccomandato di ripetizioni, poi ripeti il movimento con il braccio successivo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

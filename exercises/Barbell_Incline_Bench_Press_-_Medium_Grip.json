@@ -23,5 +23,25 @@
     "Barbell_Incline_Bench_Press_-_Medium_Grip/0.jpg",
     "Barbell_Incline_Bench_Press_-_Medium_Grip/1.jpg"
   ],
-  "id": "Barbell_Incline_Bench_Press_-_Medium_Grip"
+  "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+  "translations": {
+    "it": {
+      "name": "Distensioni su panca inclinata con bilanciere - presa media",
+      "instructions": [
+        "Sdraiati supino su una panca inclinata. Con una presa di larghezza media (una presa che crea un angolo di 90 gradi a metà movimento tra avambracci e braccia), solleva il bilanciere dal supporto e mantienilo dritto sopra di te con le braccia bloccate. Questa sarà la tua posizione di partenza.",
+        "Inspirando, scendi lentamente fino a sentire il bilanciere sul petto superiore.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza espirando e spingi la barra usando i muscoli pettorali. Blocca le braccia nella posizione di contrazione, contrai il petto, mantieni per un secondo e poi inizia a scendere di nuovo lentamente. Consiglio: la fase di discesa deve durare almeno il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Al termine, riponi il bilanciere nel supporto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -25,5 +25,27 @@
     "Front_Barbell_Squat/0.jpg",
     "Front_Barbell_Squat/1.jpg"
   ],
-  "id": "Front_Barbell_Squat"
+  "id": "Front_Barbell_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat Frontale con Bilanciere",
+      "instructions": [
+        "Per motivi di sicurezza, questo esercizio va eseguito preferibilmente all'interno di un rack per squat. Per iniziare, posiziona prima il bilanciere sul rack all'altezza più adatta a te. Una volta scelta l'altezza corretta e caricato il bilanciere, porta le braccia sotto la barra mantenendo i gomiti alti e la parte superiore del braccio leggermente sopra la parallela al pavimento. Appoggia il bilanciere sulla parte superiore dei deltoidi e incrocia le braccia afferrando la barra per un controllo totale.",
+        "Solleva il bilanciere dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Allontanati dal rack e posiziona le gambe con una stance media alla larghezza delle spalle e le punte dei piedi leggermente rivolte verso l'esterno. Mantieni la testa alta in ogni momento, poiché guardare in basso ti farà perdere l'equilibrio, e mantieni anche la schiena dritta. Questa sarà la tua posizione di partenza. (Nota: ai fini di questa trattazione utilizzeremo la stance media sopra descritta, che mira a uno sviluppo generale; puoi comunque scegliere una qualsiasi delle tre stance descritte nella sezione sul posizionamento dei piedi).",
+        "Inizia ad abbassare lentamente il bilanciere piegando le ginocchia mentre mantieni una postura dritta con la testa alta. Continua a scendere finché l'angolo tra la coscia e i polpacci non diventa leggermente inferiore a 90 gradi (punto in cui le cosce sono sotto la parallela al pavimento). Inspira mentre esegui questa fase del movimento. Suggerimento: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia deve formare con le punte dei piedi una linea immaginaria retta perpendicolare al fronte. Se le ginocchia superano quella linea immaginaria (se vanno oltre le punte dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a sollevare il bilanciere espirando, spingendo il pavimento principalmente con la parte centrale del piede mentre raddrizzi di nuovo le gambe e torni alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

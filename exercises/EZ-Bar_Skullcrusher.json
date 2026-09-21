@@ -21,5 +21,24 @@
     "EZ-Bar_Skullcrusher/0.jpg",
     "EZ-Bar_Skullcrusher/1.jpg"
   ],
-  "id": "EZ-Bar_Skullcrusher"
+  "id": "EZ-Bar_Skullcrusher",
+  "translations": {
+    "it": {
+      "name": "Skullcrusher con bilanciere EZ",
+      "instructions": [
+        "Con una presa stretta, solleva il bilanciere EZ e tienilo con i gomiti vicini al busto mentre sei sdraiato sulla panca. Le braccia devono essere perpendicolari al pavimento. Questa sarà la posizione di partenza.",
+        "Mantenendo ferma la parte superiore delle braccia, abbassa il bilanciere flettendo i gomiti. Inspira durante questa fase del movimento. Fermati quando il bilanciere è direttamente sopra la fronte.",
+        "Solleva il bilanciere riportandolo alla posizione di partenza estendendo i gomiti ed espirando.",
+        "Ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "eccentrica"
+    ]
+  }
 }

@@ -21,5 +21,24 @@
     "Barbell_Glute_Bridge/0.jpg",
     "Barbell_Glute_Bridge/1.jpg"
   ],
-  "id": "Barbell_Glute_Bridge"
+  "id": "Barbell_Glute_Bridge",
+  "translations": {
+    "it": {
+      "name": "Ponte glutei con bilanciere",
+      "instructions": [
+        "Inizia seduto a terra con un bilanciere carico sopra le gambe. Usare una barra spessa o applicare un cuscinetto sul bilanciere può ridurre notevolmente il disagio causato da questo esercizio. Fai rotolare il bilanciere finché non si trova direttamente sopra le tue anche, poi sdraiati completamente a terra.",
+        "Inizia il movimento spingendo con i talloni ed estendendo le anche verticalmente contro il bilanciere. Il tuo peso deve essere sostenuto dalla parte superiore della schiena e dai talloni dei piedi.",
+        "Estendi il più possibile, poi inverti il movimento per tornare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "lombare",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

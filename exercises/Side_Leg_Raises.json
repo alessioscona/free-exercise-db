@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "adductors"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand next to a chair, which you may hold onto as a support. Stand on one leg. This will be your starting position.",
     "Keeping your leg straight, raise it as far out to the side as possible, and swing it back down, allowing it to cross the opposite leg.",
@@ -20,5 +18,24 @@
     "Side_Leg_Raises/0.jpg",
     "Side_Leg_Raises/1.jpg"
   ],
-  "id": "Side_Leg_Raises"
+  "id": "Side_Leg_Raises",
+  "translations": {
+    "it": {
+      "name": "Sollevamenti laterali della gamba",
+      "instructions": [
+        "Posizionati accanto a una sedia, che puoi tenere come supporto. Stai in appoggio su una gamba. Questa sarà la tua posizione di partenza.",
+        "Mantenendo la gamba distesa, sollevala il più possibile verso l'esterno e falla oscillare verso il basso, permettendole di incrociare la gamba opposta.",
+        "Ripeti questo movimento oscillatorio 5-10 volte, aumentando progressivamente il range di movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "mobilita",
+      "allungamento",
+      "equilibrio"
+    ]
+  }
 }

@@ -24,5 +24,25 @@
     "Frankenstein_Squat/0.jpg",
     "Frankenstein_Squat/1.jpg"
   ],
-  "id": "Frankenstein_Squat"
+  "id": "Frankenstein_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat di Frankenstein",
+      "instructions": [
+        "Questo esercizio didattico insegna il corretto posizionamento sia del bilanciere sia del corpo durante il clean e lo squat frontale.",
+        "Posiziona il bilanciere sulla parte anteriore delle spalle, rilasciando la presa ed estendendo le braccia davanti a te. Le spalle devono essere spinte in avanti per creare un appoggio, e il bilanciere deve essere a contatto con la gola. Assicurati di spostare in avanti solo le scapole; non flettere in avanti la colonna toracica.",
+        "Esegui lo squat flettendo le ginocchia e le anche, sedendoti tra le gambe. Mantieni il busto eretto, le braccia sollevate e le spalle in avanti, e il bilanciere deve restare in posizione. Scendi fino al punto più basso dello squat, finché i femorali non toccano i polpacci.",
+        "Riporta alla posizione eretta spingendo con la parte anteriore del tallone ed estendendo le ginocchia e le anche."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "mobilita",
+      "ginocchio",
+      "anca",
+      "postura"
+    ]
+  }
 }

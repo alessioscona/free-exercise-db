@@ -22,5 +22,25 @@
     "Close-Grip_EZ_Bar_Curl/0.jpg",
     "Close-Grip_EZ_Bar_Curl/1.jpg"
   ],
-  "id": "Close-Grip_EZ_Bar_Curl"
+  "id": "Close-Grip_EZ_Bar_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl con bilanciere EZ a presa stretta",
+      "instructions": [
+        "Stai in piedi con il busto eretto tenendo un bilanciere EZ per le impugnature interne più vicine. I palmi delle mani devono essere rivolti in avanti e leggermente inclinati verso l'interno per la forma del bilanciere. I gomiti devono essere vicini al busto. Questa sarà la tua posizione di partenza.",
+        "Mantenendo ferme le braccia superiori, esegui il curl in avanti contraendo i bicipiti mentre espiri. Suggerimento: solo gli avambracci devono muoversi.",
+        "Continua il movimento finché i bicipiti sono completamente contratti e il bilanciere è all'altezza delle spalle. Mantieni la posizione contratta per un secondo e contrai energicamente i bicipiti.",
+        "Inizia lentamente a riportare il bilanciere alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

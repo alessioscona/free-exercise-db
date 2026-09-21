@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Kneel 1-2 feet in front of a cable system with a rope attached.",
     "After selecting an appropriate weight, grasp the rope with both hands reaching overhead. Your torso should be upright in the starting position.",
@@ -22,5 +20,25 @@
     "Rope_Crunch/0.jpg",
     "Rope_Crunch/1.jpg"
   ],
-  "id": "Rope_Crunch"
+  "id": "Rope_Crunch",
+  "translations": {
+    "it": {
+      "name": "Crunch ai cavi con corda",
+      "instructions": [
+        "Inginocchiati a 30-60 cm davanti a un sistema di cavi con una corda agganciata.",
+        "Dopo aver selezionato un peso adeguato, afferra la corda con entrambe le mani con le braccia distese sopra la testa. Nella posizione di partenza il busto deve essere eretto.",
+        "Per iniziare, flette la colonna, cercando di avvicinare la gabbia toracica alle gambe mentre tiri il cavo verso il basso.",
+        "Mantieni la posizione nel punto più basso del movimento, poi riporta lentamente alla posizione di partenza.",
+        "L'esercizio può essere eseguito con rotazioni o lateralmente per coinvolgere gli obliqui."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

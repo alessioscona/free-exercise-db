@@ -23,5 +23,23 @@
     "Jerk_Balance/0.jpg",
     "Jerk_Balance/1.jpg"
   ],
-  "id": "Jerk_Balance"
+  "id": "Jerk_Balance",
+  "translations": {
+    "it": {
+      "name": "Equilibrio nello slancio",
+      "instructions": [
+        "Questo esercizio di tecnica aiuta a imparare a spingere verso il basso in modo sufficiente durante lo slancio e corregge chi si sposta all'indietro durante il movimento. Inizia con il bilanciere in appoggio nella posizione dello slancio, con le spalle in avanti, il busto eretto e i piedi leggermente divaricati.",
+        "Avvia il movimento come in uno slancio normale, flettendo le ginocchia mantenendo il busto verticale e risalendo con forza, usando lo slancio e non le braccia per sollevare il peso.",
+        "Mantieni il piede posteriore fermo, usandolo per spingere il corpo in avanti in un affondo completo mentre slanci il peso. Recupera alzandoti in piedi con il peso sopra la testa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "equilibrio",
+      "catena-cinetica"
+    ]
+  }
 }

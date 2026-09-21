@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "hamstrings"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "You will need a partner for this exercise. Lay face down with your legs straight. Your assistant will place their hand on your heel.",
     "To begin, flex the knee to curl your leg up. Your partner should provide resistance, starting light and increasing the pressure as the movement is completed. Communicate with your partner to monitor appropriate resistance levels.",
@@ -20,5 +18,24 @@
     "Prone_Manual_Hamstring/0.jpg",
     "Prone_Manual_Hamstring/1.jpg"
   ],
-  "id": "Prone_Manual_Hamstring"
+  "id": "Prone_Manual_Hamstring",
+  "translations": {
+    "it": {
+      "name": "Femorali manuali in posizione prona",
+      "instructions": [
+        "Avrai bisogno di un partner per questo esercizio. Sdraiati a faccia in giù con le gambe dritte. Il tuo assistente posizionerà la mano sul tuo tallone.",
+        "Per iniziare, fletti il ginocchio per sollevare la gamba con un curl. Il tuo partner deve fornire resistenza, iniziando leggera e aumentando la pressione man mano che il movimento viene completato. Comunica con il tuo partner per monitorare livelli di resistenza appropriati.",
+        "Fai una pausa in alto, riportando la gamba alla posizione di partenza mentre il tuo partner fornisce resistenza nella direzione opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "eccentrica",
+      "controllo-motorio"
+    ]
+  }
 }

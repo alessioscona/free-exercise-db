@@ -23,5 +23,25 @@
     "T-Bar_Row_with_Handle/0.jpg",
     "T-Bar_Row_with_Handle/1.jpg"
   ],
-  "id": "T-Bar_Row_with_Handle"
+  "id": "T-Bar_Row_with_Handle",
+  "translations": {
+    "it": {
+      "name": "Rematore al bilanciere T-Bar con maniglia",
+      "instructions": [
+        "Posiziona un bilanciere in un landmine o in un angolo per impedirne il movimento. Carica un peso adeguato sulla tua estremità.",
+        "Mettiti in piedi sopra il bilanciere e posiziona una maniglia Double D per rematore attorno alla barra, accanto al collare. Usando le anche e le gambe, sollevati fino alla posizione eretta.",
+        "Assumi una posizione ampia con le anche indietro e il petto in fuori. Le braccia devono essere estese. Questa sarà la posizione di partenza.",
+        "Tira il peso verso la parte superiore dell'addome retraendo le scapole e flettendo i gomiti. Non strattonare il peso e non barare durante il movimento.",
+        "Dopo una breve pausa, torna alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

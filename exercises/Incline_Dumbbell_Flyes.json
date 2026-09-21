@@ -23,5 +23,26 @@
     "Incline_Dumbbell_Flyes/0.jpg",
     "Incline_Dumbbell_Flyes/1.jpg"
   ],
-  "id": "Incline_Dumbbell_Flyes"
+  "id": "Incline_Dumbbell_Flyes",
+  "translations": {
+    "it": {
+      "name": "Croci con manubri su panca inclinata",
+      "instructions": [
+        "Tieni un manubrio in ciascuna mano e sdraiati su una panca inclinata regolata a un angolo non superiore a 30 gradi.",
+        "Estendi le braccia sopra di te con una leggera piega dei gomiti.",
+        "Ora ruota i polsi in modo che i palmi delle mani siano rivolti verso di te. Consiglio: i mignoli devono essere vicini tra loro. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, inizia ad abbassare lentamente le braccia ai lati mantenendole estese e ruotando i polsi finché i palmi delle mani non sono rivolti l'uno verso l'altro. Consiglio: al termine del movimento le braccia saranno ai lati con i palmi rivolti verso il soffitto.",
+        "Mentre espiri, inizia a riportare i manubri verso l'alto alla posizione di partenza invertendo il movimento e ruotando le mani in modo che i mignoli siano di nuovo vicini tra loro. Consiglio: tieni presente che il movimento avviene solo a livello dell'articolazione della spalla e del polso. Non c'è movimento a livello dell'articolazione del gomito.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "eccentrica"
+    ]
+  }
 }

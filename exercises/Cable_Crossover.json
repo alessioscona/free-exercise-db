@@ -22,5 +22,24 @@
     "Cable_Crossover/0.jpg",
     "Cable_Crossover/1.jpg"
   ],
-  "id": "Cable_Crossover"
+  "id": "Cable_Crossover",
+  "translations": {
+    "it": {
+      "name": "Croci ai cavi",
+      "instructions": [
+        "Per portarti nella posizione di partenza, posiziona le carrucole in alto (sopra la testa), seleziona la resistenza da utilizzare e afferra le maniglie con entrambe le mani.",
+        "Fai un passo in avanti oltre una linea immaginaria tra le due carrucole, portando le braccia una verso l'altra davanti a te. Il busto deve presentare una leggera flessione in avanti dal bacino. Questa sarà la posizione di partenza.",
+        "Con una leggera piega dei gomiti per evitare stress sul tendine del bicipite, estendi le braccia ai lati (distese su entrambi i lati) con un arco ampio fino a sentire un allungamento ai pettorali. Inspira durante questa parte del movimento. Suggerimento: tieni presente che durante tutto il movimento braccia e busto devono rimanere fermi; il movimento deve avvenire solo a livello dell'articolazione della spalla.",
+        "Riporta le braccia alla posizione di partenza mentre espiri. Assicurati di utilizzare lo stesso arco di movimento usato per abbassare i pesi.",
+        "Mantieni per un secondo nella posizione di partenza e ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

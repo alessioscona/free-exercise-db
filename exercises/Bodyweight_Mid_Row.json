@@ -21,5 +21,24 @@
     "Bodyweight_Mid_Row/0.jpg",
     "Bodyweight_Mid_Row/1.jpg"
   ],
-  "id": "Bodyweight_Mid_Row"
+  "id": "Bodyweight_Mid_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore medio a corpo libero",
+      "instructions": [
+        "Inizia impugnando una sbarra per trazioni con presa da media a larga e i palmi rivolti in avanti. Dalla posizione di sospensione, porta le ginocchia al petto, inclinati indietro e porta le gambe oltre il tuo lato della sbarra per trazioni. Questa sarà la tua posizione di partenza.",
+        "Partendo con le braccia distese, fletti i gomiti e retrai le scapole per sollevare il corpo finché le gambe non toccano la sbarra per trazioni.",
+        "Dopo una breve pausa, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "spalla",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

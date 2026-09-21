@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abductors"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Loop a belt, rope, or band around one of your feet, and swing that leg across your body to the opposite side, keeping the leg extended as you lay on the ground. This will be your starting position.",
     "Keeping your foot off of the floor, pull on the belt, using the tension to pull the toes up. Hold for 10-20 seconds, and repeat on the other side."
@@ -19,5 +17,22 @@
     "IT_Band_and_Glute_Stretch/0.jpg",
     "IT_Band_and_Glute_Stretch/1.jpg"
   ],
-  "id": "IT_Band_and_Glute_Stretch"
+  "id": "IT_Band_and_Glute_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento della bandelletta ileotibiale e dei glutei",
+      "instructions": [
+        "Fai passare una cintura, una corda o un elastico attorno a uno dei tuoi piedi e porta quella gamba attraverso il corpo verso il lato opposto, mantenendo la gamba estesa mentre sei sdraiato a terra. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il piede sollevato dal pavimento, tira la cintura, usando la tensione per portare le dita del piede verso l'alto. Mantieni per 10-20 secondi e ripeti dall'altro lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

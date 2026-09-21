@@ -25,5 +25,24 @@
     "Double_Leg_Butt_Kick/0.jpg",
     "Double_Leg_Butt_Kick/1.jpg"
   ],
-  "id": "Double_Leg_Butt_Kick"
+  "id": "Double_Leg_Butt_Kick",
+  "translations": {
+    "it": {
+      "name": "Calcio al gluteo a due gambe",
+      "instructions": [
+        "Inizia in piedi con le ginocchia leggermente piegate.",
+        "Accovacciati rapidamente per un breve tratto, flettendo anche e ginocchia, ed estendi immediatamente per saltare alla massima altezza verticale.",
+        "Mentre sali, porta i talloni verso i glutei flettendo le ginocchia, cercando di toccare i glutei.",
+        "Concludi il movimento atterrando con le ginocchia solo parzialmente piegate, usando le gambe per assorbire l'impatto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "quadricipiti",
+      "concentrica"
+    ]
+  }
 }

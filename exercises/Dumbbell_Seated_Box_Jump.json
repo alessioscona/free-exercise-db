@@ -23,5 +23,24 @@
     "Dumbbell_Seated_Box_Jump/0.jpg",
     "Dumbbell_Seated_Box_Jump/1.jpg"
   ],
-  "id": "Dumbbell_Seated_Box_Jump"
+  "id": "Dumbbell_Seated_Box_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto su box da seduto con manubri",
+      "instructions": [
+        "Posiziona un box a un paio di piedi di distanza da una panca. Tieni un manubrio al petto con entrambe le mani e siediti sulla panca rivolto verso il box. Questa sarà la tua posizione di partenza.",
+        "Appoggia saldamente i piedi al terreno mentre ti inclini in avanti, estendendo attraverso anche e ginocchia per saltare in alto e in avanti.",
+        "Atterra sul box con entrambi i piedi, assorbendo l'impatto lasciando che anche e ginocchia si pieghino.",
+        "Scendi e torna alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza"
+    ]
+  }
 }

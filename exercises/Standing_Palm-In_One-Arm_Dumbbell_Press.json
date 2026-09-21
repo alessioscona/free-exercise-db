@@ -24,5 +24,27 @@
     "Standing_Palm-In_One-Arm_Dumbbell_Press/0.jpg",
     "Standing_Palm-In_One-Arm_Dumbbell_Press/1.jpg"
   ],
-  "id": "Standing_Palm-In_One-Arm_Dumbbell_Press"
+  "id": "Standing_Palm-In_One-Arm_Dumbbell_Press",
+  "translations": {
+    "it": {
+      "name": "Press in piedi a un braccio con manubrio a presa neutra",
+      "instructions": [
+        "Inizia con un manubrio in una mano e il braccio completamente esteso di lato con presa neutra. Usa l'altro braccio per tenerti a una panca inclinata e mantenere l'equilibrio.",
+        "I piedi devono essere alla larghezza delle spalle. Ora solleva lentamente il manubrio fino a creare un angolo di 90 gradi con il braccio. Nota: l'avambraccio deve essere perpendicolare al pavimento. Mantieni la presa neutra per tutta la durata dell'esercizio.",
+        "Solleva lentamente il manubrio fino a estendere completamente il braccio. Questa è la posizione di partenza.",
+        "Inspirando, abbassa il peso fino a quando il braccio si trova di nuovo a un angolo di 90 gradi.",
+        "Percepisci la contrazione per un secondo, poi solleva il peso verso la posizione di partenza espirando. Ricorda di tenerti alla panca inclinata e di mantenere la posizione dei piedi per conservare l'equilibrio durante l'esercizio.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Cambia braccio e ripeti l'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

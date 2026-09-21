@@ -28,5 +28,30 @@
     "Pallof_Press_With_Rotation/0.jpg",
     "Pallof_Press_With_Rotation/1.jpg"
   ],
-  "id": "Pallof_Press_With_Rotation"
+  "id": "Pallof_Press_With_Rotation",
+  "translations": {
+    "it": {
+      "name": "Pallof Press con rotazione",
+      "instructions": [
+        "Collega una maniglia standard a una torre e posiziona il cavo all'altezza delle spalle.",
+        "Con il fianco rivolto verso il cavo, afferra la maniglia con una mano e allontanati dalla torre. Devi trovarti a circa la distanza di un braccio dalla puleggia, con la tensione del peso sul cavo. Allinea il braccio disteso al cavo.",
+        "Con i piedi alla larghezza dei fianchi, tira il cavo verso il petto e afferra la maniglia con l'altra mano. A questo punto entrambe le mani devono essere sulla maniglia.",
+        "Rivolto in avanti, spingi il cavo lontano dal petto. Il core deve essere contratto e attivo.",
+        "Mantenendo i fianchi dritti, ruota il tronco lontano dalla puleggia fino a ottenere una rotazione completa di un quarto.",
+        "Mantieni la postura rigida e le braccia dritte. Riporta alla posizione neutra in modo lento e controllato. Le braccia devono essere estese davanti a te.",
+        "Con la tensione laterale che continua ad attivare il core, porta le mani al petto e spingi immediatamente verso l'esterno fino a una posizione completamente estesa. Questa costituisce una ripetizione.",
+        "Ripeti fino all'esaurimento.",
+        "Poi riposizionati e ripeti la stessa serie di movimenti sul lato opposto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "stabilizzazione",
+      "catena-cinetica"
+    ]
+  }
 }

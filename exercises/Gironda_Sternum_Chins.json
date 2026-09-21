@@ -24,5 +24,26 @@
     "Gironda_Sternum_Chins/0.jpg",
     "Gironda_Sternum_Chins/1.jpg"
   ],
-  "id": "Gironda_Sternum_Chins"
+  "id": "Gironda_Sternum_Chins",
+  "translations": {
+    "it": {
+      "name": "Trazioni allo Sterno alla Gironda",
+      "instructions": [
+        "Afferra la sbarra per trazioni con presa supina alla larghezza delle spalle.",
+        "Ora appenditi con le braccia completamente estese, spingi il petto in fuori e inclinati indietro. Suggerimento: rimarrai inclinato indietro per tutto il movimento. Questa sarà la tua posizione di partenza.",
+        "Inizia a tirarti verso la sbarra mantenendo la colonna inarcata per tutto il movimento e la testa inclinata indietro il più lontano possibile dalla sbarra. Espira mentre esegui questa parte del movimento. Suggerimento: al termine della fase di salita, le anche e le gambe saranno a circa 45 gradi rispetto al pavimento.",
+        "Continua a tirare finché la clavicola supera la sbarra e la parte bassa del petto, o zona dello sterno, la tocca. Mantieni quella contrazione per un secondo. Suggerimento: al termine di questa parte del movimento, la testa sarà parallela al pavimento.",
+        "Torna lentamente alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "schiena",
+      "forza"
+    ]
+  }
 }

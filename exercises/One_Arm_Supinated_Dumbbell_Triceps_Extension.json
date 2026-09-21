@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie flat on a bench while holding a dumbbell at arms length. Your arm should be perpendicular to your body. The palm of your hand should be facing towards your face as a supinated grip is required to perform this exercise.",
     "Place your non lifting hand on your bicep for support.",
@@ -24,5 +22,26 @@
     "One_Arm_Supinated_Dumbbell_Triceps_Extension/0.jpg",
     "One_Arm_Supinated_Dumbbell_Triceps_Extension/1.jpg"
   ],
-  "id": "One_Arm_Supinated_Dumbbell_Triceps_Extension"
+  "id": "One_Arm_Supinated_Dumbbell_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti a un braccio con manubrio in presa supina",
+      "instructions": [
+        "Sdraiati su una panca tenendo un manubrio a braccio disteso. Il braccio deve essere perpendicolare al corpo. Il palmo della mano deve essere rivolto verso il viso, poiché per eseguire questo esercizio è richiesta una presa supina.",
+        "Appoggia la mano non sollevata sul bicipite per supporto.",
+        "Inizia lentamente ad abbassare il manubrio mentre inspiri.",
+        "Poi inizia a sollevare il manubrio verso l'alto mentre contrai i tricipiti. Ricorda di espirare durante la fase concentrica (la parte di sollevamento dell'esercizio).",
+        "Ripeti fino a completare le ripetizioni della serie.",
+        "Cambia braccio e ripeti il movimento.",
+        "Cambia di nuovo braccio e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

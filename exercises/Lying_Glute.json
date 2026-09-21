@@ -21,5 +21,24 @@
     "Lying_Glute/0.jpg",
     "Lying_Glute/1.jpg"
   ],
-  "id": "Lying_Glute"
+  "id": "Lying_Glute",
+  "translations": {
+    "it": {
+      "name": "Allungamento del gluteo da sdraiato",
+      "instructions": [
+        "Sdraiati sulla schiena con il partner in ginocchio accanto a te.",
+        "Fletti l'anca di una gamba, sollevandola dal pavimento. Ruota la gamba in modo che il piede sia sopra l'anca opposta, con la parte inferiore della gamba perpendicolare al corpo. Il partner deve tenere il ginocchio e la caviglia in posizione. Questa sarà la tua posizione di partenza.",
+        "Prova a spingere la gamba verso il partner, che deve impedire qualsiasi movimento effettivo della gamba.",
+        "Dopo 10-20 secondi, rilassati completamente mentre il partner spinge delicatamente la caviglia e il ginocchio verso il petto. Assicurati di informare chi ti assiste quando l'allungamento è adeguato per prevenire infortuni o allungamento eccessivo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "mobilita"
+    ]
+  }
 }

@@ -25,5 +25,24 @@
     "Snatch_Balance/0.jpg",
     "Snatch_Balance/1.jpg"
   ],
-  "id": "Snatch_Balance"
+  "id": "Snatch_Balance",
+  "translations": {
+    "it": {
+      "name": "Snatch Balance",
+      "instructions": [
+        "Inizia con i piedi nella posizione di tirata, il bilanciere appoggiato sul retro delle spalle e le mani in una presa ampia da snatch.",
+        "Fai saltare il bilanciere con un'immersione brusca e una spinta delle ginocchia, e porta il corpo con decisione sotto il bilanciere, spostando i piedi nella posizione di ricezione.",
+        "Ricevi il bilanciere bloccato sopra la testa vicino al punto più basso dello squat. Il busto deve rimanere verticale, abbassando le anche tra le gambe.",
+        "Continua a scendere fino alla massima profondità e ritorna alla posizione eretta. Abbassa il carico con attenzione."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "equilibrio",
+      "catena-cinetica"
+    ]
+  }
 }

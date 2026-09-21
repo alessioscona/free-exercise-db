@@ -22,5 +22,22 @@
     "Stairmaster/0.jpg",
     "Stairmaster/1.jpg"
   ],
-  "id": "Stairmaster"
+  "id": "Stairmaster",
+  "translations": {
+    "it": {
+      "name": "Stairmaster",
+      "instructions": [
+        "Per iniziare, sali sullo stairmaster e seleziona l'opzione desiderata dal menu. Puoi scegliere un'impostazione manuale oppure selezionare un programma da eseguire. Di norma puoi inserire età e peso per stimare le calorie bruciate durante l'esercizio.",
+        "Muovi le gambe su e giù con un ritmo costante, spingendo i pedali verso il basso ma non fino in fondo. Si raccomanda di mantenere la presa sulle maniglie per non cadere. Le maniglie possono essere usate per monitorare la frequenza cardiaca e mantenere un'intensità adeguata.",
+        "Lo stairmaster offre praticità e benefici cardiovascolari e di solito ha un impatto minore rispetto alla corsa all'aperto. È generalmente molto più impegnativo di altre attrezzature cardio. Una persona di 68 kg brucia in genere oltre 300 calorie in 30 minuti, rispetto a circa 175 calorie camminando."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "deambulazione",
+      "carico-progressivo"
+    ]
+  }
 }

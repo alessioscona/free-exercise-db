@@ -22,5 +22,23 @@
     "Lying_Dumbbell_Tricep_Extension/0.jpg",
     "Lying_Dumbbell_Tricep_Extension/1.jpg"
   ],
-  "id": "Lying_Dumbbell_Tricep_Extension"
+  "id": "Lying_Dumbbell_Tricep_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con manubri da sdraiato",
+      "instructions": [
+        "Sdraiati su una panca piana tenendo due manubri direttamente davanti a te. Le braccia devono essere completamente estese a un angolo di 90 gradi rispetto al busto e al pavimento. I palmi devono essere rivolti verso l'interno e i gomiti vicini al busto. Questa è la posizione di partenza.",
+        "Inspirando e mantenendo i bracci superiori fermi con i gomiti vicini al busto, abbassa lentamente il peso finché i manubri sono vicini alle orecchie.",
+        "A quel punto, mantenendo i gomiti vicini al busto e i bracci superiori fermi, usa i tricipiti per riportare il peso alla posizione di partenza mentre espiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.",
     "Grasp the straight bar attachment overhead with a pronated (overhand; palms down) narrow grip (less than shoulder width) and keep your elbows tucked in to your sides. Your upper arms should create around a 25 degree angle when measured from the floor.",
@@ -22,5 +20,25 @@
     "Cable_Incline_Triceps_Extension/0.jpg",
     "Cable_Incline_Triceps_Extension/1.jpg"
   ],
-  "id": "Cable_Incline_Triceps_Extension"
+  "id": "Cable_Incline_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti inclinata ai cavi",
+      "instructions": [
+        "Sdraiati su una panca inclinata con il viso rivolto in direzione opposta a una macchina a carrucola alta dotata di attacco a barra dritta.",
+        "Afferra l'attacco a barra dritta sopra la testa con una presa prona (palme verso il basso) stretta (meno della larghezza delle spalle) e mantieni i gomiti aderenti ai fianchi. Le braccia devono formare un angolo di circa 25 gradi rispetto al pavimento.",
+        "Mantenendo le braccia ferme, estendi le braccia contraendo i tricipiti. Espira durante questa fase del movimento e mantieni la contrazione per un secondo.",
+        "Torna lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

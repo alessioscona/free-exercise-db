@@ -23,5 +23,25 @@
     "Dumbbell_Bench_Press/0.jpg",
     "Dumbbell_Bench_Press/1.jpg"
   ],
-  "id": "Dumbbell_Bench_Press"
+  "id": "Dumbbell_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Panca piana con manubri",
+      "instructions": [
+        "Sdraiati su una panca piana con un manubrio in ciascuna mano appoggiato sopra le cosce. I palmi delle mani saranno rivolti l'uno verso l'altro.",
+        "Poi, usando le cosce per aiutarti a sollevare i manubri, solleva i manubri uno alla volta in modo da poterli tenere davanti a te alla larghezza delle spalle.",
+        "Una volta alla larghezza delle spalle, ruota i polsi in avanti in modo che i palmi delle mani siano rivolti lontano da te. I manubri devono trovarsi appena ai lati del petto, con braccio e avambraccio che formano un angolo di 90 gradi. Assicurati di mantenere sempre il pieno controllo dei manubri. Questa sarà la tua posizione di partenza.",
+        "Poi, mentre espiri, usa i pettorali per spingere i manubri verso l'alto. Blocca le braccia in cima al sollevamento e contrai i pettorali, mantieni per un secondo e poi inizia a scendere lentamente. Suggerimento: idealmente, abbassare il peso dovrebbe richiedere circa il doppio del tempo rispetto a sollevarlo.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto dal tuo programma di allenamento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

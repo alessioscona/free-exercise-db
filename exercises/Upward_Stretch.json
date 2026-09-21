@@ -20,5 +20,22 @@
     "Upward_Stretch/0.jpg",
     "Upward_Stretch/1.jpg"
   ],
-  "id": "Upward_Stretch"
+  "id": "Upward_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento verso l'alto",
+      "instructions": [
+        "Estendi entrambe le mani dritte sopra la testa, con i palmi uniti.",
+        "Spingi lentamente le mani verso l'alto e indietro, mantenendo la schiena dritta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

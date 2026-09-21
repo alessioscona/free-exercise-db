@@ -18,5 +18,21 @@
     "Tricep_Side_Stretch/0.jpg",
     "Tricep_Side_Stretch/1.jpg"
   ],
-  "id": "Tricep_Side_Stretch"
+  "id": "Tricep_Side_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento laterale dei tricipiti",
+      "instructions": [
+        "Porta il braccio destro attraverso il corpo e sopra la spalla sinistra, tenendo il gomito con la mano sinistra, finché senti un allungamento nel tricipite. Poi ripeti con l'altro braccio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "allungamento",
+      "gomito"
+    ]
+  }
 }

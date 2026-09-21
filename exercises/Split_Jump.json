@@ -24,5 +24,25 @@
     "Split_Jump/0.jpg",
     "Split_Jump/1.jpg"
   ],
-  "id": "Split_Jump"
+  "id": "Split_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto in split",
+      "instructions": [
+        "Assumi una posizione di affondo con un piede in avanti e il ginocchio flesso, e il ginocchio posteriore quasi a contatto con il terreno.",
+        "Assicurati che il ginocchio anteriore sia sopra la linea mediana del piede.",
+        "Estendendo entrambe le gambe, salta il più in alto possibile, oscillando le braccia per ottenere slancio.",
+        "Durante il salto, unisci i piedi e riportali nelle posizioni iniziali all'atterraggio.",
+        "Assorbi l'impatto tornando alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

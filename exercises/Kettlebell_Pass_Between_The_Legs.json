@@ -21,5 +21,22 @@
     "Kettlebell_Pass_Between_The_Legs/0.jpg",
     "Kettlebell_Pass_Between_The_Legs/1.jpg"
   ],
-  "id": "Kettlebell_Pass_Between_The_Legs"
+  "id": "Kettlebell_Pass_Between_The_Legs",
+  "translations": {
+    "it": {
+      "name": "Passaggio del kettlebell tra le gambe",
+      "instructions": [
+        "Posiziona un kettlebell tra le gambe e assumi una posizione comoda. Piega il busto in avanti spingendo il bacino indietro e mantenendo la schiena piatta.",
+        "Raccogli il kettlebell e passalo all'altra mano tra le gambe, disegnando una \"W\". Continua avanti e indietro per diverse ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "schiena",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -24,5 +24,26 @@
     "V-Bar_Pullup/0.jpg",
     "V-Bar_Pullup/1.jpg"
   ],
-  "id": "V-Bar_Pullup"
+  "id": "V-Bar_Pullup",
+  "translations": {
+    "it": {
+      "name": "Trazioni con V-Bar",
+      "instructions": [
+        "Inizia posizionando la parte centrale della V-bar al centro della sbarra per trazioni (supponendo che la stazione per trazioni che utilizzi non abbia maniglie a presa neutra). Le maniglie della V-bar saranno rivolte verso il basso, così potrai appenderti alla sbarra per trazioni utilizzando le maniglie.",
+        "Una volta posizionata saldamente la V-bar, afferra la barra da ciascun lato e appenditi. Spingi in fuori il petto e inclinati leggermente indietro per attivare meglio i dorsali. Questa sarà la tua posizione di partenza.",
+        "Usando i dorsali, tira il busto verso l'alto inclinando leggermente la testa indietro per non urtare la sbarra. Continua finché il petto non tocca quasi la V-bar. Espira mentre esegui questo movimento.",
+        "Dopo aver mantenuto per un secondo la posizione di contrazione, abbassa lentamente il corpo alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "schiena",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

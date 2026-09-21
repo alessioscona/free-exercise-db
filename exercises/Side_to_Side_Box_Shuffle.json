@@ -23,5 +23,23 @@
     "Side_to_Side_Box_Shuffle/0.jpg",
     "Side_to_Side_Box_Shuffle/1.jpg"
   ],
-  "id": "Side_to_Side_Box_Shuffle"
+  "id": "Side_to_Side_Box_Shuffle",
+  "translations": {
+    "it": {
+      "name": "Spostamento laterale sul box",
+      "instructions": [
+        "Posizionati su un lato del box con il piede sinistro appoggiato al centro.",
+        "Per iniziare, salta sopra e dall'altro lato del box, atterrando con il piede destro sopra il box e il piede sinistro a terra. Fai oscillare le braccia per favorire il movimento.",
+        "Continua a spostarti da un lato all'altro del box."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

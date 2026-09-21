@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "adductors"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on your back with your feet raised towards the ceiling.",
     "Have your partner hold your feet or ankles. Abduct your legs as far as you can. This will be your starting position.",
@@ -21,5 +19,24 @@
     "Adductor_Groin/0.jpg",
     "Adductor_Groin/1.jpg"
   ],
-  "id": "Adductor_Groin"
+  "id": "Adductor_Groin",
+  "translations": {
+    "it": {
+      "name": "Adduttori/Inguine",
+      "instructions": [
+        "Sdraiati supino con i piedi sollevati verso il soffitto.",
+        "Fai tenere i piedi o le caviglie al tuo partner. Abduci le gambe il più possibile. Questa sarà la tua posizione di partenza.",
+        "Cerca di stringere le gambe tra loro per 10 secondi o più, mentre il partner te lo impedisce.",
+        "Ora rilassa i muscoli delle gambe mentre il partner allontana i tuoi piedi, allungando quanto è confortevole per te. Assicurati di avvisare il partner quando l'allungamento è sufficiente, per evitare uno stiramento eccessivo o infortuni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "anca",
+      "mobilita"
+    ]
+  }
 }

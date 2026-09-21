@@ -21,5 +21,23 @@
     "Walking_Treadmill/0.jpg",
     "Walking_Treadmill/1.jpg"
   ],
-  "id": "Walking_Treadmill"
+  "id": "Walking_Treadmill",
+  "translations": {
+    "it": {
+      "name": "Camminata su tapis roulant",
+      "instructions": [
+        "Per iniziare, sali sul tapis roulant e seleziona l'opzione desiderata dal menu. La maggior parte dei tapis roulant dispone di un'impostazione manuale, oppure puoi selezionare un programma da eseguire. In genere puoi inserire età e peso per stimare le calorie bruciate durante l'esercizio. L'inclinazione può essere regolata per modificare l'intensità dell'allenamento.",
+        "Il tapis roulant offre comodità, benefici cardiovascolari e di solito un impatto minore rispetto al camminare all'aperto. Quando cammini, dovresti procedere a un ritmo da moderato a veloce, non a passo rilassato. Essendo un'attività a intensità più bassa, camminare non brucia tante calorie quanto altre attività, ma offre comunque grandi benefici. Una persona di 68 kg brucia circa 175 calorie camminando a 6,4 km/h per 30 minuti, rispetto a 450 calorie correndo al doppio della velocità. Mantieni una postura corretta mentre cammini e tieniti alle maniglie solo quando necessario, ad esempio quando scendi o controlli la frequenza cardiaca."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "deambulazione",
+      "bassa-intensita",
+      "catena-cinetica",
+      "postura"
+    ]
+  }
 }

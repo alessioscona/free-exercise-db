@@ -28,5 +28,26 @@
     "Dumbbell_Clean/0.jpg",
     "Dumbbell_Clean/1.jpg"
   ],
-  "id": "Dumbbell_Clean"
+  "id": "Dumbbell_Clean",
+  "translations": {
+    "it": {
+      "name": "Clean con manubri",
+      "instructions": [
+        "Inizia in piedi con un manubrio in ciascuna mano e i piedi alla larghezza delle spalle.",
+        "Abbassa i pesi fino al pavimento flettendo anca e ginocchia, spingendo indietro le anche fino a quando i manubri raggiungono il pavimento. Questa sarà la tua posizione di partenza.",
+        "Per iniziare il movimento, salta energicamente verso l'alto estendendo anche, ginocchia e caviglie per accelerare i pesi verso l'alto. Mantenendo una presa neutra sui manubri, tieni le braccia distese fino a raggiungere la completa estensione.",
+        "Dopo la completa estensione, ripiega anche e ginocchia per ricevere il peso in posizione di squat. Lascia che le braccia si flettano, guidando i manubri verso le spalle.",
+        "Dopo aver ricevuto il peso in posizione di squat, estendi anche e ginocchia per terminare in posizione eretta con i pesi sulle spalle."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

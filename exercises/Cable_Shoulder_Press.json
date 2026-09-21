@@ -21,5 +21,25 @@
     "Cable_Shoulder_Press/0.jpg",
     "Cable_Shoulder_Press/1.jpg"
   ],
-  "id": "Cable_Shoulder_Press"
+  "id": "Cable_Shoulder_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni per le spalle ai cavi",
+      "instructions": [
+        "Sposta i cavi alla base delle colonne e seleziona un peso adeguato.",
+        "Posizionati direttamente tra i montanti. Afferra i cavi e tienili all'altezza delle spalle, con i palmi rivolti in avanti. Questa sarà la tua posizione di partenza.",
+        "Mantenendo la testa e il petto in alto, estendi i gomiti per spingere le maniglie direttamente sopra la testa.",
+        "Dopo una pausa in alto, riporta alla posizione di partenza e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica",
+      "stabilizzazione"
+    ]
+  }
 }

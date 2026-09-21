@@ -23,5 +23,25 @@
     "Mixed_Grip_Chin/0.jpg",
     "Mixed_Grip_Chin/1.jpg"
   ],
-  "id": "Mixed_Grip_Chin"
+  "id": "Mixed_Grip_Chin",
+  "translations": {
+    "it": {
+      "name": "Trazione a presa mista",
+      "instructions": [
+        "Con una distanza tra le mani di circa 2,5 cm più larga della larghezza delle spalle, afferra una sbarra per trazioni con il palmo di una mano rivolto in avanti e il palmo dell'altra rivolto verso di te. Questa sarà la tua posizione di partenza.",
+        "Ora inizia a tirarti su mentre espiri. Suggerimento: con il braccio che ha il palmo rivolto verso l'alto concentrati sull'uso dei muscoli della schiena per eseguire il movimento. Il gomito di quel braccio deve rimanere vicino al busto. Con l'altro braccio, che ha il palmo rivolto in avanti, i gomiti saranno distanti ma allineati con il busto. Ti concentrerai sull'uso dei dorsali per tirare su il corpo.",
+        "Dopo una seconda contrazione in alto, inizia a scendere lentamente mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato.",
+        "Nella serie successiva, inverti la presa; quindi se avevi la mano destra con il palmo rivolto verso di te e la sinistra con il palmo rivolto in avanti, nella serie successiva avrai il palmo rivolto in avanti per la mano destra e rivolto verso di te per la sinistra."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

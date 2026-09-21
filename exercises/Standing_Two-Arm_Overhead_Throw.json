@@ -21,5 +21,22 @@
     "Standing_Two-Arm_Overhead_Throw/0.jpg",
     "Standing_Two-Arm_Overhead_Throw/1.jpg"
   ],
-  "id": "Standing_Two-Arm_Overhead_Throw"
+  "id": "Standing_Two-Arm_Overhead_Throw",
+  "translations": {
+    "it": {
+      "name": "Lancio sopra la testa a due braccia in piedi",
+      "instructions": [
+        "Inizia in piedi con i piedi alla distanza delle spalle, tenendo una palla medica con entrambe le mani. Per iniziare, porta la palla medica in profondità dietro la testa mentre pieghi leggermente le ginocchia e ti inclini indietro.",
+        "Lancia violentemente la palla in avanti, flettendo l'anca e usando tutto il corpo per completare il movimento.",
+        "La palla medica può essere lanciata a un partner o contro un muro, ricevendola quando rimbalza indietro."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica"
+    ]
+  }
 }

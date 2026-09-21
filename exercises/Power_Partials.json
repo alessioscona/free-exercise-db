@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand up with your torso upright and a dumbbell on each hand being held at arms length. The elbows should be close to the torso.",
     "The palms of the hands should be facing your torso. Your feet should be about shoulder width apart. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Power_Partials/0.jpg",
     "Power_Partials/1.jpg"
   ],
-  "id": "Power_Partials"
+  "id": "Power_Partials",
+  "translations": {
+    "it": {
+      "name": "Alzate laterali parziali",
+      "instructions": [
+        "Stai in piedi con il tronco eretto e un manubrio in ciascuna mano tenuto a braccia distese. I gomiti devono essere vicini al busto.",
+        "I palmi delle mani devono essere rivolti verso il busto. I piedi devono essere circa alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia dritte e il tronco fermo, solleva i pesi lateralmente fino a circa l'altezza delle spalle mentre espiri.",
+        "Percepisci la contrazione per un secondo e inizia ad abbassare i pesi tornando alla posizione di partenza mentre inspiri. Consiglio: mantieni i palmi rivolti verso il basso con il mignolo leggermente più in alto durante il sollevamento e l'abbassamento dei pesi, poiché concentrerà lo stress principalmente sulle spalle.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

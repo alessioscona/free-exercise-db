@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Grab a dumbbell with the right arm and place the upper arm on top of the preacher bench or the incline bench. The dumbbell should be held at shoulder length. This will be your starting position.",
     "As you breathe in, slowly lower the dumbbell until your upper arm is extended and the biceps is fully stretched.",
@@ -22,5 +20,25 @@
     "One_Arm_Dumbbell_Preacher_Curl/0.jpg",
     "One_Arm_Dumbbell_Preacher_Curl/1.jpg"
   ],
-  "id": "One_Arm_Dumbbell_Preacher_Curl"
+  "id": "One_Arm_Dumbbell_Preacher_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl alla panca Scott con manubrio a un braccio",
+      "instructions": [
+        "Afferra un manubrio con il braccio destro e appoggia la parte superiore del braccio sopra la panca Scott o la panca inclinata. Il manubrio deve essere tenuto all'altezza della spalla. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, abbassa lentamente il manubrio fino a quando la parte superiore del braccio è estesa e il bicipite è completamente allungato.",
+        "Mentre espiri, usa il bicipite per flettere il peso verso l'alto fino a quando il bicipite è completamente contratto e il manubrio è all'altezza della spalla. Ricorda ancora che per garantire la completa contrazione devi portare il mignolo più in alto del pollice.",
+        "Contrai energicamente il bicipite per un secondo nella posizione di contrazione e ripeti per il numero di ripetizioni consigliato.",
+        "Cambia braccio e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

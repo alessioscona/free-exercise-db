@@ -22,5 +22,24 @@
     "Seated_Barbell_Military_Press/0.jpg",
     "Seated_Barbell_Military_Press/1.jpg"
   ],
-  "id": "Seated_Barbell_Military_Press"
+  "id": "Seated_Barbell_Military_Press",
+  "translations": {
+    "it": {
+      "name": "Military press con bilanciere da seduto",
+      "instructions": [
+        "Siediti su una panca per military press con il bilanciere dietro la testa e fatti consegnare il bilanciere da uno spotter (meglio così per la cuffia dei rotatori) oppure prendilo tu stesso con cautela con una presa prona (palmi rivolti in avanti). Suggerimento: la presa deve essere più ampia della larghezza delle spalle e deve creare un angolo di 90 gradi tra avambraccio e braccio quando il bilanciere scende.",
+        "Una volta afferrato il bilanciere con la giusta ampiezza di presa, solleva il bilanciere sopra la testa bloccando le braccia. Mantienilo all'altezza delle spalle e leggermente davanti alla testa. Questa è la tua posizione di partenza.",
+        "Abbassa lentamente il bilanciere fino alla clavicola mentre inspiri.",
+        "Solleva il bilanciere tornando alla posizione di partenza mentre espiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

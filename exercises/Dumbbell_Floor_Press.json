@@ -21,5 +21,23 @@
     "Dumbbell_Floor_Press/0.jpg",
     "Dumbbell_Floor_Press/1.jpg"
   ],
-  "id": "Dumbbell_Floor_Press"
+  "id": "Dumbbell_Floor_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni a terra con manubri",
+      "instructions": [
+        "Sdraiati a terra tenendo i manubri nelle mani. Puoi tenere le ginocchia piegate. Inizia con i pesi completamente estesi sopra di te.",
+        "Abbassa i pesi finché il braccio superiore non entra in contatto con il pavimento. Puoi tenere i gomiti aderenti al busto per enfatizzare volume e forza dei tricipiti, oppure, per concentrarti sui pettorali, angola le braccia verso i lati.",
+        "Fai una pausa in basso, poi avvicina i pesi in alto estendendo i gomiti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza"
+    ]
+  }
 }

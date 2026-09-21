@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Hold the dumbbell towards the side farther from you so that you have more weight on the side closest to you. (This can be done for a good effect on all bicep dumbbell exercises). Now do a normal incline dumbbell curl, but keep your wrists as far back as possible so as to neutralize any stress that is placed on them.",
     "Sit on an incline bench that is angled at 45-degrees while holding a dumbbell on each hand.",
@@ -23,5 +21,26 @@
     "Flexor_Incline_Dumbbell_Curls/0.jpg",
     "Flexor_Incline_Dumbbell_Curls/1.jpg"
   ],
-  "id": "Flexor_Incline_Dumbbell_Curls"
+  "id": "Flexor_Incline_Dumbbell_Curls",
+  "translations": {
+    "it": {
+      "name": "Curl su panca inclinata con manubri per flessori",
+      "instructions": [
+        "Tieni il manubrio verso il lato più lontano da te in modo che ci sia più peso sul lato a te più vicino. (Questo può essere fatto per ottenere un buon effetto su tutti gli esercizi per i bicipiti con manubri). Ora esegui un normale curl su panca inclinata con manubri, ma mantieni i polsi il più indietro possibile in modo da neutralizzare qualsiasi stress a cui sono sottoposti.",
+        "Siediti su una panca inclinata a 45 gradi tenendo un manubrio in ciascuna mano.",
+        "Lascia pendere le braccia lungo i fianchi, con i gomiti vicini al busto, e ruota i palmi delle mani in avanti con i pollici rivolti lontano dal corpo. Suggerimento: manterrai questa posizione delle mani per tutto il movimento, poiché non deve esserci alcuna rotazione delle mani mentre salgono. Questa sarà la tua posizione di partenza.",
+        "Fletti verso l'alto i due manubri contemporaneamente fino a contrarre completamente i bicipiti ed espira. Suggerimento: non oscillare le braccia né usare lo slancio. Mantieni un movimento controllato in ogni momento. Mantieni la posizione di contrazione per un secondo in alto.",
+        "Inspirando, torna lentamente alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

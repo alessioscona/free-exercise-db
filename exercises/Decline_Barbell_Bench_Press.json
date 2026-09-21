@@ -24,5 +24,26 @@
     "Decline_Barbell_Bench_Press/0.jpg",
     "Decline_Barbell_Bench_Press/1.jpg"
   ],
-  "id": "Decline_Barbell_Bench_Press"
+  "id": "Decline_Barbell_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Panca declinata con bilanciere",
+      "instructions": [
+        "Fissa le gambe all'estremità della panca declinata e sdraiati lentamente sulla panca.",
+        "Con una presa a larghezza media (una presa che crea un angolo di 90 gradi a metà movimento tra avambracci e braccia), solleva il bilanciere dal rack e tienilo dritto sopra di te con le braccia bloccate. Le braccia devono essere perpendicolari al pavimento. Questa sarà la tua posizione di partenza. Consiglio: per proteggere la cuffia dei rotatori, è meglio farsi aiutare da uno spotter a sollevare il bilanciere dal rack.",
+        "Inspirando, scendi lentamente finché non senti il bilanciere sulla parte bassa del petto.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza espirando e spingi il bilanciere usando i muscoli pettorali. Blocca le braccia e contrai il petto nella posizione di massima contrazione, mantieni per un secondo e poi inizia a scendere di nuovo lentamente. Consiglio: la fase di discesa dovrebbe durare almeno il doppio rispetto alla salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Al termine, riponi il bilanciere nel rack."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

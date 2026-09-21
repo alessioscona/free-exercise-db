@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "chest"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie down on a flat bench with a dumbbell in one hand resting on top of your thigh. The palm of your hand with the dumbbell in it should be at a neutral grip.",
     "By using your thighs to help you get the dumbbell up, clean the dumbbell so that you can hold it in front of you with your lifting arm being fully extended. Remember to maintain a neutral grip with this exercise. Your non lifting hand should be to the side holding the flat bench for better support. This will be your starting position.",
@@ -23,5 +21,25 @@
     "One-Arm_Flat_Bench_Dumbbell_Flye/0.jpg",
     "One-Arm_Flat_Bench_Dumbbell_Flye/1.jpg"
   ],
-  "id": "One-Arm_Flat_Bench_Dumbbell_Flye"
+  "id": "One-Arm_Flat_Bench_Dumbbell_Flye",
+  "translations": {
+    "it": {
+      "name": "Croce con manubrio a un braccio su panca piana",
+      "instructions": [
+        "Sdraiati su una panca piana con un manubrio in una mano appoggiato sopra la coscia. Il palmo della mano che tiene il manubrio deve essere in presa neutra.",
+        "Aiutandoti con le cosce per sollevare il manubrio, porta il manubrio in posizione di partenza in modo da poterlo tenere davanti a te con il braccio che solleva completamente esteso. Ricorda di mantenere una presa neutra in questo esercizio. La mano che non solleva deve essere di lato ad afferrare la panca piana per un migliore sostegno. Questa sarà la tua posizione di partenza.",
+        "Il braccio con il peso deve avere il gomito leggermente piegato per evitare sollecitazioni sul tendine del bicipite. Inizia abbassando il braccio con il peso lungo un ampio arco finché non senti un allungamento ai pettorali. Inspira durante questa parte del movimento. Suggerimento: tieni presente che per tutto il movimento il braccio che solleva deve rimanere fermo; il movimento deve avvenire solo a livello dell'articolazione della spalla.",
+        "Riporta il braccio che solleva alla posizione di partenza contraendo i muscoli pettorali ed espirando. Suggerimento: assicurati di usare lo stesso arco di movimento utilizzato per abbassare il peso.",
+        "Mantieni per un secondo la posizione di massima contrazione e ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Cambia braccio e ripeti l'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

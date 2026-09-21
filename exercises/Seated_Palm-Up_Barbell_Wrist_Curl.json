@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "forearms"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Hold a barbell with both hands and your palms facing up; hands spaced about shoulder width.",
     "Place your feet flat on the floor, at a distance that is slightly wider than shoulder width apart.",
@@ -22,5 +20,26 @@
     "Seated_Palm-Up_Barbell_Wrist_Curl/0.jpg",
     "Seated_Palm-Up_Barbell_Wrist_Curl/1.jpg"
   ],
-  "id": "Seated_Palm-Up_Barbell_Wrist_Curl"
+  "id": "Seated_Palm-Up_Barbell_Wrist_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl del polso con bilanciere a palmi in su da seduto",
+      "instructions": [
+        "Impugna un bilanciere con entrambe le mani e i palmi rivolti verso l'alto; mani distanziate circa alla larghezza delle spalle.",
+        "Appoggia i piedi piatti sul pavimento, a una distanza leggermente superiore alla larghezza delle spalle.",
+        "Inclina il busto in avanti e appoggia gli avambracci sulla parte superiore delle cosce con i palmi verso l'alto. Suggerimento: assicurati che la parte anteriore dei polsi appoggi sopra le ginocchia. Questa sarà la tua posizione di partenza.",
+        "Abbassa il bilanciere il più possibile inspirando e mantenendo una presa salda.",
+        "Ora solleva il bilanciere flettendo il polso il più in alto possibile, contraendo gli avambracci ed espirando. Mantieni la contrazione in alto per un secondo. Suggerimento: solo il polso deve muoversi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "polso",
+      "mano",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "forearms"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Sit on a flat bench with a dumbbell in your right hand.",
     "Place your feet flat on the floor, at a distance that is slightly wider than shoulder width apart.",
@@ -23,5 +21,25 @@
     "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl/0.jpg",
     "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl/1.jpg"
   ],
-  "id": "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl"
+  "id": "Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl del polso a un braccio con manubrio, palmo verso il basso, da seduto",
+      "instructions": [
+        "Siediti su una panca piana con un manubrio nella mano destra.",
+        "Appoggia i piedi piatti sul pavimento, a una distanza leggermente superiore alla larghezza delle spalle.",
+        "Inclinati in avanti e appoggia l'avambraccio destro sopra la coscia destra con il palmo rivolto verso il basso. Consiglio: assicurati che il dorso del polso sia appoggiato sopra le ginocchia. Questa sarà la tua posizione di partenza.",
+        "Abbassa il manubrio il più possibile mantenendo una presa salda sul manubrio. Inspira mentre esegui questo movimento.",
+        "Ora flette il manubrio il più in alto possibile contraendo gli avambracci ed espirando. Mantieni la contrazione per un secondo prima di abbassare di nuovo. Consiglio: l'unico movimento deve avvenire a livello del polso.",
+        "Esegui per il numero di ripetizioni consigliato, cambia braccio e ripeti il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "polso",
+      "forza"
+    ]
+  }
 }

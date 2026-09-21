@@ -22,5 +22,25 @@
     "Pushups/0.jpg",
     "Pushups/1.jpg"
   ],
-  "id": "Pushups"
+  "id": "Pushups",
+  "translations": {
+    "it": {
+      "name": "Piegamenti",
+      "instructions": [
+        "Sdraiati a terra prono e posiziona le mani a circa 90 cm di distanza, mantenendo il busto sollevato a braccia distese.",
+        "Poi abbassati fino a quando il petto quasi tocca il pavimento, inspirando.",
+        "Ora espira e spingi la parte superiore del corpo di nuovo alla posizione di partenza contraendo i pettorali.",
+        "Dopo una breve pausa nella posizione alta di contrazione, puoi iniziare ad abbassarti di nuovo per tutte le ripetizioni necessarie."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica",
+      "core"
+    ]
+  }
 }

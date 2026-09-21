@@ -29,5 +29,26 @@
     "Split_Clean/0.jpg",
     "Split_Clean/1.jpg"
   ],
-  "id": "Split_Clean"
+  "id": "Split_Clean",
+  "translations": {
+    "it": {
+      "name": "Girata in split",
+      "instructions": [
+        "Con il bilanciere a terra vicino agli stinchi, impugna con presa prona appena all'esterno delle gambe. Abbassa le anche con il peso concentrato sui talloni, schiena dritta, testa rivolta in avanti, petto in alto e spalle appena davanti al bilanciere. Questa sarà la tua posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso i talloni ed estendendo le ginocchia. L'angolo della schiena deve rimanere invariato e le braccia devono restare distese. Muovi il peso con controllo mentre continui fino a oltre le ginocchia.",
+        "Segue la seconda tirata, la principale fonte di accelerazione della girata. Quando il bilanciere si avvicina alla posizione di metà coscia, inizia a estendere le anche. Con un movimento simile a un salto, accelera estendendo anche, ginocchia e caviglie, usando la velocità per spostare il bilanciere verso l'alto. Non è necessario tirare attivamente con le braccia per accelerare il peso; al termine della seconda tirata il corpo deve essere completamente esteso, leggermente inclinato all'indietro, con le braccia ancora distese.",
+        "Raggiunta la completa estensione, passa alla terza tirata alzando con decisione le spalle e flettendo le braccia con i gomiti in alto e verso l'esterno. Al culmine dell'estensione, tira con decisione il corpo verso il basso, ruotando contemporaneamente i gomiti sotto il bilanciere.",
+        "Ricevi il bilanciere con i piedi in split, spostando con decisione un piede in avanti e uno indietro. Il bilanciere deve essere appoggiato sulle spalle protratte, toccando leggermente la gola con le mani rilassate. Continua a scendere fino alla posizione più bassa, che aiuterà nella risalita.",
+        "Risali immediatamente spingendo attraverso i talloni, mantenendo il busto eretto e i gomiti in alto. Unisci i piedi mentre ti alzi in piedi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }

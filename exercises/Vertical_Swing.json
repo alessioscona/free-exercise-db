@@ -23,5 +23,25 @@
     "Vertical_Swing/0.jpg",
     "Vertical_Swing/1.jpg"
   ],
-  "id": "Vertical_Swing"
+  "id": "Vertical_Swing",
+  "translations": {
+    "it": {
+      "name": "Swing verticale",
+      "instructions": [
+        "Lascia penzolare il manubrio a braccia distese tra le gambe, tenendolo con entrambe le mani. Mantieni la schiena dritta e la testa alta.",
+        "Fai oscillare il manubrio tra le gambe, flettendo le anche e piegando leggermente le ginocchia.",
+        "Inverti con potenza il movimento estendendo anche, ginocchia e caviglie per spingerti verso l'alto, facendo oscillare il manubrio sopra la testa.",
+        "All'atterraggio, assorbi l'impatto con le gambe e porta il manubrio verso il busto prima della ripetizione successiva."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

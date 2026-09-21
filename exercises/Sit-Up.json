@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
     "Place your hands behind your head and lock them together by clasping your fingers. This is the starting position.",
@@ -22,5 +20,25 @@
     "Sit-Up/0.jpg",
     "Sit-Up/1.jpg"
   ],
-  "id": "Sit-Up"
+  "id": "Sit-Up",
+  "translations": {
+    "it": {
+      "name": "Sit-up",
+      "instructions": [
+        "Sdraiati sul pavimento posizionando i piedi sotto qualcosa che non si muova oppure facendoli tenere da un partner. Le gambe devono essere piegate alle ginocchia.",
+        "Posiziona le mani dietro la testa e uniscile intrecciando le dita. Questa è la posizione di partenza.",
+        "Solleva la parte superiore del corpo in modo che crei una forma a V immaginaria con le cosce. Espira durante questa parte dell'esercizio.",
+        "Una volta che senti la contrazione per un secondo, abbassa la parte superiore del corpo tornando alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "lombare",
+      "forza"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Pick a couple of dumbbells and stand with a straight torso and the dumbbells by your side at arms length with the palms of the hand facing you. This will be your starting position.",
     "While maintaining the torso in a stationary position (no swinging), lift the dumbbells to your side with a slight bend on the elbow and the hands slightly tilted forward as if pouring water in a glass. Continue to go up until you arms are parallel to the floor. Exhale as you execute this movement and pause for a second at the top.",
@@ -21,5 +19,24 @@
     "Side_Lateral_Raise/0.jpg",
     "Side_Lateral_Raise/1.jpg"
   ],
-  "id": "Side_Lateral_Raise"
+  "id": "Side_Lateral_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzate laterali",
+      "instructions": [
+        "Prendi un paio di manubri e resta in piedi con il busto dritto e i manubri ai lati a braccia distese, con i palmi delle mani rivolti verso di te. Questa sarà la tua posizione di partenza.",
+        "Mantenendo il busto fermo (senza oscillazioni), solleva i manubri ai lati con una leggera flessione del gomito e le mani leggermente inclinate in avanti come se versassi acqua in un bicchiere. Continua a salire finché le braccia sono parallele al pavimento. Espira mentre esegui questo movimento e fermati un secondo in alto.",
+        "Abbassa i manubri lentamente fino alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

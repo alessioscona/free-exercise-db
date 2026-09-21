@@ -23,5 +23,23 @@
     "Single-Leg_Stride_Jump/0.jpg",
     "Single-Leg_Stride_Jump/1.jpg"
   ],
-  "id": "Single-Leg_Stride_Jump"
+  "id": "Single-Leg_Stride_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto in passo su una gamba",
+      "instructions": [
+        "Posizionati di lato a un box con il piede interno appoggiato sopra, vicino al bordo.",
+        "Inizia oscillando le braccia verso l'alto mentre spingi con la gamba appoggiata, saltando verso l'alto il più possibile. Cerca di portare il ginocchio opposto verso l'alto.",
+        "Atterra nella stessa posizione di partenza, usando la gamba interna per decelerare l'impatto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "catena-cinetica"
+    ]
+  }
 }

@@ -23,5 +23,26 @@
     "Incline_Barbell_Triceps_Extension/0.jpg",
     "Incline_Barbell_Triceps_Extension/1.jpg"
   ],
-  "id": "Incline_Barbell_Triceps_Extension"
+  "id": "Incline_Barbell_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con bilanciere su panca inclinata",
+      "instructions": [
+        "Impugna un bilanciere con presa prona (palmi verso il basso) leggermente più stretta della larghezza delle spalle.",
+        "Sdraiati supino su una panca inclinata regolata a un angolo compreso tra 45 e 75 gradi.",
+        "Porta il bilanciere sopra la testa con le braccia estese e i gomiti vicini al busto. Le braccia devono essere in linea con il busto sopra la testa. Questa sarà la posizione di partenza.",
+        "Ora abbassa il bilanciere con un movimento semicircolare dietro la testa fino a quando gli avambracci toccano i bicipiti. Inspira durante questo movimento. Suggerimento: mantieni le braccia superiori ferme e vicine alla testa in ogni momento. Solo gli avambracci devono muoversi.",
+        "Riporta alla posizione di partenza espirando e contraendo i tricipiti. Mantieni la contrazione per un secondo.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

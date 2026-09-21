@@ -25,5 +25,25 @@
     "Suspended_Split_Squat/0.jpg",
     "Suspended_Split_Squat/1.jpg"
   ],
-  "id": "Suspended_Split_Squat"
+  "id": "Suspended_Split_Squat",
+  "translations": {
+    "it": {
+      "name": "Split squat sospeso",
+      "instructions": [
+        "Sospendi le cinghie in modo che le maniglie siano a 45-75 cm dal pavimento.",
+        "Rivolto lontano dal supporto, inserisci il piede posteriore nella maniglia dietro di te. Mantieni la testa rivolta in avanti e il petto sollevato, con il ginocchio leggermente piegato. Questa sarà la posizione di partenza.",
+        "Scendi flettendo il ginocchio e le anche, abbassandoti verso il suolo. Mantieni il peso sul tallone del piede e mantieni la postura per tutta la durata dell'esercizio.",
+        "Nel punto più basso del movimento, inverti il movimento, estendendo attraverso l'anca e il ginocchio per riportare alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance.",
     "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you without locking your knees. (Note: In some leg press units you can leave the safety bars on for increased safety. If your leg press unit allows for this, then this is the preferred method of performing the exercise.) Your torso and the legs should make perfect 90-degree angle. Now carefully place your toes and balls of your feet on the lower portion of the platform with the heels extending off. Toes should be facing forward, outwards or inwards as described at the beginning of the chapter. This will be your starting position.",
@@ -22,5 +20,26 @@
     "Calf_Press_On_The_Leg_Press_Machine/0.jpg",
     "Calf_Press_On_The_Leg_Press_Machine/1.jpg"
   ],
-  "id": "Calf_Press_On_The_Leg_Press_Machine"
+  "id": "Calf_Press_On_The_Leg_Press_Machine",
+  "translations": {
+    "it": {
+      "name": "Calf Press sulla macchina leg press",
+      "instructions": [
+        "Utilizzando una macchina leg press, siediti e posiziona le gambe sulla pedana direttamente davanti a te con una postura dei piedi media (larghezza delle spalle).",
+        "Abbassa le barre di sicurezza che tengono in posizione la pedana zavorrata e spingi la pedana fino in fondo finché le gambe non sono completamente estese davanti a te senza bloccare le ginocchia. (Nota: in alcune leg press puoi lasciare le barre di sicurezza inserite per una maggiore sicurezza. Se la tua leg press lo consente, questo è il metodo preferito per eseguire l'esercizio.) Il busto e le gambe devono formare un angolo perfetto di 90 gradi. Ora posiziona con attenzione le dita e l'avampiede sulla parte inferiore della pedana con i talloni che sporgono. Le dita dei piedi devono essere rivolte in avanti, verso l'esterno o verso l'interno come descritto all'inizio del capitolo. Questa sarà la tua posizione di partenza.",
+        "Spingi sulla pedana sollevando i talloni mentre espiri, estendendo le caviglie il più possibile e contraendo il polpaccio. Assicurati che il ginocchio rimanga fermo in ogni momento. Non deve esserci alcuna flessione in nessun momento. Mantieni la posizione contratta per un secondo prima di iniziare a tornare giù.",
+        "Torna lentamente alla posizione di partenza mentre inspiri, abbassando i talloni e flettendo le caviglie finché i polpacci non sono allungati.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "forza",
+      "concentrica",
+      "carico-progressivo"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "quadriceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Stand in front of a low pulley facing forward with one leg next to the pulley and the other one away.",
     "Attach the ankle cuff to the cable and also to the ankle of the leg that is next to the pulley.",
@@ -24,5 +22,28 @@
     "Cable_Hip_Adduction/0.jpg",
     "Cable_Hip_Adduction/1.jpg"
   ],
-  "id": "Cable_Hip_Adduction"
+  "id": "Cable_Hip_Adduction",
+  "translations": {
+    "it": {
+      "name": "Adduzione dell'anca ai cavi",
+      "instructions": [
+        "Posizionati di fronte a una carrucola bassa con una gamba accanto alla carrucola e l'altra discosta.",
+        "Collega il cinturino per la caviglia al cavo e alla caviglia della gamba che si trova accanto alla carrucola.",
+        "Ora allontanati dal pacco pesi con un'ampia base di appoggio e afferra la barra del sistema di carrucole.",
+        "Appoggiati sul piede che non ha il cinturino (il piede più lontano) e lascia che la gamba con il cinturino venga tirata verso la carrucola bassa. Questa sarà la tua posizione di partenza.",
+        "Ora esegui il movimento portando la gamba con il cinturino davanti alla gamba più lontana usando la parte interna delle cosce per abdurre l'anca. Espira durante questa fase del movimento.",
+        "Riporta lentamente alla posizione di partenza inspirando.",
+        "Ripeti per il numero di ripetizioni consigliato, poi ripeti lo stesso movimento con la gamba opposta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione",
+      "carico-progressivo"
+    ]
+  }
 }

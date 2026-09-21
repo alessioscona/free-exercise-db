@@ -23,5 +23,24 @@
     "Lying_Cambered_Barbell_Row/0.jpg",
     "Lying_Cambered_Barbell_Row/1.jpg"
   ],
-  "id": "Lying_Cambered_Barbell_Row"
+  "id": "Lying_Cambered_Barbell_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore con bilanciere sagomato da prono",
+      "instructions": [
+        "Posiziona un bilanciere sagomato sotto una panca per esercizi.",
+        "Sdraiati prono sulla panca per esercizi e afferra la barra con presa prona (palmi verso il basso) più ampia della larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Mentre espiri, tira la barra verso l'alto mantenendo i gomiti vicini al busto, fino al petto se vuoi coinvolgere la parte alta dei dorsali medi, oppure fino allo stomaco se il tuo obiettivo sono i dorsali.",
+        "Dopo una tenuta di un secondo in alto, riporta lentamente verso il basso alla posizione di partenza mentre inspiri."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "postura",
+      "forza"
+    ]
+  }
 }

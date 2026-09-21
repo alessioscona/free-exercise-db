@@ -24,5 +24,26 @@
     "Barbell_Rear_Delt_Row/0.jpg",
     "Barbell_Rear_Delt_Row/1.jpg"
   ],
-  "id": "Barbell_Rear_Delt_Row"
+  "id": "Barbell_Rear_Delt_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore per deltoidi posteriori con bilanciere",
+      "instructions": [
+        "Stai in piedi dritto tenendo un bilanciere con una presa ampia (più larga della larghezza delle spalle) e prona (palmi rivolti verso il corpo).",
+        "Piega leggermente le ginocchia e inclinati in avanti mantenendo la curva naturale della schiena. Lascia pendere le braccia davanti a te mentre tengono il bilanciere. Una volta che il busto è parallelo al pavimento, apri i gomiti verso l'esterno e lontano dal corpo. Consiglio: il busto e le braccia devono ricordare la lettera \"T\". Ora sei pronto per iniziare l'esercizio.",
+        "Mantenendo le braccia perpendicolari al busto, tira il bilanciere verso la parte superiore del petto contraendo i deltoidi posteriori mentre espiri. Consiglio: se eseguito correttamente, questo esercizio deve ricordare una distensione su panca al contrario. Inoltre, evita di usare i bicipiti per svolgere il lavoro. Concentrati sul coinvolgimento dei deltoidi posteriori; le braccia devono agire solo come ganci.",
+        "Torna lentamente alla posizione iniziale mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "postura",
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

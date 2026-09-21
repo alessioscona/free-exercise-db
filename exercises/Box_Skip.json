@@ -26,5 +26,24 @@
     "Box_Skip/0.jpg",
     "Box_Skip/1.jpg"
   ],
-  "id": "Box_Skip"
+  "id": "Box_Skip",
+  "translations": {
+    "it": {
+      "name": "Balzo sui box",
+      "instructions": [
+        "Avrai bisogno di diversi box allineati a circa 2,5 metri di distanza l'uno dall'altro.",
+        "Inizia rivolto verso il primo box con una gamba leggermente dietro l'altra.",
+        "Spingi con la gamba posteriore, cercando di guadagnare quanta più altezza possibile con le anche.",
+        "Immediatamente dopo l'atterraggio sul box, spingi l'altra gamba in avanti e verso l'alto per guadagnare altezza e distanza, saltando dal box. Atterra tra i primi due box con la stessa gamba che è atterrata sul primo box.",
+        "Poi, avanza al box successivo e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

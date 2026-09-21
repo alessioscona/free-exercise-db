@@ -21,5 +21,24 @@
     "Kneeling_High_Pulley_Row/0.jpg",
     "Kneeling_High_Pulley_Row/1.jpg"
   ],
-  "id": "Kneeling_High_Pulley_Row"
+  "id": "Kneeling_High_Pulley_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore alto ai cavi in ginocchio",
+      "instructions": [
+        "Seleziona il peso appropriato utilizzando una carrucola posta sopra la testa. Collega una corda al cavo e inginocchiati a circa sessanta centimetri di distanza, tenendo la corda davanti a te con entrambe le braccia distese. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento flettendo i gomiti e retraendo completamente le spalle, tirando la corda verso la parte alta del petto con i gomiti verso l'esterno.",
+        "Dopo una breve pausa, riporta lentamente alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "schiena",
+      "stabilizzazione",
+      "forza"
+    ]
+  }
 }

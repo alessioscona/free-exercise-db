@@ -23,5 +23,25 @@
     "Barbell_Guillotine_Bench_Press/0.jpg",
     "Barbell_Guillotine_Bench_Press/1.jpg"
   ],
-  "id": "Barbell_Guillotine_Bench_Press"
+  "id": "Barbell_Guillotine_Bench_Press",
+  "translations": {
+    "it": {
+      "name": "Panca guillotine con bilanciere",
+      "instructions": [
+        "Con una presa a larghezza media (una presa che crea un angolo di 90 gradi a metà movimento tra avambracci e braccia), solleva il bilanciere dal rack e tienilo dritto sopra il collo con le braccia bloccate. Questa sarà la tua posizione di partenza.",
+        "Inspirando, abbassa lentamente il bilanciere finché non si trova a circa 2-3 cm dal collo.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza espirando e spingendo con i muscoli pettorali. Blocca le braccia e contrai i pettorali nella posizione di massima contrazione, mantieni per un secondo e poi inizia a scendere di nuovo lentamente. La fase di discesa deve durare almeno il doppio rispetto a quella di salita.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto.",
+        "Al termine, riappoggia il bilanciere sul rack."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "gomito",
+      "forza"
+    ]
+  }
 }

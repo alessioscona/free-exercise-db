@@ -21,5 +21,23 @@
     "Front_Squats_With_Two_Kettlebells/0.jpg",
     "Front_Squats_With_Two_Kettlebells/1.jpg"
   ],
-  "id": "Front_Squats_With_Two_Kettlebells"
+  "id": "Front_Squats_With_Two_Kettlebells",
+  "translations": {
+    "it": {
+      "name": "Front squat con due kettlebell",
+      "instructions": [
+        "Esegui il clean di due kettlebell alle spalle. Esegui il clean dei kettlebell alle spalle estendendo le gambe e le anche mentre tiri i kettlebell verso le spalle. Ruota i polsi durante il movimento.",
+        "Guardando sempre dritto davanti a te, scendi in squat il più in basso possibile e fermati in basso. Mentre scendi, spingi le ginocchia verso l'esterno. Devi scendere tra le gambe, mantenendo il busto eretto, con la testa e il petto sollevati.",
+        "Risali spingendo attraverso i talloni e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza"
+    ]
+  }
 }

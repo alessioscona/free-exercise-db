@@ -49,5 +49,45 @@
     "Power_Clean/0.jpg",
     "Power_Clean/1.jpg"
   ],
-  "id": "Power_Clean"
+  "id": "Power_Clean",
+  "translations": {
+    "it": {
+      "name": "Girata di potenza",
+      "instructions": [
+        "Stai in piedi con i piedi leggermente più larghi della larghezza delle spalle e le punte leggermente rivolte verso l'esterno.",
+        "Accovacciati e afferra il bilanciere con una presa chiusa e prona. Le mani devono essere leggermente più larghe della larghezza delle spalle, all'esterno delle ginocchia, con i gomiti completamente estesi.",
+        "Posiziona il bilanciere a circa 2-3 cm davanti agli stinchi e sopra l'avampiede.",
+        "La schiena deve essere piatta o leggermente inarcata, il petto sollevato e in fuori e le scapole addotte.",
+        "Mantieni la testa in posizione neutra (allineata alla colonna vertebrale, senza inclinazioni né rotazioni) con lo sguardo rivolto in avanti. Inspira durante questa fase.",
+        "Solleva il bilanciere da terra estendendo con forza le anche e le ginocchia mentre espiri. Consiglio: il tronco superiore deve mantenere lo stesso angolo. Non piegarti ancora alla vita e non lasciare che le anche si sollevino prima delle spalle (ciò spingerebbe i glutei in aria e allungherebbe i femorali).",
+        "Mantieni i gomiti completamente estesi, la testa in posizione neutra e le spalle sopra il bilanciere.",
+        "Mentre il bilanciere sale, mantienilo il più vicino possibile agli stinchi.",
+        "Quando il bilanciere supera le ginocchia, spingi le anche in avanti e piega leggermente le ginocchia per evitare di bloccarle. Consiglio: a questo punto le cosce devono essere contro il bilanciere.",
+        "Mantieni la schiena piatta o leggermente inarcata, i gomiti completamente estesi e la testa neutra. Consiglio: trattieni il respiro fino alla fase successiva.",
+        "Inspira, poi estendi con forza e rapidità anche e ginocchia e sollevati sulle punte dei piedi.",
+        "Mantieni il bilanciere il più vicino possibile al corpo. Consiglio: la schiena deve essere piatta, con i gomiti rivolti verso l'esterno e la testa in posizione neutra. Inoltre, mantieni le spalle sopra il bilanciere e le braccia dritte il più a lungo possibile.",
+        "Quando le articolazioni degli arti inferiori sono completamente estese, solleva rapidamente le spalle verso l'alto senza ancora flettere i gomiti. Espira durante questa parte del movimento.",
+        "Quando le spalle raggiungono la massima elevazione, fletti i gomiti per iniziare a tirare il corpo sotto il bilanciere.",
+        "Continua a tirare le braccia il più in alto e il più a lungo possibile. Consiglio: data la natura esplosiva di questa fase, il tronco sarà eretto o con la schiena inarcata, la testa leggermente inclinata all'indietro e i piedi potrebbero perdere contatto con il suolo.",
+        "Dopo che gli arti inferiori si sono completamente estesi e il bilanciere ha raggiunto quasi la massima altezza, tira il corpo sotto il bilanciere e ruota le braccia attorno e sotto la sbarra.",
+        "Contemporaneamente, fletti anche e ginocchia in una posizione di mezzo squat.",
+        "Una volta che le braccia sono sotto il bilanciere, inspira e poi solleva i gomiti per posizionare le braccia parallele al pavimento. Appoggia il bilanciere davanti alle clavicole e ai muscoli anteriori delle spalle.",
+        "Ricevi il bilanciere con il tronco eretto e stabile, la testa in posizione neutra e i piedi piatti. Espira durante questo movimento.",
+        "Alzati estendendo anche e ginocchia fino alla posizione completamente eretta.",
+        "Abbassa il bilanciere riducendo gradualmente la tensione muscolare delle braccia per consentire una discesa controllata della sbarra fino alle cosce. Inspira durante questo movimento.",
+        "Contemporaneamente, fletti anche e ginocchia per attutire l'impatto del bilanciere sulle cosce.",
+        "Accovacciati con i gomiti completamente estesi finché il bilanciere non tocca il pavimento.",
+        "Ricomincia dalla Fase 1 e ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca",
+      "ginocchio"
+    ]
+  }
 }

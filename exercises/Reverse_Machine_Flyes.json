@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Adjust the handles so that they are fully to the rear. Make an appropriate weight selection and adjust the seat height so the handles are at shoulder level. Grasp the handles with your hands facing inwards. This will be your starting position.",
     "In a semicircular motion, pull your hands out to your side and back, contracting your rear delts.",
@@ -21,5 +19,25 @@
     "Reverse_Machine_Flyes/0.jpg",
     "Reverse_Machine_Flyes/1.jpg"
   ],
-  "id": "Reverse_Machine_Flyes"
+  "id": "Reverse_Machine_Flyes",
+  "translations": {
+    "it": {
+      "name": "Croci inverse alla macchina",
+      "instructions": [
+        "Regola le maniglie in modo che siano completamente arretrate. Seleziona un peso adeguato e regola l'altezza del sedile in modo che le maniglie siano all'altezza delle spalle. Afferra le maniglie con le mani rivolte verso l'interno. Questa sarà la tua posizione di partenza.",
+        "Con un movimento semicircolare, tira le mani verso i lati e indietro, contraendo i deltoidi posteriori.",
+        "Mantieni le braccia leggermente flesse per tutto il movimento, con tutto il movimento che avviene a livello dell'articolazione della spalla.",
+        "Fai una pausa nella fase posteriore del movimento e riporta lentamente il peso alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "postura",
+      "forza"
+    ]
+  }
 }

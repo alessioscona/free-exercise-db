@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "traps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Grasp a cable bar attachment that is attached to a low pulley with a shoulder width or slightly wider overhand (palms facing down) grip.",
     "Stand erect close to the pulley with your arms extended in front of you holding the bar. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Cable_Shrugs/0.jpg",
     "Cable_Shrugs/1.jpg"
   ],
-  "id": "Cable_Shrugs"
+  "id": "Cable_Shrugs",
+  "translations": {
+    "it": {
+      "name": "Scrollate ai cavi",
+      "instructions": [
+        "Afferra un'impugnatura a barra per cavi collegata a una puleggia bassa con presa prona (palmi rivolti verso il basso) alla larghezza delle spalle o leggermente più ampia.",
+        "Stai in piedi eretto vicino alla puleggia con le braccia estese davanti a te mentre tieni la barra. Questa sarà la tua posizione di partenza.",
+        "Solleva la barra elevando le spalle il più in alto possibile mentre espiri. Mantieni la contrazione in alto per un secondo. Suggerimento: le braccia devono rimanere estese in ogni momento. Evita di usare i bicipiti per aiutare a sollevare la barra. Solo le spalle devono muoversi su e giù.",
+        "Abbassa la barra riportandola alla posizione originale.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

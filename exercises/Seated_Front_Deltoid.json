@@ -20,5 +20,23 @@
     "Seated_Front_Deltoid/0.jpg",
     "Seated_Front_Deltoid/1.jpg"
   ],
-  "id": "Seated_Front_Deltoid"
+  "id": "Seated_Front_Deltoid",
+  "translations": {
+    "it": {
+      "name": "Deltoide anteriore da seduto",
+      "instructions": [
+        "Siediti dritto a terra con le gambe piegate, con il partner in piedi dietro di te. Distendi le braccia lateralmente, con i palmi rivolti verso il terreno. Cerca di portarle il più possibile dietro di te, mentre l'assistente ti tiene i polsi. Questa sarà la tua posizione di partenza.",
+        "Mantenendo i gomiti distesi, cerca di portare le braccia in avanti, mentre il partner ti trattiene delicatamente per impedire qualsiasi movimento reale per 10-20 secondi.",
+        "Ora rilascia i muscoli e lascia che il partner aumenti delicatamente l'allungamento su spalle e pettorali. Mantieni per 10-20 secondi."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "spalla",
+      "isometria"
+    ]
+  }
 }

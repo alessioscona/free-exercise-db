@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "To begin, lie down on an incline bench set at a 30-degree angle with the chest and stomach pressing against the incline.",
     "Have the dumbbells in each hand with the palms facing down to the floor. Your arms should be in front of you so that they are perpendicular to the angle of the bench. Tip: Your elbows should have a slight bend. The legs should be stationary while applying pressure with the ball of your toes (your heels should not be touching the floor). This is the starting position.",
@@ -24,5 +22,28 @@
     "Reverse_Flyes_With_External_Rotation/0.jpg",
     "Reverse_Flyes_With_External_Rotation/1.jpg"
   ],
-  "id": "Reverse_Flyes_With_External_Rotation"
+  "id": "Reverse_Flyes_With_External_Rotation",
+  "translations": {
+    "it": {
+      "name": "Croci inverse con rotazione esterna",
+      "instructions": [
+        "Per iniziare, sdraiati su una panca inclinata impostata a 30 gradi con il petto e l'addome premuti contro l'inclinazione.",
+        "Tieni un manubrio in ciascuna mano con i palmi rivolti verso il pavimento. Le braccia devono essere davanti a te in modo che siano perpendicolari all'angolo della panca. Consiglio: i gomiti devono avere una leggera flessione. Le gambe devono rimanere ferme applicando pressione con l'avampiede (i talloni non devono toccare il pavimento). Questa è la posizione di partenza.",
+        "Mantenendo la leggera flessione dei gomiti, allontana i pesi l'uno dall'altro con un movimento ad arco mentre espiri.",
+        "Mentre sollevi il peso, il polso deve ruotare esternamente di 90 gradi in modo da passare da una presa con i palmi verso il basso (prona) a una presa con i palmi rivolti l'uno verso l'altro (neutra). Consiglio: cerca di contrarre le scapole tra loro per ottenere i migliori risultati da questo esercizio.",
+        "Le braccia devono essere sollevate fino a essere all'altezza della testa.",
+        "Percepisci la contrazione e abbassa lentamente i pesi riportandoli alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "stabilizzazione",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

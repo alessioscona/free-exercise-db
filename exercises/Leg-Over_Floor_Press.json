@@ -21,5 +21,24 @@
     "Leg-Over_Floor_Press/0.jpg",
     "Leg-Over_Floor_Press/1.jpg"
   ],
-  "id": "Leg-Over_Floor_Press"
+  "id": "Leg-Over_Floor_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione a terra con gamba incrociata",
+      "instructions": [
+        "Sdraiati a terra con un kettlebell appoggiato sul petto, tenendolo per la maniglia. Estendi la gamba del lato di lavoro sopra la gamba del lato opposto. Il braccio libero può essere esteso di lato per fare da supporto.",
+        "Spingi il kettlebell fino alla posizione di completa estensione.",
+        "Abbassa il peso finché il gomito tocca il terreno, mantenendo il kettlebell sopra il gomito. Ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "core",
+      "stabilizzazione"
+    ]
+  }
 }

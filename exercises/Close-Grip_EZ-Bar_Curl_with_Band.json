@@ -22,5 +22,26 @@
     "Close-Grip_EZ-Bar_Curl_with_Band/0.jpg",
     "Close-Grip_EZ-Bar_Curl_with_Band/1.jpg"
   ],
-  "id": "Close-Grip_EZ-Bar_Curl_with_Band"
+  "id": "Close-Grip_EZ-Bar_Curl_with_Band",
+  "translations": {
+    "it": {
+      "name": "Curl con bilanciere EZ a presa stretta con elastico",
+      "instructions": [
+        "Fissa un elastico a ciascuna estremità del bilanciere. Prendi il bilanciere e posiziona un piede al centro dell'elastico. Stai in piedi con una presa stretta e supina sul bilanciere EZ. I gomiti devono essere vicini al busto. Questa sarà la tua posizione di partenza.",
+        "Mantenendo ferme le braccia superiori, fletti i gomiti per eseguire il curl. Espira mentre sollevi il peso.",
+        "Continua il movimento finché i bicipiti sono completamente contratti e il bilanciere è all'altezza delle spalle. Mantieni la posizione contratta per un secondo e contrai energicamente i bicipiti.",
+        "Inizia lentamente a riportare il bilanciere alla posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "forza",
+      "carico-progressivo",
+      "concentrica"
+    ]
+  }
 }

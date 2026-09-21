@@ -22,5 +22,25 @@
     "Barbell_Ab_Rollout_-_On_Knees/0.jpg",
     "Barbell_Ab_Rollout_-_On_Knees/1.jpg"
   ],
-  "id": "Barbell_Ab_Rollout_-_On_Knees"
+  "id": "Barbell_Ab_Rollout_-_On_Knees",
+  "translations": {
+    "it": {
+      "name": "Ab Rollout con Bilanciere - In Ginocchio",
+      "instructions": [
+        "Tieni un bilanciere olimpico caricato con 5-10 libbre per lato e inginocchiati sul pavimento.",
+        "Ora posiziona il bilanciere sul pavimento davanti a te in modo da trovarti su mani e ginocchia (come nella posizione di push-up in ginocchio). Questa sarà la tua posizione di partenza.",
+        "Fai rotolare lentamente il bilanciere dritto in avanti, distendendo il corpo in posizione retta. Suggerimento: scendi il più possibile senza toccare il pavimento con il corpo. Inspira durante questa parte del movimento.",
+        "Dopo una pausa di un secondo nella posizione di massimo allungamento, inizia a riportarti alla posizione di partenza mentre espiri. Suggerimento: procedi lentamente e mantieni gli addominali contratti in ogni momento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "stabilizzazione",
+      "controllo-motorio",
+      "carico-progressivo"
+    ]
+  }
 }

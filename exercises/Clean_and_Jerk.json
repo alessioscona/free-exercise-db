@@ -31,5 +31,28 @@
     "Clean_and_Jerk/0.jpg",
     "Clean_and_Jerk/1.jpg"
   ],
-  "id": "Clean_and_Jerk"
+  "id": "Clean_and_Jerk",
+  "translations": {
+    "it": {
+      "name": "Girata e slancio",
+      "instructions": [
+        "Con un bilanciere a terra vicino agli stinchi, impugna con presa prona o a gancio appena all'esterno delle gambe. Abbassa le anche con il peso concentrato sui talloni, schiena dritta, testa rivolta in avanti, petto in alto, con le spalle appena davanti al bilanciere. Questa sarà la tua posizione di partenza.",
+        "Inizia la prima tirata spingendo attraverso i talloni ed estendendo le ginocchia. L'angolo della schiena deve rimanere invariato e le braccia devono restare distese. Muovi il peso con controllo mentre continui fino a oltre le ginocchia.",
+        "Segue la seconda tirata, la principale fonte di accelerazione della girata. Quando il bilanciere si avvicina alla posizione di metà coscia, inizia a estendere attraverso le anche. Con un movimento simile a un salto, accelera estendendo anche, ginocchia e caviglie, usando la velocità per spostare il bilanciere verso l'alto. Non è necessario tirare attivamente con le braccia per accelerare il peso; al termine della seconda tirata il corpo deve essere completamente esteso, leggermente inclinato indietro, con le braccia ancora distese.",
+        "Raggiunta la completa estensione, passa alla terza tirata sollevando con decisione le spalle e flettendo le braccia con i gomiti in alto e verso l'esterno. Al culmine dell'estensione, tira con decisione il corpo verso il basso, ruotando i gomiti sotto il bilanciere. Ricevi il bilanciere in posizione di accosciata frontale, la cui profondità dipende dall'altezza del bilanciere al termine della terza tirata. Il bilanciere deve essere appoggiato sulle spalle protratte, sfiorando la gola con le mani rilassate. Continua a scendere fino alla posizione di accosciata completa, che aiuterà nella risalita.",
+        "Risali immediatamente spingendo attraverso i talloni, mantenendo il busto eretto e i gomiti in alto. Continua finché non ti sei alzato in posizione eretta.",
+        "La seconda fase è lo slancio, che porta il peso sopra la testa. In piedi con il peso appoggiato sulla parte anteriore delle spalle, inizia con il dip. Con i piedi direttamente sotto le anche, fletti le ginocchia senza spostare le anche indietro. Scendi solo leggermente e inverti la direzione con la massima potenza possibile.",
+        "Spingi attraverso i talloni creando quanta più velocità e forza possibile, e assicurati di spostare la testa fuori dalla traiettoria quando il bilanciere lascia le spalle.",
+        "In questo momento, mentre i piedi lasciano il pavimento, i piedi devono essere portati nella posizione di ricezione il più rapidamente possibile. Nel breve istante in cui i piedi non spingono attivamente contro la pedana, lo sforzo dell'atleta di spingere il bilanciere verso l'alto lo spingerà verso il basso. I piedi devono essere divaricati, uno avanti e uno indietro. Ricevi il bilanciere con le braccia bloccate distese sopra la testa. Riporta alla posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "spalla"
+    ]
+  }
 }

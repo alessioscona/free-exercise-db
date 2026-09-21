@@ -25,5 +25,26 @@
     "Freehand_Jump_Squat/0.jpg",
     "Freehand_Jump_Squat/1.jpg"
   ],
-  "id": "Freehand_Jump_Squat"
+  "id": "Freehand_Jump_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat con Salto a Corpo Libero",
+      "instructions": [
+        "Incrocia le braccia sul petto.",
+        "Con la testa alta e la schiena dritta, posiziona i piedi alla larghezza delle spalle.",
+        "Mantenendo la schiena dritta e il petto in alto, scendi in squat inspirando finché la parte superiore delle cosce non è parallela o più bassa rispetto al pavimento.",
+        "Ora, spingendo principalmente con l'avampiede, salta verticalmente il più in alto possibile, usando le cosce come molle. Espira durante questa fase del movimento.",
+        "Quando tocchi di nuovo il pavimento, scendi immediatamente in squat e salta di nuovo.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

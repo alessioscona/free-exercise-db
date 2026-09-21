@@ -26,5 +26,25 @@
     "Front_Cone_Hops_or_hurdle_hops/0.jpg",
     "Front_Cone_Hops_or_hurdle_hops/1.jpg"
   ],
-  "id": "Front_Cone_Hops_or_hurdle_hops"
+  "id": "Front_Cone_Hops_or_hurdle_hops",
+  "translations": {
+    "it": {
+      "name": "Salti Frontali sui Coni (o salti sugli ostacoli)",
+      "instructions": [
+        "Prepara una fila di coni o altre piccole barriere, posizionandoli a pochi passi di distanza.",
+        "Stai in piedi davanti al primo cono con i piedi alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
+        "Inizia saltando con entrambi i piedi sopra il primo cono, oscillando entrambe le braccia durante il salto.",
+        "Assorbi l'impatto dell'atterraggio piegando le ginocchia, rimbalzando fuori dal primo salto saltando sopra il cono successivo.",
+        "Continua finché non hai saltato sopra tutti i coni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "equilibrio"
+    ]
+  }
 }

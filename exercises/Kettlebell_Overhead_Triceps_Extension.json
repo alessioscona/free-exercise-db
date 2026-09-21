@@ -1,5 +1,4 @@
 {
-  "id": "Kettlebell_Overhead_Triceps_Extension",
   "name": "Kettlebell Overhead Triceps Extension",
   "force": "push",
   "level": "beginner",
@@ -20,5 +19,26 @@
     "Keep your ribcage down and avoid arching your lower back as you extend."
   ],
   "category": "strength",
-  "images": []
+  "images": [],
+  "id": "Kettlebell_Overhead_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti sopra la testa con kettlebell",
+      "instructions": [
+        "Stai in piedi con i piedi alla larghezza dei fianchi, tenendo un kettlebell per le corna con entrambe le mani. Spingilo sopra la testa finché le braccia non sono distese, con la campana appesa dietro le mani.",
+        "Attiva gli addominali e mantieni la parte superiore delle braccia verticale e vicina alla testa. Questa è la posizione di partenza.",
+        "Piega i gomiti per abbassare il kettlebell dietro la testa, fino a dove la mobilità della spalla lo consente senza che i gomiti si aprano verso l'esterno.",
+        "Estendi i gomiti per spingere il kettlebell di nuovo alla posizione di partenza, mantenendo ferma la parte superiore delle braccia per tutta l'esecuzione.",
+        "Mantieni la gabbia toracica abbassata ed evita di inarcare i lombari durante l'estensione."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza"
+    ]
+  }
 }

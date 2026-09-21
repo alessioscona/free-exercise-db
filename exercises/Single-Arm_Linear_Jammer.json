@@ -22,5 +22,24 @@
     "Single-Arm_Linear_Jammer/0.jpg",
     "Single-Arm_Linear_Jammer/1.jpg"
   ],
-  "id": "Single-Arm_Linear_Jammer"
+  "id": "Single-Arm_Linear_Jammer",
+  "translations": {
+    "it": {
+      "name": "Jammer lineare a un braccio",
+      "instructions": [
+        "Posiziona un bilanciere in un landmine o fissalo saldamente in un angolo. Carica il bilanciere con un peso appropriato.",
+        "Solleva il bilanciere da terra, portandolo alle spalle con una o entrambe le mani. Assumi una posizione ampia. Questa sarà la tua posizione di partenza.",
+        "Esegui il movimento estendendo il gomito, spingendo il peso verso l'alto. Muoviti in modo esplosivo, estendendo completamente anche e ginocchia per produrre la massima forza.",
+        "Riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

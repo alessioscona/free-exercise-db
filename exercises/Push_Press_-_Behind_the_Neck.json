@@ -22,5 +22,22 @@
     "Push_Press_-_Behind_the_Neck/0.jpg",
     "Push_Press_-_Behind_the_Neck/1.jpg"
   ],
-  "id": "Push_Press_-_Behind_the_Neck"
+  "id": "Push_Press_-_Behind_the_Neck",
+  "translations": {
+    "it": {
+      "name": "Push Press dietro la nuca",
+      "instructions": [
+        "In piedi con il bilanciere appoggiato sulla parte posteriore delle spalle, inizia con il dip. Con i piedi direttamente sotto le anche, flette le ginocchia senza spostare le anche all'indietro. Scendi solo leggermente e inverti la direzione con la massima potenza possibile. Spingi attraverso i talloni generando quanta più velocità e forza possibile, muovendo il bilanciere lungo una traiettoria verticale.",
+        "Sfruttando lo slancio generato, completa la spinta del peso sopra la testa estendendo le braccia.",
+        "Riporta alla posizione di partenza, usando le gambe per assorbire l'impatto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

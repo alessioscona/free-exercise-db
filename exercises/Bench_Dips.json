@@ -22,5 +22,25 @@
     "Bench_Dips/0.jpg",
     "Bench_Dips/1.jpg"
   ],
-  "id": "Bench_Dips"
+  "id": "Bench_Dips",
+  "translations": {
+    "it": {
+      "name": "Dip su panca",
+      "instructions": [
+        "Per questo esercizio devi posizionare una panca dietro la schiena. Con la panca perpendicolare al corpo e guardando nella direzione opposta, afferra il bordo della panca con le mani completamente estese e distanziate alla larghezza delle spalle. Le gambe saranno estese in avanti, piegate all'altezza della vita e perpendicolari al busto. Questa sarà la tua posizione di partenza.",
+        "Abbassa lentamente il corpo inspirando, piegando i gomiti, finché non scendi abbastanza da creare un angolo leggermente inferiore a 90 gradi tra braccio e avambraccio. Consiglio: mantieni i gomiti il più vicini possibile durante tutto il movimento. Gli avambracci devono sempre puntare verso il basso.",
+        "Usando i tricipiti per sollevare nuovamente il busto, risollevati fino alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

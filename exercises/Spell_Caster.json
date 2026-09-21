@@ -22,5 +22,24 @@
     "Spell_Caster/0.jpg",
     "Spell_Caster/1.jpg"
   ],
-  "id": "Spell_Caster"
+  "id": "Spell_Caster",
+  "translations": {
+    "it": {
+      "name": "Spell Caster",
+      "instructions": [
+        "Tieni un manubrio in ciascuna mano con presa prona. I piedi devono essere divaricati con anche e ginocchia estese. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento tirando entrambi i manubri su un lato, accanto all'anca, ruotando il busto.",
+        "Mantenendo le braccia dritte e i manubri paralleli al terreno, ruota il busto per far oscillare i pesi verso il lato opposto.",
+        "Continua alternando, ruotando da un lato all'altro finché la serie non è completata."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

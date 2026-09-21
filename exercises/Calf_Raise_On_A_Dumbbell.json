@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "calves"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Hang on to a sturdy object for balance and stand on a dumbbell handle, preferably one with round plates so that it rolls as in this manner you have to work harder to stabilize yourself; thus increasing the effectiveness of the exercise.",
     "Now roll your foot slightly forward so that you can get a nice stretch of the calf. This will be your starting position.",
@@ -22,5 +20,26 @@
     "Calf_Raise_On_A_Dumbbell/0.jpg",
     "Calf_Raise_On_A_Dumbbell/1.jpg"
   ],
-  "id": "Calf_Raise_On_A_Dumbbell"
+  "id": "Calf_Raise_On_A_Dumbbell",
+  "translations": {
+    "it": {
+      "name": "Calf Raise su un manubrio",
+      "instructions": [
+        "Aggrappati a un oggetto stabile per l'equilibrio e posizionati in piedi sul manico di un manubrio, preferibilmente uno con dischi rotondi in modo che rotoli, poiché in questo modo devi lavorare di più per stabilizzarti, aumentando così l'efficacia dell'esercizio.",
+        "Ora fai rotolare leggermente il piede in avanti in modo da ottenere un buon allungamento del polpaccio. Questa sarà la tua posizione di partenza.",
+        "Solleva il polpaccio facendo rotolare il piede sopra il manico in modo da ottenere una completa estensione. Espira durante l'esecuzione di questo movimento. Contrai forte il polpaccio in alto e mantieni per un secondo. Consiglio: mentre sali, fai rotolare leggermente il manubrio all'indietro.",
+        "Ora inspira mentre fai rotolare leggermente il manubrio in avanti mentre scendi per ottenere un allungamento migliore.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "caviglia",
+      "equilibrio",
+      "propriocezione",
+      "forza"
+    ]
+  }
 }

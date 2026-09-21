@@ -27,5 +27,27 @@
     "Smith_Machine_Hang_Power_Clean/0.jpg",
     "Smith_Machine_Hang_Power_Clean/1.jpg"
   ],
-  "id": "Smith_Machine_Hang_Power_Clean"
+  "id": "Smith_Machine_Hang_Power_Clean",
+  "translations": {
+    "it": {
+      "name": "Girata di potenza da sospensione alla Smith Machine",
+      "instructions": [
+        "Posiziona il bilanciere all'altezza delle ginocchia e caricalo con un peso adeguato.",
+        "Impugna il bilanciere con presa prona, più ampia della larghezza delle spalle, e sgancialo dalla macchina. Le braccia devono essere completamente estese, con testa e petto in alto. I gomiti devono essere rivolti verso l'esterno, con le spalle indietro e verso il basso. Le anche devono essere indietro, caricando la tensione sui femorali. Questa sarà la posizione di partenza.",
+        "Inizia il movimento estendendo con forza anche e ginocchia, accelerando verso il bilanciere. Assicurati di mantenere le braccia dritte durante questa parte del movimento.",
+        "Dopo l'estensione completa, ripiega anche e ginocchia per abbassare la posizione di ricezione.",
+        "A questo punto consenti alle braccia di flettersi, ruotando i gomiti attorno al bilanciere per riceverlo sulle spalle.",
+        "Estendi attraverso anche e ginocchia per arrivare in posizione eretta con il bilanciere appoggiato sulle spalle, completando il movimento."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

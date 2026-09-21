@@ -23,5 +23,25 @@
     "Push-Up_Wide/0.jpg",
     "Push-Up_Wide/1.jpg"
   ],
-  "id": "Push-Up_Wide"
+  "id": "Push-Up_Wide",
+  "translations": {
+    "it": {
+      "name": "Piegamenti a terra con mani larghe",
+      "instructions": [
+        "Con le mani ben divaricate, sostieni il corpo sulle punte dei piedi e sulle mani in posizione di plank. I gomiti devono essere distesi e il corpo dritto. Non permettere che le anche cedano verso il basso. Questa sarà la tua posizione di partenza.",
+        "Per iniziare, lascia che i gomiti si flettano, abbassando il petto verso il pavimento mentre inspiri.",
+        "Usando i muscoli pettorali, spingi la parte superiore del corpo verso la posizione di partenza estendendo i gomiti. Espira mentre esegui questo passaggio.",
+        "Dopo una pausa nella posizione di contrazione, ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "core",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

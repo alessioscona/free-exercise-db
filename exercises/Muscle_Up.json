@@ -27,5 +27,24 @@
     "Muscle_Up/0.jpg",
     "Muscle_Up/1.jpg"
   ],
-  "id": "Muscle_Up"
+  "id": "Muscle_Up",
+  "translations": {
+    "it": {
+      "name": "Muscle up",
+      "instructions": [
+        "Afferra gli anelli con una presa falsa, con la base dei palmi sopra gli anelli. Inizia una trazione tirando i gomiti verso il basso lungo i fianchi, flettendo i gomiti.",
+        "Quando raggiungi la posizione alta della trazione, tira gli anelli verso le ascelle ruotando le spalle in avanti, permettendo ai gomiti di muoversi dritti dietro di te. Questo ti porta nella posizione corretta per continuare nella parte di dip del movimento.",
+        "Mantenendo controllo e stabilità, estendi attraverso il gomito per completare il movimento.",
+        "Presta attenzione quando ti abbassi verso il terreno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "dorsali",
+      "forza"
+    ]
+  }
 }

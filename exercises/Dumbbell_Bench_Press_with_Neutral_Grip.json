@@ -22,5 +22,25 @@
     "Dumbbell_Bench_Press_with_Neutral_Grip/0.jpg",
     "Dumbbell_Bench_Press_with_Neutral_Grip/1.jpg"
   ],
-  "id": "Dumbbell_Bench_Press_with_Neutral_Grip"
+  "id": "Dumbbell_Bench_Press_with_Neutral_Grip",
+  "translations": {
+    "it": {
+      "name": "Panca piana con manubri a presa neutra",
+      "instructions": [
+        "Prendi un manubrio in ciascuna mano e sdraiati su una panca piana. I piedi devono essere appoggiati a terra e le scapole addotte.",
+        "Mantenendo una presa neutra, con i palmi rivolti l'uno verso l'altro, inizia con le braccia estese direttamente sopra di te, perpendicolari al pavimento. Questa sarà la tua posizione di partenza.",
+        "Inizia il movimento flettendo il gomito, abbassando le braccia ai lati. Scendi fino a quando i manubri sono al livello del busto.",
+        "Fai una pausa, poi estendi il gomito e riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "carico-progressivo",
+      "controllo-motorio"
+    ]
+  }
 }

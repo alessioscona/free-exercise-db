@@ -26,5 +26,27 @@
     "Smith_Machine_Squat/0.jpg",
     "Smith_Machine_Squat/1.jpg"
   ],
-  "id": "Smith_Machine_Squat"
+  "id": "Smith_Machine_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat alla Smith Machine",
+      "instructions": [
+        "Per iniziare, imposta prima il bilanciere all'altezza che corrisponde meglio alla tua statura. Una volta scelta l'altezza corretta e caricato il bilanciere, mettiti sotto di esso e posiziona la parte posteriore delle spalle (leggermente sotto il collo) sotto il bilanciere.",
+        "Afferra il bilanciere con entrambe le braccia ai lati (palmi rivolti in avanti), sbloccalo e sollevalo dal rack spingendo prima con le gambe e raddrizzando contemporaneamente il busto.",
+        "Posiziona le gambe con una stance media alla larghezza delle spalle con le dita dei piedi leggermente rivolte verso l'esterno. Mantieni la testa alta in ogni momento e mantieni anche la schiena dritta. Questa sarà la tua posizione di partenza. (Nota: ai fini di questa trattazione utilizzeremo la stance media che mira a uno sviluppo generale; tuttavia puoi scegliere una qualsiasi delle tre stance discusse nella sezione delle posizioni dei piedi).",
+        "Inizia ad abbassare lentamente il bilanciere piegando le ginocchia mantenendo una postura dritta con la testa alta. Continua a scendere finché l'angolo tra la coscia e i polpacci diventa leggermente inferiore a 90 gradi (che è il punto in cui le cosce sono sotto il parallelo rispetto al pavimento). Inspira mentre esegui questa parte del movimento. Suggerimento: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia dovrebbe formare una linea immaginaria retta con le dita dei piedi perpendicolare al fronte. Se le ginocchia superano quella linea immaginaria (se superano le dita dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
+        "Inizia a sollevare il bilanciere mentre espiri spingendo il pavimento con il tallone del piede e raddrizzando di nuovo le gambe per tornare alla posizione di partenza.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

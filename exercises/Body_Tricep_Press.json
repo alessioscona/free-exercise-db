@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Position a bar in a rack at chest height.",
     "Standing, take a shoulder width grip on the bar and step a yard or two back, feet together and arms extended so that you are leaning on the bar. This will be your starting position.",
@@ -22,5 +20,26 @@
     "Body_Tricep_Press/0.jpg",
     "Body_Tricep_Press/1.jpg"
   ],
-  "id": "Body_Tricep_Press"
+  "id": "Body_Tricep_Press",
+  "translations": {
+    "it": {
+      "name": "Estensione per tricipiti a corpo libero",
+      "instructions": [
+        "Posiziona un bilanciere su un rack all'altezza del petto.",
+        "In piedi, impugna il bilanciere alla larghezza delle spalle e fai uno o due passi indietro, piedi uniti e braccia estese, in modo da appoggiarti al bilanciere. Questa sarà la tua posizione di partenza.",
+        "Inizia flettendo i gomiti, abbassandoti verso il bilanciere.",
+        "Fai una pausa, poi inverti il movimento estendendo i gomiti.",
+        "Progredisci dal peso corporeo aggiungendo catene sulle spalle."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "gomito",
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

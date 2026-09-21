@@ -23,5 +23,24 @@
     "Neck_Press/0.jpg",
     "Neck_Press/1.jpg"
   ],
-  "id": "Neck_Press"
+  "id": "Neck_Press",
+  "translations": {
+    "it": {
+      "name": "Panca al collo",
+      "instructions": [
+        "Sdraiati supino su una panca piana. Usando una presa di media larghezza (una presa che crea un angolo di 90 gradi a metà del movimento tra gli avambracci e le braccia), solleva il bilanciere dal rack e tienilo dritto sopra il collo con le braccia bloccate. Questa sarà la tua posizione di partenza.",
+        "Mentre inspiri, scendi lentamente finché non senti il bilanciere sul collo.",
+        "Dopo una pausa di un secondo, riporta il bilanciere alla posizione di partenza mentre espiri e spingi il bilanciere usando i muscoli pettorali. Blocca le braccia e contrai i pettorali nella posizione contratta, mantieni per un secondo e poi inizia a scendere di nuovo lentamente. Suggerimento: dovresti impiegare almeno il doppio del tempo per scendere rispetto a salire).",
+        "Ripeti il movimento per il numero prescritto di ripetizioni.",
+        "Quando hai finito, riponi il bilanciere nel rack."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza"
+    ]
+  }
 }

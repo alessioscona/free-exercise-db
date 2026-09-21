@@ -22,5 +22,23 @@
     "Kneeling_Squat/0.jpg",
     "Kneeling_Squat/1.jpg"
   ],
-  "id": "Kneeling_Squat"
+  "id": "Kneeling_Squat",
+  "translations": {
+    "it": {
+      "name": "Squat in ginocchio",
+      "instructions": [
+        "Imposta il bilanciere all'altezza corretta in un power rack. Inginocchiati dietro il bilanciere; può essere utile stendere un tappetino per proteggere le ginocchia. Infilati sotto il bilanciere, appoggiandolo sulla parte posteriore delle spalle. Le scapole devono essere retratte e il bilanciere ben aderente alla schiena. Sblocca il peso.",
+        "Con lo sguardo rivolto in avanti, porta indietro i glutei finché non tocchi i polpacci.",
+        "Inverti il movimento, riportando il busto in posizione eretta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "anca",
+      "catena-cinetica"
+    ]
+  }
 }

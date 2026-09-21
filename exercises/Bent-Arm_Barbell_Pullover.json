@@ -25,5 +25,25 @@
     "Bent-Arm_Barbell_Pullover/0.jpg",
     "Bent-Arm_Barbell_Pullover/1.jpg"
   ],
-  "id": "Bent-Arm_Barbell_Pullover"
+  "id": "Bent-Arm_Barbell_Pullover",
+  "translations": {
+    "it": {
+      "name": "Pullover con Bilanciere a Braccia Piegate",
+      "instructions": [
+        "Sdraiati su una panca piana con un bilanciere impugnato a larghezza spalle.",
+        "Tieni il bilanciere dritto sopra il petto con le braccia piegate. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia nella posizione piegata, abbassa il peso lentamente con un movimento ad arco dietro la testa inspirando, finché non avverti un allungamento ai pettorali.",
+        "A quel punto, riporta il bilanciere alla posizione di partenza seguendo l'arco con cui hai abbassato il peso ed espira durante questo movimento.",
+        "Mantieni il peso nella posizione iniziale per un secondo e ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

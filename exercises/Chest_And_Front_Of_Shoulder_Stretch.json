@@ -20,5 +20,23 @@
     "Chest_And_Front_Of_Shoulder_Stretch/0.jpg",
     "Chest_And_Front_Of_Shoulder_Stretch/1.jpg"
   ],
-  "id": "Chest_And_Front_Of_Shoulder_Stretch"
+  "id": "Chest_And_Front_Of_Shoulder_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei pettorali e della parte anteriore della spalla",
+      "instructions": [
+        "Inizia in piedi con le gambe unite, tenendo un bodybar o un manico di scopa.",
+        "Afferra il bastone con una presa leggermente più ampia della larghezza delle spalle e tienilo davanti a te con i palmi rivolti verso il basso.",
+        "Solleva con cautela il bastone verso l'alto e dietro la testa."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "spalla",
+      "mobilita"
+    ]
+  }
 }

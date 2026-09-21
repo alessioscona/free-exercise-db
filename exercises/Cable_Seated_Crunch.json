@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Seat on a flat bench with your back facing a high pulley.",
     "Grasp the cable rope attachment with both hands (with the palms of the hands facing each other) and place your hands securely over both shoulders. Tip: Allow the weight to hyperextend the lower back slightly. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Cable_Seated_Crunch/0.jpg",
     "Cable_Seated_Crunch/1.jpg"
   ],
-  "id": "Cable_Seated_Crunch"
+  "id": "Cable_Seated_Crunch",
+  "translations": {
+    "it": {
+      "name": "Crunch seduto ai cavi",
+      "instructions": [
+        "Siediti su una panca piana con la schiena rivolta verso una carrucola alta.",
+        "Afferra l'accessorio a corda del cavo con entrambe le mani (con i palmi delle mani rivolti l'uno verso l'altro) e posiziona le mani saldamente sopra entrambe le spalle. Suggerimento: lascia che il peso iperestenda leggermente la parte bassa della schiena. Questa sarà la tua posizione di partenza.",
+        "Con i fianchi fermi, flette il busto in modo che i gomiti si muovano verso i fianchi. Espira mentre esegui questo passaggio.",
+        "Mentre inspiri, torna lentamente alla posizione iniziale.",
+        "Ripeti per il numero di ripetizioni raccomandato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "lombare",
+      "forza"
+    ]
+  }
 }

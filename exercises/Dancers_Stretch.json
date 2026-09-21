@@ -22,5 +22,25 @@
     "Dancers_Stretch/0.jpg",
     "Dancers_Stretch/1.jpg"
   ],
-  "id": "Dancers_Stretch"
+  "id": "Dancers_Stretch",
+  "translations": {
+    "it": {
+      "name": "Stretching del ballerino",
+      "instructions": [
+        "Siediti sul pavimento.",
+        "Incrocia la gamba destra sopra la sinistra, mantenendo il ginocchio flesso. La gamba sinistra è distesa e appoggiata al pavimento.",
+        "Appoggia il braccio sinistro sulla gamba destra e la mano destra sul pavimento.",
+        "Ruota il busto verso destra e mantieni per 10-20 secondi. Cambia lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "lombare",
+      "allungamento",
+      "mobilita"
+    ]
+  }
 }

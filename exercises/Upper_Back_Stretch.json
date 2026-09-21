@@ -18,5 +18,21 @@
     "Upper_Back_Stretch/0.jpg",
     "Upper_Back_Stretch/1.jpg"
   ],
-  "id": "Upper_Back_Stretch"
+  "id": "Upper_Back_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento della schiena alta",
+      "instructions": [
+        "Intreccia le dita con i pollici rivolti verso il basso, arrotonda le spalle mentre protendi le mani in avanti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "allungamento",
+      "schiena",
+      "postura"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "shoulders"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "In a standing position, hold a pair of dumbbells at your side.",
     "Keeping your elbows slightly bent, raise the weights directly in front of you to shoulder height, avoiding any swinging or cheating.",
@@ -22,5 +20,25 @@
     "Alternating_Deltoid_Raise/0.jpg",
     "Alternating_Deltoid_Raise/1.jpg"
   ],
-  "id": "Alternating_Deltoid_Raise"
+  "id": "Alternating_Deltoid_Raise",
+  "translations": {
+    "it": {
+      "name": "Alzate alternate per il deltoide",
+      "instructions": [
+        "In posizione eretta, tieni una coppia di manubri lungo i fianchi.",
+        "Mantenendo i gomiti leggermente piegati, solleva i pesi direttamente davanti a te fino all'altezza delle spalle, evitando oscillazioni o compensi.",
+        "Riporta i pesi lungo i fianchi.",
+        "Alla ripetizione successiva, solleva i pesi lateralmente, portandoli di lato fino a circa l'altezza delle spalle.",
+        "Riporta i pesi alla posizione di partenza e continua ad alternare in avanti e di lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "lats"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie on incline an bench facing away from a high pulley machine that has a straight bar attachment on it.",
     "Grasp the straight bar attachment overhead with a pronated (overhand; palms down) shoulder width grip and extend your arms in front of you. The bar should be around 2 inches away from your upper thighs. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Cable_Incline_Pushdown/0.jpg",
     "Cable_Incline_Pushdown/1.jpg"
   ],
-  "id": "Cable_Incline_Pushdown"
+  "id": "Cable_Incline_Pushdown",
+  "translations": {
+    "it": {
+      "name": "Pushdown inclinato ai cavi",
+      "instructions": [
+        "Sdraiati su una panca inclinata con il viso rivolto in direzione opposta a una macchina a carrucola alta dotata di attacco a barra dritta.",
+        "Afferra l'attacco a barra dritta sopra la testa con una presa prona (palme verso il basso) alla larghezza delle spalle ed estendi le braccia davanti a te. La barra deve trovarsi a circa 5 cm dalle cosce. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia ferme, solleva le braccia all'indietro con un movimento semicircolare finché la barra non è dritta sopra la testa. Inspira durante questa fase del movimento.",
+        "Torna lentamente alla posizione di partenza usando i dorsali e mantieni la contrazione una volta raggiunta la posizione di partenza. Espira durante l'esecuzione di questo movimento.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "dorsali",
+      "forza"
+    ]
+  }
 }

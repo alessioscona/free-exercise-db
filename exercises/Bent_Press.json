@@ -25,5 +25,24 @@
     "Bent_Press/0.jpg",
     "Bent_Press/1.jpg"
   ],
-  "id": "Bent_Press"
+  "id": "Bent_Press",
+  "translations": {
+    "it": {
+      "name": "Bent Press",
+      "instructions": [
+        "Porta un kettlebell alla spalla. Porta il kettlebell alle spalle estendendo gambe e anche mentre sollevi il kettlebell verso la spalla. Il polso deve ruotare durante il movimento. Questa sarà la tua posizione di partenza.",
+        "Inizia inclinandoti dal lato opposto al kettlebell, proseguendo finché riesci a toccare il terreno con la mano libera, mantenendo lo sguardo sul kettlebell. Mentre lo fai, spingi il peso verticalmente estendendo il gomito, mantenendo il braccio perpendicolare al terreno.",
+        "Riporta alla posizione eretta, con il kettlebell sopra la testa. Riporta il kettlebell alla spalla e ripeti per il numero di ripetizioni desiderato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "core",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

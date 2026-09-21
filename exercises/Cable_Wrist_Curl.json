@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "forearms"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start out by placing a flat bench in front of a low pulley cable that has a straight bar attachment.",
     "Use your arms to grab the cable bar with a narrow to shoulder width supinated grip (palms up) and bring them up so that your forearms are resting against the top of your thighs. Your wrists should be hanging just beyond your knees.",
@@ -23,5 +21,27 @@
     "Cable_Wrist_Curl/0.jpg",
     "Cable_Wrist_Curl/1.jpg"
   ],
-  "id": "Cable_Wrist_Curl"
+  "id": "Cable_Wrist_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl del polso ai cavi",
+      "instructions": [
+        "Inizia posizionando una panca piatta davanti a un cavo con puleggia bassa dotato di un'impugnatura a barra dritta.",
+        "Con le braccia afferra la barra del cavo con presa supina (palmi verso l'alto) da stretta alla larghezza delle spalle e portale in alto in modo che gli avambracci siano appoggiati sulla parte superiore delle cosce. I polsi devono pendere appena oltre le ginocchia.",
+        "Inizia flettendo il polso verso l'alto ed espirando. Mantieni la contrazione per un secondo.",
+        "Abbassa lentamente i polsi tornando alla posizione di partenza inspirando.",
+        "Gli avambracci devono rimanere fermi, poiché il polso è l'unico movimento necessario per eseguire questo esercizio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "polso",
+      "forza",
+      "concentrica",
+      "bassa-intensita"
+    ]
+  }
 }

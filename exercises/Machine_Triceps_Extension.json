@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "triceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Adjust the seat to the appropriate height and make your weight selection. Place your upper arms against the pads and grasp the handles. This will be your starting position.",
     "Perform the movement by extending the elbow, pulling your lower arm away from your upper arm.",
@@ -21,5 +19,24 @@
     "Machine_Triceps_Extension/0.jpg",
     "Machine_Triceps_Extension/1.jpg"
   ],
-  "id": "Machine_Triceps_Extension"
+  "id": "Machine_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione tricipiti alla macchina",
+      "instructions": [
+        "Regola il sedile all'altezza appropriata e seleziona il carico. Appoggia la parte superiore delle braccia contro i cuscinetti e afferra le maniglie. Questa sarà la tua posizione di partenza.",
+        "Esegui il movimento estendendo il gomito e allontanando l'avambraccio dalla parte superiore del braccio.",
+        "Fai una pausa al completamento del movimento, poi riporta lentamente il peso alla posizione di partenza.",
+        "Evita di riportare il peso fino ai fermi prima di aver completato la serie, per mantenere la tensione sui muscoli coinvolti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

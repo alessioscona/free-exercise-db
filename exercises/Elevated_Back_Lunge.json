@@ -22,5 +22,25 @@
     "Elevated_Back_Lunge/0.jpg",
     "Elevated_Back_Lunge/1.jpg"
   ],
-  "id": "Elevated_Back_Lunge"
+  "id": "Elevated_Back_Lunge",
+  "translations": {
+    "it": {
+      "name": "Affondo indietro su rialzo",
+      "instructions": [
+        "Posiziona un bilanciere su un rack all'altezza delle spalle caricato con un peso adeguato. Metti una piattaforma rialzata bassa dietro di te.",
+        "Appoggia il bilanciere sulla parte alta della schiena, mantenendo la schiena inarcata e stabile. Sali sulla piattaforma rialzata con entrambi i piedi. Questa sarà la tua posizione di partenza.",
+        "Inizia facendo un passo indietro con una gamba. Scendi flettendo le anche e le ginocchia finché il ginocchio tocca il pavimento.",
+        "Fai una pausa ed estendi attraverso anche e ginocchia per risalire, tornando completamente alla posizione di partenza prima di alternare."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

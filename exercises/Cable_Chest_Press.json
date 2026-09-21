@@ -22,5 +22,24 @@
     "Cable_Chest_Press/0.jpg",
     "Cable_Chest_Press/1.jpg"
   ],
-  "id": "Cable_Chest_Press"
+  "id": "Cable_Chest_Press",
+  "translations": {
+    "it": {
+      "name": "Distensioni ai cavi per i pettorali",
+      "instructions": [
+        "Regola il peso su un valore adeguato e siediti afferrando le maniglie. Le braccia devono essere a circa 45 gradi rispetto al busto, con testa e petto in alto. I gomiti devono essere piegati a circa 90 gradi. Questa sarà la posizione di partenza.",
+        "Inizia estendendo il gomito, spingendo le maniglie una verso l'altra davanti a te. Mantieni le scapole addotte durante l'esecuzione del movimento.",
+        "Dopo una pausa a completa estensione, torna alla posizione di partenza mantenendo la tensione sui cavi.",
+        "Puoi eseguire questo movimento anche con la schiena staccata dallo schienale, in inclinazione o declinazione, oppure alternando le mani."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "carico-progressivo"
+    ]
+  }
 }

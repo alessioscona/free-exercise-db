@@ -1,5 +1,4 @@
 {
-  "id": "Kettlebell_Halo_With_Overhead_Extension",
   "name": "Kettlebell Halo with Overhead Extension",
   "force": "push",
   "level": "intermediate",
@@ -23,5 +22,28 @@
     "Alternate the direction of the circle on each repetition. Keep your head, hips and lower back still throughout; if your lower back arches or you cannot reach the overhead position without leaning back, use a lighter weight or perform the halo and the extension as separate exercises."
   ],
   "category": "strength",
-  "images": []
+  "images": [],
+  "id": "Kettlebell_Halo_With_Overhead_Extension",
+  "translations": {
+    "it": {
+      "name": "Kettlebell Halo con estensione sopra la testa",
+      "instructions": [
+        "Stai in piedi ben eretto con i piedi alla larghezza dei fianchi. Tieni un kettlebell capovolto per le corna, con la campana sopra le mani e vicina al petto. Attiva gli addominali e contrai i glutei in modo che la gabbia toracica resti abbassata. Questa è la posizione di partenza.",
+        "Mantenendo i gomiti vicini alla testa, sposta il kettlebell oltre un orecchio e attorno finché non si trova dietro la testa. Fermati qui.",
+        "Da questa posizione, estendi i gomiti per spingere il kettlebell in alto e sopra la testa finché le braccia non sono distese, mantenendo la parte superiore delle braccia lungo la testa.",
+        "Piega i gomiti per abbassare il kettlebell fino alla posizione di pausa dietro la testa, in modo controllato.",
+        "Continua il cerchio oltre l'orecchio opposto e torna giù alla posizione di partenza davanti al petto per completare una ripetizione.",
+        "Alterna la direzione del cerchio a ogni ripetizione. Mantieni testa, fianchi e lombari fermi per tutta l'esecuzione; se i lombari si inarcano o non riesci a raggiungere la posizione sopra la testa senza inclinarti indietro, usa un peso più leggero oppure esegui l'halo e l'estensione come esercizi separati."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "spalla",
+      "mobilita",
+      "controllo-motorio",
+      "core"
+    ]
+  }
 }

@@ -22,5 +22,25 @@
     "Handstand_Push-Ups/0.jpg",
     "Handstand_Push-Ups/1.jpg"
   ],
-  "id": "Handstand_Push-Ups"
+  "id": "Handstand_Push-Ups",
+  "translations": {
+    "it": {
+      "name": "Piegamenti in verticale",
+      "instructions": [
+        "Con la schiena rivolta al muro, piegati in vita e appoggia entrambe le mani a terra alla larghezza delle spalle.",
+        "Spingiti con un calcio contro il muro con le braccia distese. Il corpo deve essere capovolto con braccia e gambe completamente estese. Mantieni tutto il corpo il più dritto possibile. Consiglio: se lo fai per la prima volta, fatti aiutare da uno spotter. Inoltre, assicurati di tenere la testa rivolta verso il muro, invece di guardare in basso.",
+        "Abbassati lentamente verso il suolo mentre inspiri finché la testa non tocca quasi il pavimento. Consiglio: è della massima importanza che tu scenda lentamente per evitare lesioni alla testa.",
+        "Spingiti di nuovo verso l'alto lentamente mentre espiri finché i gomiti non sono quasi bloccati.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

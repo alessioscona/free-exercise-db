@@ -22,5 +22,25 @@
     "Kneeling_Single-Arm_High_Pulley_Row/0.jpg",
     "Kneeling_Single-Arm_High_Pulley_Row/1.jpg"
   ],
-  "id": "Kneeling_Single-Arm_High_Pulley_Row"
+  "id": "Kneeling_Single-Arm_High_Pulley_Row",
+  "translations": {
+    "it": {
+      "name": "Rematore a un braccio al cavo alto in ginocchio",
+      "instructions": [
+        "Fissa una maniglia singola a un cavo alto e seleziona il carico.",
+        "Inginocchiati davanti alla torre del cavo, afferrando il cavo con una mano e il braccio esteso. Questa sarà la tua posizione di partenza.",
+        "Partendo con il palmo rivolto in avanti, tira il peso verso il busto flettendo il gomito e retraendo la scapola. Durante il movimento, ruota il polso in modo che al termine il palmo sia rivolto verso di te.",
+        "Dopo una breve pausa, riporta alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "schiena",
+      "stabilizzazione",
+      "controllo-motorio",
+      "forza"
+    ]
+  }
 }

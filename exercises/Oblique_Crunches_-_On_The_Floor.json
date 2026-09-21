@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Start out by lying on your right side with your legs lying on top of each other. Make sure your knees are bent a little bit.",
     "Place your left hand behind your head.",
@@ -22,5 +20,24 @@
     "Oblique_Crunches_-_On_The_Floor/0.jpg",
     "Oblique_Crunches_-_On_The_Floor/1.jpg"
   ],
-  "id": "Oblique_Crunches_-_On_The_Floor"
+  "id": "Oblique_Crunches_-_On_The_Floor",
+  "translations": {
+    "it": {
+      "name": "Crunch obliqui - a terra",
+      "instructions": [
+        "Inizia sdraiandoti sul fianco destro con le gambe una sopra l'altra. Assicurati che le ginocchia siano leggermente piegate.",
+        "Posiziona la mano sinistra dietro la testa.",
+        "Una volta in questa posizione di partenza, inizia muovendo il gomito sinistro verso l'alto come faresti per un normale crunch, tranne che questa volta l'enfasi principale è sugli obliqui.",
+        "Esegui il crunch il più in alto possibile, mantieni la contrazione per un secondo e poi scendi lentamente di nuovo nella posizione di partenza.",
+        "Ricorda di inspirare durante la parte eccentrica (di abbassamento) dell'esercizio e di espirare durante la parte concentrica (di sollevamento) dell'esercizio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "controllo-motorio"
+    ]
+  }
 }

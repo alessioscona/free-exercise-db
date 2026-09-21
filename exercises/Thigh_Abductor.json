@@ -21,5 +21,24 @@
     "Thigh_Abductor/0.jpg",
     "Thigh_Abductor/1.jpg"
   ],
-  "id": "Thigh_Abductor"
+  "id": "Thigh_Abductor",
+  "translations": {
+    "it": {
+      "name": "Abduzione dell'anca alla macchina",
+      "instructions": [
+        "Per iniziare, siediti sulla macchina per abduttori e seleziona un peso con cui ti senti a tuo agio. Quando le gambe sono posizionate correttamente, afferra le maniglie su ciascun lato. Tutto il busto (dalla vita in su) deve rimanere fermo. Questa è la posizione di partenza.",
+        "Spingi lentamente contro la macchina con le gambe per allontanarle l'una dall'altra, espirando.",
+        "Percepisci la contrazione per un secondo e inizia a riportare le gambe alla posizione di partenza, inspirando. Nota: ricorda di mantenere fermo il busto per prevenire eventuali infortuni.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "anca",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

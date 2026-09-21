@@ -23,5 +23,25 @@
     "Medicine_Ball_Chest_Pass/0.jpg",
     "Medicine_Ball_Chest_Pass/1.jpg"
   ],
-  "id": "Medicine_Ball_Chest_Pass"
+  "id": "Medicine_Ball_Chest_Pass",
+  "translations": {
+    "it": {
+      "name": "Passaggio al petto con palla medica",
+      "instructions": [
+        "Per questo esercizio avrai bisogno di un partner. In mancanza, il movimento può essere eseguito contro un muro.",
+        "Inizia rivolto verso il tuo partner tenendo la palla medica al busto con entrambe le mani.",
+        "Tira la palla al petto e inverti il movimento estendendo i gomiti. Per applicazioni sportive, puoi fare un passo mentre lanci.",
+        "Il tuo partner deve afferrare la palla e rilanciartela.",
+        "Ricevi il lancio con entrambe le mani all'altezza del petto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "catena-cinetica",
+      "forza"
+    ]
+  }
 }

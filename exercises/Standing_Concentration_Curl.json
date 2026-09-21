@@ -21,5 +21,24 @@
     "Standing_Concentration_Curl/0.jpg",
     "Standing_Concentration_Curl/1.jpg"
   ],
-  "id": "Standing_Concentration_Curl"
+  "id": "Standing_Concentration_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl di concentrazione in piedi",
+      "instructions": [
+        "Prendi un manubrio con la mano di lavoro e inclinati in avanti. Lascia che il braccio di lavoro penda perpendicolare al terreno con il gomito rivolto verso l'esterno. Questa sarà la posizione di partenza.",
+        "Fletti il gomito per sollevare il peso, mantenendo il braccio superiore fermo. Al culmine della ripetizione, contrai i bicipiti e fai una pausa.",
+        "Abbassa il manubrio tornando alla posizione di partenza.",
+        "Ripeti il movimento per il numero di ripetizioni prescritto."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

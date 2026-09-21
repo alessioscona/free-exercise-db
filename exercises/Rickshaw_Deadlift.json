@@ -24,5 +24,24 @@
     "Rickshaw_Deadlift/0.jpg",
     "Rickshaw_Deadlift/1.jpg"
   ],
-  "id": "Rickshaw_Deadlift"
+  "id": "Rickshaw_Deadlift",
+  "translations": {
+    "it": {
+      "name": "Stacco da terra rickshaw",
+      "instructions": [
+        "Carica il telaio con il peso desiderato. Posizionati al centro tra le maniglie. I piedi devono essere circa alla larghezza dei fianchi. Piega le anche per afferrare le maniglie, permettendo alle scapole di protrarsi.",
+        "Con i piedi e la presa impostati, fai un grande respiro e poi abbassa i fianchi e fletti le ginocchia. Guarda in avanti con la testa, mantieni il petto sollevato e la schiena inarcata, e inizia a spingere attraverso i talloni per sollevare il peso. Mentre il peso sale, avvicina le scapole tra loro mentre spingi i fianchi in avanti.",
+        "Abbassa il peso piegando le anche e guidandolo verso il terreno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "anca",
+      "ginocchio",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

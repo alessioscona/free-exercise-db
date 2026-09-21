@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "biceps"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Hold a dumbbell in each hand and lie back on an incline bench.",
     "The dumbbells should be at arm's length hanging at your sides and your palms should be facing out. This will be your starting position.",
@@ -22,5 +20,25 @@
     "Incline_Inner_Biceps_Curl/0.jpg",
     "Incline_Inner_Biceps_Curl/1.jpg"
   ],
-  "id": "Incline_Inner_Biceps_Curl"
+  "id": "Incline_Inner_Biceps_Curl",
+  "translations": {
+    "it": {
+      "name": "Curl per bicipiti interni su panca inclinata",
+      "instructions": [
+        "Tieni un manubrio in ciascuna mano e sdraiati supino su una panca inclinata.",
+        "I manubri devono trovarsi a braccia distese, penzolanti lungo i fianchi, con i palmi rivolti verso l'esterno. Questa sarà la tua posizione di partenza.",
+        "Ora, mentre espiri, flette il peso verso l'esterno e verso l'alto mantenendo gli avambracci allineati ai deltoidi laterali. Continua il curl finché i manubri non raggiungono l'altezza delle spalle e i lati dei deltoidi. Suggerimento: la fine del movimento deve somigliare a una doppia posa dei bicipiti.",
+        "Dopo una contrazione di un secondo in cima al movimento, inizia a inspirare e abbassa lentamente i pesi riportandoli alla posizione di partenza lungo lo stesso percorso usato per sollevarli.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

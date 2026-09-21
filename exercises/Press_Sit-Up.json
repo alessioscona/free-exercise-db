@@ -23,5 +23,24 @@
     "Press_Sit-Up/0.jpg",
     "Press_Sit-Up/1.jpg"
   ],
-  "id": "Press_Sit-Up"
+  "id": "Press_Sit-Up",
+  "translations": {
+    "it": {
+      "name": "Sit-up con spinta",
+      "instructions": [
+        "Per iniziare, sdraiati su una panca con un bilanciere appoggiato sul petto. Posiziona le gambe in modo che siano salde sull'estensione della panca addominale. Questa è la posizione di partenza.",
+        "Mentre inspiri, contrai addominali e glutei. Contemporaneamente fletti il busto come fai quando esegui un sit-up e spingi il bilanciere in posizione sopra la testa mentre espiri. Suggerimento: usa le braccia per spingere il bilanciere in fuori mentre esegui questo esercizio, continuando a concentrarti sui muscoli addominali.",
+        "Abbassa la parte superiore del corpo tornando alla posizione di partenza mentre riporti il bilanciere verso il busto. Ricorda di inspirare mentre abbassi il corpo.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "core",
+      "forza",
+      "lombare"
+    ]
+  }
 }

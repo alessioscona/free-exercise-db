@@ -21,5 +21,19 @@
     "Chain_Press/0.jpg",
     "Chain_Press/1.jpg"
   ],
-  "id": "Chain_Press"
+  "id": "Chain_Press",
+  "translations": {
+    "it": {
+      "name": "Distensione con catene",
+      "instructions": [
+        "Inizia collegando le catene agli attacchi delle maniglie dei cavi. Posizionati sulla panca piana nella stessa posizione della distensione con manubri. I polsi devono essere pronati e le braccia perpendicolari al pavimento. Questa sarà la tua posizione di partenza.",
+        "Abbassa le catene flettendo i gomiti, scaricando parte della catena sul pavimento.",
+        "Continua finché il gomito non forma un angolo di 90 gradi, poi inverti il movimento estendendo il gomito fino al blocco completo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": []
+  }
 }

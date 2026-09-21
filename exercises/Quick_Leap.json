@@ -22,5 +22,24 @@
     "Quick_Leap/0.jpg",
     "Quick_Leap/1.jpg"
   ],
-  "id": "Quick_Leap"
+  "id": "Quick_Leap",
+  "translations": {
+    "it": {
+      "name": "Salto rapido",
+      "instructions": [
+        "Per questo esercizio ti serve un box.",
+        "Inizia rivolto verso il box, in piedi a 30-60 cm dal suo bordo.",
+        "Utilizzando le anche, salta sul box atterrando su entrambe le gambe. Assicurati di atterrare con le gambe piegate e i piedi piatti.",
+        "Immediatamente dopo l'atterraggio, estendi completamente tutto il corpo e slancia le braccia sopra la testa per esplodere dal box. Usa le gambe per assorbire l'impatto dell'atterraggio."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "equilibrio"
+    ]
+  }
 }

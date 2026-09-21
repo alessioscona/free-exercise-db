@@ -25,5 +25,23 @@
     "Alternating_Hang_Clean/0.jpg",
     "Alternating_Hang_Clean/1.jpg"
   ],
-  "id": "Alternating_Hang_Clean"
+  "id": "Alternating_Hang_Clean",
+  "translations": {
+    "it": {
+      "name": "Girata Alternata da Sospensione",
+      "instructions": [
+        "Posiziona due kettlebell tra i piedi. Per assumere la posizione di partenza, spingi indietro il bacino e guarda dritto davanti a te.",
+        "Esegui la girata di un kettlebell alla spalla e mantieni l'altro kettlebell in posizione di sospensione. Esegui la girata del kettlebell alla spalla estendendo gambe e anche mentre tiri il kettlebell verso le spalle. Ruota il polso durante il movimento.",
+        "Abbassa il kettlebell portato in girata alla posizione di sospensione ed esegui la girata con il kettlebell opposto. Ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "catena-cinetica",
+      "forza",
+      "anca"
+    ]
+  }
 }

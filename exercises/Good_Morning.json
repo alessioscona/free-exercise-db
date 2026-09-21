@@ -22,5 +22,24 @@
     "Good_Morning/0.jpg",
     "Good_Morning/1.jpg"
   ],
-  "id": "Good_Morning"
+  "id": "Good_Morning",
+  "translations": {
+    "it": {
+      "name": "Good Morning",
+      "instructions": [
+        "Inizia con un bilanciere sul rack all'altezza delle spalle. Appoggia il bilanciere sulla parte posteriore delle spalle come in uno squat pesante, non sopra le spalle. Mantieni la schiena in tensione, le scapole unite e le ginocchia leggermente piegate. Fai un passo indietro dal rack.",
+        "Inizia piegandoti dalle anche, spostandole indietro mentre ti chini fino a quasi parallelo. Mantieni la schiena inarcata e la colonna cervicale in corretto allineamento.",
+        "Inverti il movimento estendendo le anche con glutei e femorali. Continua finché non sei tornato alla posizione di partenza."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "schiena",
+      "lombare",
+      "eccentrica",
+      "forza"
+    ]
+  }
 }

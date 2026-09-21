@@ -23,5 +23,26 @@
     "Hyperextensions_With_No_Hyperextension_Bench/0.jpg",
     "Hyperextensions_With_No_Hyperextension_Bench/1.jpg"
   ],
-  "id": "Hyperextensions_With_No_Hyperextension_Bench"
+  "id": "Hyperextensions_With_No_Hyperextension_Bench",
+  "translations": {
+    "it": {
+      "name": "Iperestensioni senza panca per iperestensioni",
+      "instructions": [
+        "Con qualcuno che ti tiene ferme le gambe, scivola fino al bordo di una panca piatta finché i fianchi non sporgono oltre l'estremità della panca. Suggerimento: tutto il busto deve pendere verso il pavimento. Inoltre, sarai nella stessa posizione come se fossi su una panca per iperestensioni, ma il range di movimento sarà più breve a causa dell'altezza della panca piatta rispetto a quella della panca per iperestensioni.",
+        "Con il corpo dritto, incrocia le braccia davanti a te (mia preferenza) o dietro la testa. Questa sarà la tua posizione di partenza. Suggerimento: puoi anche tenere un disco per resistenza aggiuntiva davanti a te sotto le braccia incrociate.",
+        "Inizia a piegarti in avanti lentamente dalla vita il più possibile mantenendo la schiena dritta. Inspira mentre esegui questo movimento. Continua a muoverti in avanti finché non tocchi quasi il pavimento o finché non senti un buon allungamento sui femorali (qualunque cosa arrivi prima). Suggerimento: non curvare mai la schiena durante l'esecuzione di questo esercizio.",
+        "Solleva lentamente il busto tornando alla posizione di partenza mentre espiri. Suggerimento: evita la tentazione di inarcare la schiena oltre la linea retta. Inoltre, non oscillare il busto in nessun momento per proteggere la schiena da infortuni.",
+        "Ripeti per il numero raccomandato di ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "lombare",
+      "schiena",
+      "forza",
+      "stabilizzazione"
+    ]
+  }
 }

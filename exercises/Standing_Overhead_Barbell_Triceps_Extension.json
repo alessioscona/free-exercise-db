@@ -22,5 +22,24 @@
     "Standing_Overhead_Barbell_Triceps_Extension/0.jpg",
     "Standing_Overhead_Barbell_Triceps_Extension/1.jpg"
   ],
-  "id": "Standing_Overhead_Barbell_Triceps_Extension"
+  "id": "Standing_Overhead_Barbell_Triceps_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione dei tricipiti con bilanciere sopra la testa in piedi",
+      "instructions": [
+        "Per iniziare, mettiti in piedi tenendo un bilanciere o un bilanciere EZ con presa prona (palmi rivolti in avanti) e le mani più vicine della larghezza delle spalle. I piedi devono essere alla larghezza delle spalle.",
+        "Ora solleva il bilanciere sopra la testa fino a estendere completamente le braccia. Mantieni i gomiti in dentro. Questa sarà la tua posizione di partenza.",
+        "Mantenendo le braccia vicine alla testa e i gomiti in dentro, perpendicolari al pavimento, abbassa il carico con un movimento semicircolare dietro la testa fino a quando gli avambracci toccano i bicipiti. Suggerimento: le braccia devono rimanere fisse e solo gli avambracci devono muoversi. Inspira durante questo passaggio.",
+        "Riporta alla posizione di partenza usando i tricipiti per sollevare il bilanciere. Espira durante questo passaggio.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "gomito",
+      "forza"
+    ]
+  }
 }

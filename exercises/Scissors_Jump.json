@@ -22,5 +22,25 @@
     "Scissors_Jump/0.jpg",
     "Scissors_Jump/1.jpg"
   ],
-  "id": "Scissors_Jump"
+  "id": "Scissors_Jump",
+  "translations": {
+    "it": {
+      "name": "Salto a forbice",
+      "instructions": [
+        "Assumi una posizione di affondo con un piede avanti e il ginocchio piegato, e il ginocchio posteriore quasi a contatto con il terreno.",
+        "Assicurati che il ginocchio anteriore sia sopra la linea mediana del piede. Estendendo entrambe le gambe, salta il più in alto possibile, oscillando le braccia per ottenere slancio.",
+        "Mentre salti il più in alto che puoi, scambia la posizione delle gambe, portando la gamba anteriore dietro e quella posteriore avanti.",
+        "Quando atterri, assorbi l'impatto attraverso le gambe assumendo la posizione di affondo, e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "ginocchio",
+      "anca",
+      "forza",
+      "catena-cinetica"
+    ]
+  }
 }

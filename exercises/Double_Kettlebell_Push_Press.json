@@ -22,5 +22,23 @@
     "Double_Kettlebell_Push_Press/0.jpg",
     "Double_Kettlebell_Push_Press/1.jpg"
   ],
-  "id": "Double_Kettlebell_Push_Press"
+  "id": "Double_Kettlebell_Push_Press",
+  "translations": {
+    "it": {
+      "name": "Push Press con due kettlebell",
+      "instructions": [
+        "Porta due kettlebell alle spalle con un clean.",
+        "Accovacciati di qualche centimetro e inverti rapidamente il movimento. Usa lo slancio delle gambe per spingere le kettlebell sopra la testa.",
+        "Una volta che le kettlebell sono bloccate sopra la testa, abbassale alle spalle e ripeti."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "spalla",
+      "forza",
+      "concentrica"
+    ]
+  }
 }

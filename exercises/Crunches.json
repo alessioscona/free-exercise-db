@@ -7,9 +7,7 @@
   "primaryMuscles": [
     "abdominals"
   ],
-  "secondaryMuscles": [
-
-  ],
+  "secondaryMuscles": [],
   "instructions": [
     "Lie flat on your back with your feet flat on the ground, or resting on a bench with your knees bent at a 90 degree angle. If you are resting your feet on a bench, place them three to four inches apart and point your toes inward so they touch.",
     "Now place your hands lightly on either side of your head keeping your elbows in. Tip: Don't lock your fingers behind your head.",
@@ -23,5 +21,26 @@
     "Crunches/0.jpg",
     "Crunches/1.jpg"
   ],
-  "id": "Crunches"
+  "id": "Crunches",
+  "translations": {
+    "it": {
+      "name": "Crunch",
+      "instructions": [
+        "Sdraiati supino con i piedi appoggiati al pavimento, oppure su una panca con le ginocchia flesse a 90 gradi. Se appoggi i piedi su una panca, posizionali a una distanza di 8-10 cm e ruota le punte verso l'interno in modo che si tocchino.",
+        "Ora appoggia le mani leggermente ai lati della testa mantenendo i gomiti vicini al busto. Consiglio: non intrecciare le dita dietro la testa.",
+        "Mentre premi la zona lombare verso il pavimento per isolare meglio gli addominali, inizia a sollevare le spalle da terra.",
+        "Continua a premere verso il basso con la zona lombare il più possibile mentre contrai gli addominali ed espiri. Le spalle devono sollevarsi da terra solo di circa 10 cm e la zona lombare deve rimanere a contatto con il pavimento. Al culmine del movimento contrai con forza gli addominali e mantieni la contrazione per un secondo. Consiglio: concentrati su un movimento lento e controllato - non barare usando lo slancio.",
+        "Dopo la contrazione di un secondo, inizia a scendere lentamente verso la posizione di partenza mentre inspiri.",
+        "Ripeti per il numero di ripetizioni consigliato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "tags": [
+      "core",
+      "forza",
+      "controllo-motorio"
+    ]
+  }
 }

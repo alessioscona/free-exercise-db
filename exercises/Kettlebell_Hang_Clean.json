@@ -24,5 +24,23 @@
     "Kettlebell_Hang_Clean/0.jpg",
     "Kettlebell_Hang_Clean/1.jpg"
   ],
-  "id": "Kettlebell_Hang_Clean"
+  "id": "Kettlebell_Hang_Clean",
+  "translations": {
+    "it": {
+      "name": "Girata da sospensione con kettlebell",
+      "instructions": [
+        "Posiziona il kettlebell tra i piedi. Per assumere la posizione di partenza, spingi il bacino indietro e guarda dritto davanti a te.",
+        "Porta il kettlebell alla spalla. Porta il kettlebell alle spalle estendendo gambe e anche mentre sollevi il kettlebell verso la spalla. Il polso deve ruotare durante il movimento.",
+        "Abbassa il kettlebell in posizione di sospensione tra le gambe mantenendo i femorali in tensione. Mantieni sempre la testa alta."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": false,
+    "tags": [
+      "forza",
+      "catena-cinetica",
+      "anca"
+    ]
+  }
 }
