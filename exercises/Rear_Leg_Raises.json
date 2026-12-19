@@ -20,20 +20,30 @@
   "id": "Rear_Leg_Raises",
   "translations": {
     "it": {
-      "name": "Sollevamenti della gamba indietro",
+      "name": "Estensione dell'anca in quadrupedia con gamba tesa",
+      "description": "Rinforzo di gluteo e femorali in quadrupedia distendendo la gamba indietro; versione più impegnativa dell'estensione a ginocchio flesso.",
       "instructions": [
-        "Mettiti a quattro zampe su un tappetino da esercizio. La testa deve guardare in avanti e la piega delle ginocchia deve creare un angolo di 90 gradi tra femorali e polpacci. Questa sarà la tua posizione di partenza.",
-        "Estendi una gamba verso l'alto e dietro di te. Sia il ginocchio che l'anca devono estendersi. Ripeti per 5-10 ripetizioni, poi cambia lato."
+        "Mettiti in quadrupedia su un tappetino con lo sguardo verso il pavimento e le ginocchia piegate a 90°. Questa è la posizione di partenza.",
+        "Distendi una gamba indietro fino all'altezza del bacino, estendendo anca e ginocchio, senza inarcare la schiena. Esegui 10-12 ripetizioni, poi cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "lombare"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "quadrupedia",
     "tags": [
       "anca",
-      "core",
-      "controllo-motorio",
-      "stabilizzazione"
+      "lombare",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

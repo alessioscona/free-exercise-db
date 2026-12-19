@@ -23,21 +23,31 @@
   "id": "Standing_Pelvic_Tilt",
   "translations": {
     "it": {
-      "name": "Inclinazione pelvica in piedi",
+      "name": "Antiversione e retroversione del bacino in piedi",
+      "description": "Consapevolezza e controllo dei movimenti del bacino in stazione eretta; utile nell'educazione posturale e nella lombalgia.",
       "instructions": [
-        "Inizia con i piedi alla larghezza dei fianchi.",
-        "Piega leggermente le ginocchia per mantenerle morbide ed elastiche.",
-        "Puoi muovere il bacino avanti e indietro alcune volte prima di mantenere il coccige in avanti in questo allungamento."
+        "In piedi con i piedi alla larghezza delle anche.",
+        "Piega leggermente le ginocchia mantenendole morbide.",
+        "Muovi il bacino avanti e indietro alcune volte (antiversione e retroversione), poi mantieni il coccige portato in avanti per 5-10 secondi. Ripeti 10 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "core"
+    ],
+    "goals": [
+      "controllo-motorio",
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "lombare",
-      "mobilita",
+      "core",
       "controllo-motorio",
-      "bassa-intensita"
+      "mobilita"
     ]
   }
 }

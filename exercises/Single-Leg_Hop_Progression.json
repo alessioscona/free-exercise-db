@@ -1,7 +1,7 @@
 {
   "name": "Single-Leg Hop Progression",
   "force": "push",
-  "level": "beginner",
+  "level": "expert",
   "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
@@ -27,22 +27,35 @@
   "id": "Single-Leg_Hop_Progression",
   "translations": {
     "it": {
-      "name": "Progressione di saltelli su una gamba",
+      "name": "Balzi monopodalici in avanti",
+      "description": "Esercizio pliometrico monopodalico per il ritorno allo sport (es. dopo ricostruzione del legamento crociato anteriore); allena forza reattiva e controllo dell'atterraggio.",
       "instructions": [
-        "Disponi una fila di coni davanti a te. Assumi una posizione eretta rilassata, in equilibrio su una gamba. Solleva il ginocchio della gamba opposta. Questa sarà la tua posizione di partenza.",
-        "Salta in avanti, saltando e atterrando con la stessa gamba oltre il cono.",
-        "Usa un salto con contromovimento per saltare da un cono all'altro.",
-        "Alla fine, girati e torna indietro sull'altra gamba."
+        "Disponi alcuni coni o segni a terra in linea davanti a te. Stai in equilibrio su una gamba con il ginocchio opposto sollevato. Questa è la posizione di partenza.",
+        "Salta in avanti oltre il cono e atterra sulla stessa gamba, ammortizzando con anca e ginocchio flessi e ginocchio allineato al piede.",
+        "Concatena i balzi da un cono all'altro mantenendo il controllo dell'atterraggio.",
+        "Alla fine torna indietro con l'altra gamba. Da eseguire solo su indicazione del fisioterapista, dopo aver superato i criteri di forza e controllo."
       ]
     }
   },
   "physiotherapy": {
-    "suitable": false,
+    "suitable": true,
+    "regions": [
+      "ginocchio",
+      "caviglia-piede",
+      "anca"
+    ],
+    "goals": [
+      "pliometria",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
+      "caviglia-piede",
+      "anca",
+      "pliometria",
       "equilibrio",
-      "propriocezione",
-      "catena-cinetica"
+      "ritorno-sport"
     ]
   }
 }

@@ -25,21 +25,29 @@
   "id": "Windmills",
   "translations": {
     "it": {
-      "name": "Mulini a vento",
+      "name": "Rotazioni lombari da supino con gamba tesa (tergicristallo)",
+      "description": "Mobilizzazione dinamica del rachide lombare in rotazione e allungamento della catena laterale dell'anca.",
       "instructions": [
-        "Sdraiati sulla schiena con le braccia estese ai lati e le gambe dritte. Questa sarà la tua posizione di partenza.",
-        "Solleva una gamba e incrociala rapidamente sopra il corpo, cercando di toccare il terreno vicino alla mano opposta.",
-        "Riporta alla posizione di partenza e ripeti con la gamba opposta. Continua ad alternare per 10-20 ripetizioni."
+        "Sdraiati supino con le braccia aperte lateralmente e le gambe distese.",
+        "Solleva una gamba e incrociala sopra il corpo in modo controllato, cercando di avvicinare il piede alla mano opposta; le spalle restano a terra.",
+        "Torna alla posizione di partenza e ripeti con l'altra gamba. Alterna per 10-20 ripetizioni senza slanci."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "anca"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "supino",
     "tags": [
       "lombare",
       "anca",
-      "mobilita",
-      "allungamento"
+      "mobilita"
     ]
   }
 }

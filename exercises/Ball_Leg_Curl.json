@@ -1,7 +1,7 @@
 {
   "name": "Ball Leg Curl",
   "force": "pull",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "isolation",
   "equipment": "exercise ball",
   "primaryMuscles": [
@@ -26,23 +26,35 @@
   "id": "Ball_Leg_Curl",
   "translations": {
     "it": {
-      "name": "Curl femorale con fitball",
+      "name": "Ponte con flessione delle ginocchia sulla fitball",
+      "description": "Rinforzo dei muscoli ischiocrurali e dei glutei con i piedi sulla fitball; esercizio intermedio di prevenzione degli infortuni ai femorali.",
       "instructions": [
-        "Inizia a terra sdraiato sulla schiena con i piedi appoggiati sopra la fitball.",
-        "Posiziona la fitball in modo che, quando le gambe sono estese, le caviglie siano sopra la fitball. Questa sarà la tua posizione di partenza.",
-        "Solleva le anche da terra, mantenendo il peso sulle scapole e sui piedi.",
-        "Fletti le ginocchia, tirando la fitball il più vicino possibile a te e contraendo i femorali.",
-        "Dopo una breve pausa, riporta alla posizione di partenza."
+        "Sdraiati supino con le gambe distese e i talloni appoggiati sulla fitball.",
+        "Posiziona la palla in modo che, a gambe tese, le caviglie siano sopra la palla. Questa è la posizione di partenza.",
+        "Solleva il bacino da terra mantenendo il peso su scapole e piedi.",
+        "Fletti le ginocchia avvicinando la palla ai glutei, mantenendo il bacino sollevato.",
+        "Dopo una breve pausa distendi lentamente le gambe. Esegui 2-3 serie da 8-12 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca",
+      "core"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "supino",
     "tags": [
       "ginocchio",
+      "anca",
       "core",
-      "stabilizzazione",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

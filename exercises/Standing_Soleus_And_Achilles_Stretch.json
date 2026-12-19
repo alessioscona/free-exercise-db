@@ -20,19 +20,26 @@
   "id": "Standing_Soleus_And_Achilles_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento di soleo e Achille in piedi",
+      "name": "Allungamento del soleo e del tendine d'Achille in piedi",
+      "description": "Allungamento del soleo e del tendine d'Achille con le ginocchia flesse e il tallone a terra.",
       "instructions": [
-        "Inizia in piedi con i piedi alla distanza dei fianchi, un piede leggermente davanti all'altro.",
-        "Piega entrambe le ginocchia, mantenendo il tallone posteriore a terra. Cambia lato."
+        "In piedi con i piedi alla larghezza delle anche, un piede leggermente avanti all'altro (puoi appoggiare le mani al muro).",
+        "Piega entrambe le ginocchia mantenendo il tallone posteriore a terra finché senti l'allungamento nella parte bassa del polpaccio. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "caviglia",
-      "allungamento",
-      "mobilita"
+      "caviglia-piede",
+      "allungamento"
     ]
   }
 }

@@ -25,21 +25,29 @@
   "translations": {
     "it": {
       "name": "Circonduzioni dell'anca in piedi",
+      "description": "Mobilizzazione attiva dell'anca in tutte le direzioni in appoggio monopodalico; lavora anche sull'equilibrio della gamba di appoggio.",
       "instructions": [
-        "Inizia in piedi su una gamba, tenendoti a un supporto verticale.",
-        "Solleva il ginocchio della gamba non in appoggio fino a 90 gradi. Questa sarà la tua posizione di partenza.",
-        "Apri l'anca il più possibile, cercando di disegnare un grande cerchio con il ginocchio.",
-        "Esegui questo movimento lentamente per un certo numero di ripetizioni, poi ripeti dall'altro lato."
+        "In piedi su una gamba, tieniti a un supporto stabile.",
+        "Solleva il ginocchio della gamba libera a 90°. Questa è la posizione di partenza.",
+        "Apri l'anca verso l'esterno disegnando con il ginocchio un cerchio il più ampio possibile.",
+        "Esegui 8-10 cerchi lenti per senso, poi cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "mobilita",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
       "mobilita",
-      "equilibrio",
-      "controllo-motorio"
+      "equilibrio"
     ]
   }
 }

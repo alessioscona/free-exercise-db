@@ -23,19 +23,28 @@
   "id": "Chest_And_Front_Of_Shoulder_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dei pettorali e della parte anteriore della spalla",
+      "name": "Allungamento di pettorali e spalla anteriore con bastone",
+      "description": "Mobilizzazione attivo-assistita della spalla in flessione ed estensione con un bastone; allunga pettorali e deltoide anteriore.",
       "instructions": [
-        "Inizia in piedi con le gambe unite, tenendo un bodybar o un manico di scopa.",
-        "Afferra il bastone con una presa leggermente più ampia della larghezza delle spalle e tienilo davanti a te con i palmi rivolti verso il basso.",
-        "Solleva con cautela il bastone verso l'alto e dietro la testa."
+        "In piedi con i piedi uniti, impugna un bastone (o un manico di scopa) davanti a te.",
+        "Usa una presa leggermente più larga delle spalle, palmi rivolti verso il basso.",
+        "Solleva lentamente il bastone sopra la testa e, se la mobilità lo consente, portalo dietro la testa senza forzare. Mantieni 10-20 secondi e torna lentamente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
       "allungamento",
+      "mobilita"
+    ],
+    "position": "in-piedi",
+    "tags": [
       "spalla",
+      "allungamento",
       "mobilita"
     ]
   }

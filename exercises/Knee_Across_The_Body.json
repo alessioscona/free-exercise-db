@@ -23,19 +23,30 @@
   "id": "Knee_Across_The_Body",
   "translations": {
     "it": {
-      "name": "Ginocchio attraverso il corpo",
+      "name": "Rotazione lombare da supino con ginocchio incrociato",
+      "description": "Mobilizzazione del rachide lombare in rotazione e allungamento del gluteo da supino; esercizio dolce per la lombalgia.",
       "instructions": [
-        "Sdraiati sul pavimento con la gamba destra distesa. Piega la gamba sinistra e abbassala attraverso il corpo, tenendo il ginocchio verso il pavimento con la mano destra. (Il ginocchio non deve toccare il pavimento se sei rigido.)",
-        "Posiziona il braccio sinistro comodamente accanto a te e gira la testa verso sinistra. Immagina di avere un peso legato al coccige. Lascia che il coccige cada indietro verso il pavimento mentre il petto si muove nella direzione opposta per allungare la zona lombare. Cambia lato."
+        "Sdraiati supino con la gamba destra distesa. Piega la gamba sinistra e portala attraverso il corpo verso destra, accompagnando il ginocchio verso il pavimento con la mano destra (non deve per forza toccare terra).",
+        "Apri il braccio sinistro lateralmente e ruota la testa verso sinistra, mantenendo la spalla a terra. Mantieni 20-30 secondi respirando lentamente, poi cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "anca"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
       "lombare",
-      "allungamento",
-      "mobilita"
+      "anca",
+      "mobilita",
+      "allungamento"
     ]
   }
 }

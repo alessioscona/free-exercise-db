@@ -1,7 +1,7 @@
 {
   "name": "Single-Leg Lateral Hop",
   "force": "push",
-  "level": "beginner",
+  "level": "expert",
   "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
@@ -27,21 +27,33 @@
   "id": "Single-Leg_Lateral_Hop",
   "translations": {
     "it": {
-      "name": "Saltello laterale su una gamba",
+      "name": "Balzi laterali monopodalici",
+      "description": "Esercizio pliometrico laterale su una gamba per il ritorno allo sport; allena la stabilità di ginocchio e caviglia nei cambi di direzione.",
       "instructions": [
-        "Posizionati di lato a un cono o a un ostacolo. Per assumere la posizione di partenza, stai in appoggio su una gamba con il ginocchio leggermente piegato.",
-        "Per iniziare, esegui un controsalto per saltare lateralmente oltre il cono.",
-        "Atterra sulla gamba di salto e rimbalza immediatamente saltando di nuovo verso la posizione di partenza.",
-        "Continua a saltare avanti e indietro."
+        "Mettiti di fianco a un cono o a una linea a terra, in appoggio su una gamba con il ginocchio leggermente flesso.",
+        "Salta lateralmente oltre il cono.",
+        "Atterra sulla stessa gamba ammortizzando e riparti subito saltando di nuovo alla posizione di partenza.",
+        "Continua a saltare avanti e indietro per 10-20 secondi mantenendo il ginocchio allineato al piede. Da eseguire solo nelle fasi finali della riabilitazione."
       ]
     }
   },
   "physiotherapy": {
-    "suitable": false,
+    "suitable": true,
+    "regions": [
+      "ginocchio",
+      "caviglia-piede"
+    ],
+    "goals": [
+      "pliometria",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
+      "caviglia-piede",
+      "pliometria",
       "equilibrio",
-      "propriocezione"
+      "ritorno-sport"
     ]
   }
 }

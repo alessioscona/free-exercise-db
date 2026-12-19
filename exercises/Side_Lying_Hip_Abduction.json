@@ -1,0 +1,46 @@
+{
+  "name": "Side-Lying Hip Abduction",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abductors"
+  ],
+  "secondaryMuscles": [
+    "glutes"
+  ],
+  "instructions": [
+    "Lie on your side with the bottom knee bent and the top leg straight in line with your body.",
+    "Lift the top leg up and slightly back, toes pointing forward.",
+    "Lower slowly. Repeat 10-15 times, then switch sides."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Side_Lying_Hip_Abduction",
+  "translations": {
+    "it": {
+      "name": "Abduzione dell'anca in decubito laterale",
+      "description": "Rinforzo del medio e piccolo gluteo sollevando la gamba tesa in decubito laterale; fondamentale per la stabilità del bacino nel cammino.",
+      "instructions": [
+        "Sdraiati sul fianco con il ginocchio inferiore piegato e la gamba superiore distesa in linea con il tronco.",
+        "Solleva la gamba superiore verso l'alto e leggermente indietro, con la punta del piede rivolta in avanti (non verso il soffitto) e senza ruotare il bacino.",
+        "Riabbassa lentamente. Esegui 2-3 serie da 10-15 ripetizioni per lato; progressione con cavigliera."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "decubito-laterale",
+    "tags": [
+      "anca",
+      "rinforzo"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Forearm Pronation and Supination",
+  "force": null,
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "other",
+  "primaryMuscles": [
+    "forearms"
+  ],
+  "secondaryMuscles": [
+    "biceps"
+  ],
+  "instructions": [
+    "Sit with your forearm resting on a table, wrist over the edge, holding a light hammer or a bottle by the end.",
+    "Slowly rotate the forearm so the palm faces down, then up.",
+    "Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Forearm_Pronation_Supination",
+  "translations": {
+    "it": {
+      "name": "Prono-supinazione dell'avambraccio con martello o bottiglia",
+      "description": "Mobilizzazione e rinforzo della prono-supinazione dell'avambraccio; esercizio chiave dopo fratture di gomito, radio o polso.",
+      "instructions": [
+        "Seduto con l'avambraccio appoggiato sul tavolo (o sulla coscia) e il polso oltre il bordo, gomito piegato a 90° vicino al fianco; impugna un martello leggero o una bottiglietta d'acqua per un'estremità.",
+        "Ruota lentamente l'avambraccio portando il palmo verso il basso, poi verso l'alto, senza muovere il gomito.",
+        "Ripeti 10-15 volte. Per aumentare il carico impugna l'oggetto più lontano dall'estremità pesante."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "gomito",
+      "polso-mano"
+    ],
+    "goals": [
+      "mobilita",
+      "rinforzo"
+    ],
+    "position": "seduto",
+    "tags": [
+      "gomito",
+      "polso-mano",
+      "mobilita",
+      "rinforzo"
+    ]
+  }
+}

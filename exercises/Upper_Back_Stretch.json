@@ -21,18 +21,25 @@
   "id": "Upper_Back_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento della schiena alta",
+      "name": "Allungamento interscapolare (braccia avanti, schiena arrotondata)",
+      "description": "Allungamento dei muscoli interscapolari e della regione dorsale alta; utile per la rigidità dorsale da postura prolungata.",
       "instructions": [
-        "Intreccia le dita con i pollici rivolti verso il basso, arrotonda le spalle mentre protendi le mani in avanti."
+        "Intreccia le dita con i pollici verso il basso, porta le braccia in avanti e arrotonda la parte alta della schiena allontanando le scapole tra loro. Mantieni 20-30 secondi respirando profondamente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "dorsale"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "allungamento",
-      "schiena",
-      "postura"
+      "dorsale",
+      "allungamento"
     ]
   }
 }

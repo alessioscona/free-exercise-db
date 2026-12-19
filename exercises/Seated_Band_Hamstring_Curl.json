@@ -3,7 +3,7 @@
   "force": "pull",
   "level": "beginner",
   "mechanic": "isolation",
-  "equipment": "other",
+  "equipment": "bands",
   "primaryMuscles": [
     "hamstrings"
   ],
@@ -22,21 +22,28 @@
   "id": "Seated_Band_Hamstring_Curl",
   "translations": {
     "it": {
-      "name": "Curl dei femorali da seduto con elastico",
+      "name": "Flessione del ginocchio da seduto con elastico",
+      "description": "Rinforzo dei muscoli ischiocrurali da seduto con elastico ancorato davanti; indicato nelle fasi intermedie della riabilitazione del ginocchio.",
       "instructions": [
-        "Fissa un elastico vicino al suolo e posiziona una panca a un paio di piedi di distanza da esso.",
-        "Siediti sulla panca e fissa l'elastico dietro le caviglie, iniziando con le gambe distese. Questa sarà la tua posizione di partenza.",
-        "Fletti le ginocchia, portando i piedi verso la panca. Potresti doverti inclinare leggermente indietro per evitare che i piedi urtino il pavimento.",
-        "Fai una pausa al termine del movimento, poi torna lentamente alla posizione di partenza."
+        "Fissa un elastico in basso (es. al piede di un tavolo) e posiziona una sedia a un paio di metri di distanza.",
+        "Siediti e fai passare l'elastico dietro la caviglia, partendo con la gamba distesa. Questa è la posizione di partenza.",
+        "Piega il ginocchio portando il piede sotto la sedia contro la resistenza dell'elastico.",
+        "Fai una pausa e torna lentamente alla posizione di partenza. Esegui 2-3 serie da 10-15 ripetizioni per gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "seduto",
     "tags": [
       "ginocchio",
-      "forza",
-      "bassa-intensita"
+      "rinforzo"
     ]
   }
 }

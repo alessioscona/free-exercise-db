@@ -20,19 +20,28 @@
   "id": "Latissimus_Dorsi-SMR",
   "translations": {
     "it": {
-      "name": "SMR del gran dorsale",
+      "name": "Auto-massaggio del gran dorsale con foam roller",
+      "description": "Auto-trattamento miofasciale del gran dorsale sotto l'ascella; utile quando la rigidità limita la flessione della spalla.",
       "instructions": [
-        "Sdraiato a terra, posiziona un foam roller sotto la schiena e su un lato, appena dietro l'ascella. Questa sarà la tua posizione di partenza.",
-        "Mantieni il braccio del lato da allungare dietro e di lato rispetto al corpo mentre sposti il peso sui dorsali, tenendo la parte superiore del corpo sollevata da terra. Mantieni per 10-30 secondi, poi cambia lato."
+        "Sdraiati sul fianco con il foam roller sotto l'ascella, appena dietro il braccio.",
+        "Tieni il braccio disteso sopra la testa e sposta il peso sul fianco, scorrendo lentamente lungo il gran dorsale; soffermati 10-30 secondi sui punti più tesi, poi cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "dorsale"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "decubito-laterale",
     "tags": [
-      "allungamento",
-      "mobilita",
-      "schiena"
+      "spalla",
+      "dorsale",
+      "rilascio-miofasciale"
     ]
   }
 }

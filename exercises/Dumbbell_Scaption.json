@@ -23,21 +23,29 @@
   "id": "Dumbbell_Scaption",
   "translations": {
     "it": {
-      "name": "Scaption con manubri",
+      "name": "Elevazione delle braccia sul piano scapolare (scaption)",
+      "description": "Rinforzo del sovraspinoso e dei muscoli stabilizzatori della scapola con elevazione delle braccia a 30° dal piano frontale e pollici in alto.",
       "instructions": [
-        "Questo esercizio correttivo rinforza i muscoli che stabilizzano la scapola. Tieni un peso leggero in ciascuna mano, lasciandole pendere ai lati. I pollici devono essere rivolti verso l'alto.",
-        "Inizia il movimento sollevando le braccia davanti a te, a circa 30 gradi rispetto al centro. Le braccia devono essere completamente estese durante il movimento.",
-        "Continua finché le braccia non sono parallele al terreno, poi riporta alla posizione di partenza."
+        "In piedi, tieni un manubrio leggero in ogni mano (o una bottiglietta d'acqua) con le braccia lungo i fianchi e i pollici rivolti in avanti e in alto.",
+        "Solleva le braccia tese in avanti e leggermente di lato, a circa 30° dalla linea delle spalle (piano della scapola), mantenendo le spalle basse.",
+        "Sali fino all'altezza delle spalle e torna lentamente. Esegui 2-3 serie da 10-15 ripetizioni; non superare l'altezza delle spalle se compare dolore."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "controllo-motorio",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

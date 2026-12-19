@@ -1,0 +1,46 @@
+{
+  "name": "Wrist Extensor Stretch",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "forearms"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Hold your arm straight in front of you with the palm facing down.",
+    "With the other hand, gently bend the wrist downward until you feel a stretch on the top of the forearm.",
+    "Hold for 30 seconds and repeat 3 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Wrist_Extensor_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento degli estensori del polso",
+      "description": "Allungamento dei muscoli estensori dell'avambraccio; indicato nell'epicondilite laterale (gomito del tennista) e nei sovraccarichi da uso del mouse.",
+      "instructions": [
+        "Porta il braccio teso davanti a te con il palmo rivolto verso il basso.",
+        "Con l'altra mano piega delicatamente il polso verso il basso (e le dita a pugno, per intensificare) finché senti l'allungamento sulla parte superiore dell'avambraccio.",
+        "Mantieni 30 secondi e ripeti 3 volte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "gomito",
+      "polso-mano"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "gomito",
+      "polso-mano",
+      "allungamento"
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "Runner's Stretch",
   "force": "static",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
@@ -23,16 +23,25 @@
   "id": "Runners_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento del corridore",
+      "name": "Allungamento in affondo basso (flessori d'anca e femorali)",
+      "description": "Allungamento combinato dei flessori d'anca della gamba posteriore e di femorali e glutei della gamba anteriore.",
       "instructions": [
-        "È più semplice entrare in questo allungamento partendo in piedi: porta una gamba dietro di te e abbassa lentamente il busto verso il pavimento.",
-        "Mantieni il tallone della gamba anteriore a terra (se si solleva, sposta ulteriormente indietro l'altra gamba).",
-        "Appoggia le mani ai lati della gamba anteriore. Per ottenere di più da questo allungamento, spingi i glutei verso il soffitto e poi abbassali gradualmente verso il pavimento. Allungherai i flessori dell'anca della gamba posteriore e i femorali e i glutei della gamba anteriore."
+        "Partendo in piedi, porta una gamba indietro e abbassa lentamente il busto verso il pavimento in un affondo profondo.",
+        "Mantieni il tallone anteriore a terra (se si solleva, arretra di più con la gamba posteriore).",
+        "Appoggia le mani ai lati del piede anteriore. Per intensificare, solleva il bacino verso il soffitto distendendo la gamba anteriore e poi riabbassalo. Mantieni 20-30 secondi per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento",
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
       "allungamento",

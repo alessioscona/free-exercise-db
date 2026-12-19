@@ -23,16 +23,25 @@
   "id": "Hip_Circles_prone",
   "translations": {
     "it": {
-      "name": "Circonduzioni dell'anca (prono)",
+      "name": "Circonduzioni dell'anca in quadrupedia",
+      "description": "Mobilizzazione attiva dell'anca in quadrupedia mantenendo stabili colonna e bacino.",
       "instructions": [
-        "Posizionati a terra su mani e ginocchia. Mantenendo una buona postura, solleva da terra un ginocchio piegato. Questa sarà la tua posizione di partenza.",
-        "Mantenendo il ginocchio piegato, ruota il femore in un arco, cercando di tracciare un grande cerchio con il ginocchio.",
-        "Esegui lentamente per un certo numero di ripetizioni e ripeti dall'altro lato."
+        "Mettiti in quadrupedia con la schiena in posizione neutra; solleva un ginocchio da terra mantenendolo piegato. Questa è la posizione di partenza.",
+        "Mantenendo il ginocchio piegato, disegna con il ginocchio un ampio cerchio senza muovere la schiena.",
+        "Esegui 8-10 cerchi lenti per senso, poi cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "mobilita",
+      "controllo-motorio"
+    ],
+    "position": "quadrupedia",
     "tags": [
       "anca",
       "mobilita",

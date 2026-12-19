@@ -25,22 +25,32 @@
   "id": "Band_Pull_Apart",
   "translations": {
     "it": {
-      "name": "Apertura con Banda",
+      "name": "Divaricate dell'elastico (band pull apart)",
+      "description": "Rinforzo dei retrattori scapolari e dei rotatori esterni con elastico tenuto davanti al corpo; esercizio di base per la stabilità di spalla.",
       "instructions": [
-        "Inizia con le braccia estese dritte davanti a te, tenendo la banda con entrambe le mani.",
-        "Inizia il movimento eseguendo un movimento di reverse fly, spostando le mani lateralmente ai lati.",
-        "Mantieni i gomiti estesi durante l'esecuzione del movimento, portando la banda al petto. Assicurati di mantenere le spalle indietro durante l'esercizio.",
-        "Fai una pausa al completamento del movimento, riportando alla posizione di partenza in modo controllato."
+        "In piedi, tieni un elastico con entrambe le mani davanti a te, braccia tese all'altezza delle spalle.",
+        "Apri le braccia lateralmente allontanando le mani e avvicinando le scapole, senza sollevare le spalle.",
+        "Mantieni i gomiti distesi e porta l'elastico a contatto con il petto.",
+        "Fai una pausa di 1-2 secondi e torna lentamente alla posizione di partenza. Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "dorsale"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "forza",
-      "postura"
+      "dorsale",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

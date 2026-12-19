@@ -1,0 +1,48 @@
+{
+  "name": "Straight Leg Raise",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "abdominals"
+  ],
+  "instructions": [
+    "Lie on your back with one knee bent and the other leg straight.",
+    "Tighten the thigh of the straight leg and lift it to the height of the opposite knee.",
+    "Hold for 2-3 seconds and lower slowly. Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Straight_Leg_Raise",
+  "translations": {
+    "it": {
+      "name": "Sollevamento della gamba tesa da supino (SLR)",
+      "description": "Rinforzo del quadricipite e dei flessori d'anca sollevando la gamba tesa; esercizio standard dopo chirurgia del ginocchio, una volta ottenuto il controllo del quad set.",
+      "instructions": [
+        "Sdraiati supino con un ginocchio piegato e il piede a terra; l'altra gamba distesa.",
+        "Contrai il quadricipite della gamba distesa (ginocchio bloccato, punta verso di te) e sollevala fino all'altezza del ginocchio opposto.",
+        "Mantieni 2-3 secondi e riabbassa lentamente. Esegui 2-3 serie da 10-15 ripetizioni. Se il ginocchio si piega durante il sollevamento, torna al quad set."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "supino",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "rinforzo"
+    ]
+  }
+}

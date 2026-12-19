@@ -21,20 +21,27 @@
   "id": "Ankle_Circles",
   "translations": {
     "it": {
-      "name": "Circonduzioni della Caviglia",
+      "name": "Circonduzioni della caviglia",
+      "description": "Mobilizzazione attiva della caviglia in tutte le direzioni; indicata dopo distorsione, immobilizzazione o intervento e per favorire il ritorno venoso.",
       "instructions": [
-        "Usa un oggetto stabile come un rack per squat per sostenerti.",
-        "Solleva la gamba destra in aria (a circa 5 cm dal pavimento) ed esegui un movimento circolare con l'alluce. Immagina di disegnare un grande cerchio con esso. Suggerimento: un cerchio equivale a 1 ripetizione. Respira normalmente durante il movimento.",
-        "Quando hai terminato con il piede destro, ripeti con la gamba sinistra."
+        "In piedi tenendoti a un supporto stabile (oppure seduto con la gamba sollevata).",
+        "Solleva leggermente un piede da terra e disegna con l'alluce ampi cerchi lenti, respirando normalmente.",
+        "Esegui 10 cerchi per senso, poi cambia piede."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "caviglia",
-      "mobilita",
-      "controllo-motorio"
+      "caviglia-piede",
+      "mobilita"
     ]
   }
 }

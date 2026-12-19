@@ -1,0 +1,46 @@
+{
+  "name": "Grip Strengthening with Soft Ball",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "other",
+  "primaryMuscles": [
+    "forearms"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Hold a soft ball or rolled towel in your hand.",
+    "Squeeze as hard as comfortable and hold for 5 seconds.",
+    "Relax slowly. Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Grip_Squeeze_Ball",
+  "translations": {
+    "it": {
+      "name": "Rinforzo della presa con pallina morbida",
+      "description": "Rinforzo dei flessori delle dita e della presa con una pallina antistress o un asciugamano arrotolato; dopo fratture di polso, immobilizzazioni ed epicondilalgie.",
+      "instructions": [
+        "Seduto con l'avambraccio appoggiato sul tavolo, tieni in mano una pallina morbida, un pezzo di pasta modellabile o un asciugamano arrotolato.",
+        "Stringi con una forza confortevole e mantieni 5 secondi.",
+        "Rilascia lentamente. Ripeti 10-15 volte; aumenta gradualmente la durezza della pallina."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "polso-mano",
+      "gomito"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "seduto",
+    "tags": [
+      "polso-mano",
+      "gomito",
+      "rinforzo"
+    ]
+  }
+}

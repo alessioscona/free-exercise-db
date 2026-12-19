@@ -21,20 +21,29 @@
   "id": "Hamstring-SMR",
   "translations": {
     "it": {
-      "name": "SMR femorali",
+      "name": "Auto-massaggio dei femorali con foam roller",
+      "description": "Auto-trattamento miofasciale degli ischiocrurali con foam roller.",
       "instructions": [
-        "In posizione seduta, estendi le gambe sopra un foam roller in modo che sia posizionato sulla parte posteriore delle cosce. Metti le mani ai lati o dietro di te per aiutarti a sostenere il peso. Questa sarà la tua posizione di partenza.",
-        "Usando le mani, solleva i fianchi da terra e sposta il peso sul foam roller su una gamba. Rilascia i femorali della gamba che stai allungando.",
-        "Fai rotolare il foam roller da sotto l'anca a sopra il retro del ginocchio, fermandoti sui punti di tensione per 10-30 secondi. Ripeti per l'altra gamba."
+        "Seduto, posiziona il foam roller sotto la parte posteriore delle cosce, con le mani a terra dietro di te. Questa è la posizione di partenza.",
+        "Solleva il bacino e sposta il peso su una gamba, mantenendo rilassati i femorali.",
+        "Scorri dal gluteo fino sopra il cavo popliteo, soffermandoti 10-30 secondi sui punti di tensione. Cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "ginocchio"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
-      "mobilita",
-      "bassa-intensita"
+      "anca",
+      "ginocchio",
+      "rilascio-miofasciale"
     ]
   }
 }

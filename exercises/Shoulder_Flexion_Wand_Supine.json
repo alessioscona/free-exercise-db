@@ -1,0 +1,46 @@
+{
+  "name": "Supine Shoulder Flexion with Stick",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "other",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "lats"
+  ],
+  "instructions": [
+    "Lie on your back holding a stick with both hands, shoulder width apart, arms straight.",
+    "Using the healthy arm to help, slowly raise the stick overhead as far as comfortable.",
+    "Hold for 5 seconds and lower slowly. Repeat 10 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Shoulder_Flexion_Wand_Supine",
+  "translations": {
+    "it": {
+      "name": "Flessione della spalla attivo-assistita con bastone da supino",
+      "description": "Mobilizzazione attivo-assistita della spalla in flessione con il braccio sano che guida il movimento; esercizio di riferimento dopo interventi alla cuffia dei rotatori e nella spalla congelata.",
+      "instructions": [
+        "Sdraiati supino con le ginocchia piegate e impugna un bastone con entrambe le mani alla larghezza delle spalle, braccia tese sopra il petto.",
+        "Con l'aiuto del braccio sano, porta lentamente il bastone sopra la testa fin dove è confortevole.",
+        "Mantieni 5 secondi e riporta lentamente il bastone sopra il petto. Ripeti 10 volte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "supino",
+    "tags": [
+      "spalla",
+      "mobilita"
+    ]
+  }
+}

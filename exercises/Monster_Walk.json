@@ -21,21 +21,31 @@
   "id": "Monster_Walk",
   "translations": {
     "it": {
-      "name": "Camminata mostro",
+      "name": "Camminata laterale e frontale con elastico (monster walk)",
+      "description": "Rinforzo del medio gluteo e degli extrarotatori dell'anca camminando con un elastico attorno a ginocchia o caviglie; migliora il controllo del ginocchio (valgismo).",
       "instructions": [
-        "Posiziona un elastico attorno a entrambe le caviglie e un altro attorno a entrambe le ginocchia. La tensione deve essere sufficiente perché siano tesi quando i piedi sono alla larghezza delle spalle.",
-        "Per iniziare, fai passi corti in avanti alternando il piede sinistro e il destro.",
-        "Dopo diversi passi, fai l'opposto e cammina all'indietro fino al punto di partenza."
+        "Posiziona un elastico ad anello attorno alle caviglie (o sopra le ginocchia, più facile) in modo che sia in tensione con i piedi alla larghezza delle spalle; piega leggermente anche e ginocchia.",
+        "Fai piccoli passi in avanti (o lateralmente) mantenendo l'elastico sempre in tensione e le ginocchia allineate con i piedi.",
+        "Dopo 10-15 passi torna indietro allo stesso modo. Esegui 2-3 serie."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
       "ginocchio",
-      "stabilizzazione",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

@@ -20,19 +20,26 @@
   "id": "Piriformis-SMR",
   "translations": {
     "it": {
-      "name": "SMR del piriforme",
+      "name": "Auto-massaggio del gluteo e del piriforme con foam roller",
+      "description": "Auto-trattamento miofasciale dei rotatori esterni dell'anca e del piriforme con foam roller.",
       "instructions": [
-        "Siediti con i glutei sopra un foam roller. Piega le ginocchia, poi incrocia una gamba in modo che la caviglia sia sopra il ginocchio. Questa sarà la tua posizione di partenza.",
-        "Sposta il peso sul lato della gamba incrociata, rotolando sui glutei finché non senti tensione nel gluteo superiore. Puoi aiutare l'allungamento usando una mano per tirare il ginocchio piegato verso il petto. Mantieni questa posizione per 10-30 secondi, poi cambia lato."
+        "Siediti sul foam roller, ginocchia piegate, e incrocia una gamba appoggiando la caviglia sul ginocchio opposto. Questa è la posizione di partenza.",
+        "Sposta il peso sul gluteo della gamba incrociata e scorri lentamente fino a trovare i punti di tensione; puoi aumentare l'allungamento avvicinando il ginocchio al petto. Mantieni 10-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "seduto",
     "tags": [
       "anca",
-      "allungamento",
-      "mobilita"
+      "rilascio-miofasciale"
     ]
   }
 }

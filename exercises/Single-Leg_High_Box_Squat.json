@@ -1,7 +1,7 @@
 {
   "name": "Single-Leg High Box Squat",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
@@ -24,21 +24,31 @@
   "id": "Single-Leg_High_Box_Squat",
   "translations": {
     "it": {
-      "name": "Squat su box alto a una gamba",
+      "name": "Salita su gradino alto con una gamba e appoggio",
+      "description": "Rinforzo monopodalico del quadricipite e del gluteo salendo su un rialzo alto con appoggio delle mani per l'equilibrio.",
       "instructions": [
-        "Posiziona un box in un rack. Fissa una banda o una corda in posizione sopra il box.",
-        "In piedi davanti ad esso, sali sul box fino a una posizione eretta completa, lasciando l'altra gamba non supportata. Tieniti alla banda per l'equilibrio.",
-        ". Continua a salire e scendere sulla stessa gamba prima di passare al lato opposto."
+        "Posiziona un rialzo stabile e un punto di appoggio per le mani (spalliera, corrimano, elastico fissato in alto).",
+        "Di fronte al rialzo, sali con una gamba fino alla posizione eretta lasciando l'altra libera, tenendoti al supporto per l'equilibrio.",
+        "Scendi e risali sempre con la stessa gamba controllando che il ginocchio non ceda verso l'interno, poi cambia lato. Esegui 2-3 serie da 6-10 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
       "anca",
-      "equilibrio",
-      "forza"
+      "rinforzo",
+      "equilibrio"
     ]
   }
 }

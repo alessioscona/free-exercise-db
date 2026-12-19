@@ -24,20 +24,30 @@
   "id": "Balance_Board",
   "translations": {
     "it": {
-      "name": "Tavola di equilibrio",
+      "name": "Equilibrio sulla tavoletta propriocettiva",
+      "description": "Allenamento propriocettivo e dell'equilibrio su tavoletta basculante; fondamentale dopo distorsione di caviglia e per la prevenzione delle recidive.",
       "instructions": [
-        "Posiziona una tavola di equilibrio davanti a te.",
-        "Sali in piedi sopra di essa e cerca di mantenere l'equilibrio.",
-        "Mantieni l'equilibrio per tutto il tempo desiderato."
+        "Posiziona la tavoletta propriocettiva vicino a un supporto stabile (muro, spalliera, piano di lavoro).",
+        "Sali sulla tavoletta con entrambi i piedi e cerca di mantenerla in equilibrio, toccando il supporto solo se necessario.",
+        "Mantieni l'equilibrio 30-60 secondi, 3-5 volte. Progressioni: occhi chiusi, appoggio su una gamba, movimenti delle braccia."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
+    "regions": [
+      "caviglia-piede",
+      "ginocchio"
+    ],
+    "goals": [
       "equilibrio",
-      "propriocezione",
-      "caviglia",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "caviglia-piede",
+      "ginocchio",
+      "equilibrio",
       "controllo-motorio"
     ]
   }

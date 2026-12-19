@@ -21,20 +21,27 @@
   "id": "Calf_Stretch_Elbows_Against_Wall",
   "translations": {
     "it": {
-      "name": "Allungamento dei polpacci con i gomiti contro il muro",
+      "name": "Allungamento dei polpacci con avambracci al muro",
+      "description": "Allungamento bilaterale dei polpacci con gli avambracci appoggiati al muro; l'intensità si regola con la distanza dal muro.",
       "instructions": [
-        "Posizionati in piedi di fronte a un muro a circa mezzo metro di distanza.",
-        "Appoggiati al muro, scaricando il peso sugli avambracci.",
-        "Cerca di mantenere i talloni a terra. Mantieni per 10-20 secondi. Puoi allontanarti o avvicinarti al muro, rendendo l'esercizio rispettivamente più o meno difficile."
+        "In piedi di fronte a un muro, a circa 60 cm di distanza.",
+        "Inclinati appoggiando gli avambracci al muro.",
+        "Mantieni i talloni a terra e le ginocchia distese per 20-30 secondi. Allontanati dal muro per aumentare l'allungamento, avvicinati per ridurlo."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "allungamento",
-      "caviglia",
-      "mobilita"
+      "caviglia-piede",
+      "allungamento"
     ]
   }
 }

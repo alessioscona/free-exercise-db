@@ -1,7 +1,7 @@
 {
   "name": "Calf Raises - With Bands",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "isolation",
   "equipment": "bands",
   "primaryMuscles": [
@@ -23,23 +23,29 @@
   "id": "Calf_Raises_-_With_Bands",
   "translations": {
     "it": {
-      "name": "Calf Raise con elastici",
+      "name": "Sollevamento sulle punte con elastico",
+      "description": "Rinforzo del tricipite surale con la resistenza di un elastico; progressione del sollevamento sulle punte a corpo libero.",
       "instructions": [
-        "Prendi un elastico e posizionati in piedi su di esso con le dita dei piedi, assicurandoti che la lunghezza dell'elastico tra il piede e le braccia sia la stessa su entrambi i lati.",
-        "Mentre tieni le maniglie dell'elastico, solleva le braccia ai lati della testa come se ti stessi preparando a eseguire una shoulder press. I palmi devono essere rivolti in avanti con i gomiti piegati e ai lati. Questo movimento creerà tensione sull'elastico. Questa sarà la tua posizione di partenza.",
-        "Mantenendo le mani vicino alle spalle, sollevati sulle punte dei piedi mentre espiri e contrai forte i polpacci nella parte alta del movimento.",
-        "Dopo una contrazione di un secondo, torna lentamente giù alla posizione di partenza.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Posiziona un elastico sotto gli avampiedi, con le due estremità di uguale lunghezza.",
+        "Impugna le estremità e porta le mani all'altezza delle spalle, così da mettere l'elastico in tensione. Questa è la posizione di partenza.",
+        "Mantenendo le mani alle spalle, sollevati sulle punte espirando e contrai i polpacci in alto.",
+        "Dopo 1-2 secondi scendi lentamente in 3 secondi.",
+        "Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "caviglia",
-      "forza",
-      "bassa-intensita",
-      "carico-progressivo"
+      "caviglia-piede",
+      "rinforzo"
     ]
   }
 }

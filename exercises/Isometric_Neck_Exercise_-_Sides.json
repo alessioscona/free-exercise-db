@@ -23,22 +23,30 @@
   "id": "Isometric_Neck_Exercise_-_Sides",
   "translations": {
     "it": {
-      "name": "Esercizio isometrico per il collo - Lati",
+      "name": "Isometria cervicale in inclinazione laterale",
+      "description": "Rinforzo isometrico dei muscoli inclinatori del collo contro la resistenza della mano; migliora la stabilità cervicale in caso di cervicalgia.",
       "instructions": [
-        "Con la testa e il collo in posizione neutra (posizione normale con la testa eretta e rivolta in avanti), posiziona la mano sinistra sul lato sinistro della testa.",
-        "Ora spingi delicatamente verso sinistra mentre contrai i muscoli del collo sinistro, resistendo a qualsiasi movimento della testa. Inizia con una tensione lenta e aumentala gradualmente. Mantieni una respirazione normale mentre esegui questa contrazione.",
-        "Mantieni per il numero di secondi consigliato.",
-        "Ora rilascia la tensione lentamente.",
-        "Riposa per il tempo consigliato e ripeti con la mano destra posizionata sul lato destro della testa."
+        "Siediti con il capo in posizione neutra e lo sguardo in avanti.",
+        "Appoggia la mano sinistra sul lato sinistro della testa e spingi il capo verso la mano senza che si muova.",
+        "Aumenta la forza gradualmente fino a un'intensità moderata e mantieni 5-10 secondi respirando normalmente.",
+        "Rilascia lentamente la tensione.",
+        "Ripeti dal lato destro. Esegui 5-10 ripetizioni per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "cervicale"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "seduto",
     "tags": [
-      "collo",
-      "isometria",
-      "forza",
+      "cervicale",
+      "rinforzo",
       "controllo-motorio"
     ]
   }

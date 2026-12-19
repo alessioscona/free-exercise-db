@@ -21,20 +21,27 @@
   "id": "Adductor",
   "translations": {
     "it": {
-      "name": "Rullo per adduttori",
+      "name": "Auto-massaggio degli adduttori con foam roller",
+      "description": "Auto-trattamento miofasciale dei muscoli adduttori dell'anca con foam roller.",
       "instructions": [
-        "Sdraiati prono con una gamba appoggiata su un foam roller.",
-        "Ruota la gamba in modo che il foam roller venga a contatto con la parte interna della coscia. Scarica sul foam roller tutto il peso che riesci a tollerare.",
-        "Cercando di rilassare i muscoli della parte interna della coscia, fai rotolare il foam roller tra l'anca e il ginocchio, mantenendo i punti di tensione per 10-30 secondi. Ripeti con l'altra gamba."
+        "Sdraiati a pancia in giù con una gamba piegata lateralmente sopra il foam roller.",
+        "Ruota la gamba in modo che il rullo sia a contatto con l'interno della coscia e sposta sul rullo il peso che riesci a tollerare.",
+        "Rilassa i muscoli e scorri lentamente tra anca e ginocchio, soffermandoti 10-30 secondi sui punti di tensione. Cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "mobilita",
+    "regions": [
       "anca"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "prono",
+    "tags": [
+      "anca",
+      "rilascio-miofasciale"
     ]
   }
 }

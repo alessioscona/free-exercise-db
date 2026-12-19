@@ -20,19 +20,28 @@
   "id": "On_Your_Side_Quad_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento del quadricipite su un fianco",
+      "name": "Allungamento del quadricipite in decubito laterale",
+      "description": "Allungamento del quadricipite e del flessore d'anca sdraiati sul fianco, con il ginocchio inferiore flesso per stabilizzare il tronco.",
       "instructions": [
-        "Inizia sdraiato sul fianco destro, con il ginocchio destro piegato a 90 gradi e appoggiato al pavimento davanti a te (questa posizione stabilizza il busto).",
-        "Piega il ginocchio sinistro dietro di te e afferra il piede sinistro con la mano sinistra. Per allungare il flessore dell'anca, spingi l'anca sinistra in avanti mentre spingi il piede sinistro all'indietro contro la mano. Cambia lato."
+        "Sdraiati sul fianco destro con il ginocchio destro piegato a 90° davanti a te, appoggiato a terra per stabilizzare il tronco.",
+        "Piega il ginocchio sinistro dietro di te e afferra il piede con la mano sinistra; per allungare il flessore d'anca spingi l'anca in avanti e il piede contro la mano. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "decubito-laterale",
     "tags": [
-      "allungamento",
+      "ginocchio",
       "anca",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

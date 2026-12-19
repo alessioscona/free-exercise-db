@@ -24,22 +24,28 @@
   "id": "Platform_Hamstring_Slides",
   "translations": {
     "it": {
-      "name": "Scivolate dei femorali su piattaforma",
+      "name": "Scivolamento del tallone da supino (heel slide)",
+      "description": "Mobilizzazione attiva del ginocchio in flessione-estensione facendo scivolare il tallone sul pavimento; esercizio fondamentale dopo interventi al ginocchio (es. protesi, legamento crociato).",
       "instructions": [
-        "Per questo movimento è necessario un pavimento in legno o simile. Sdraiati sulla schiena con le gambe estese. Posiziona un asciugamano da palestra o un peso leggero sotto il tallone. Questa è la posizione di partenza.",
-        "Inizia il movimento flettendo il ginocchio, mantenendo l'altra gamba distesa.",
-        "Continua ad avvicinare il tallone a te, facendolo scivolare sul pavimento.",
-        "Alla massima flessione del ginocchio, inverti il movimento per tornare alla posizione di partenza."
+        "Sdraiati supino su una superficie liscia (o sul letto) con le gambe distese; metti un asciugamano o un sacchetto di plastica sotto il tallone per farlo scivolare meglio. Questa è la posizione di partenza.",
+        "Piega lentamente il ginocchio facendo scivolare il tallone verso il gluteo, mantenendo l'altra gamba distesa.",
+        "Prosegui fino alla massima flessione tollerabile e mantieni 3-5 secondi.",
+        "Torna lentamente a gamba distesa. Esegui 10-15 ripetizioni, più volte al giorno nelle prime fasi post-operatorie."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "supino",
     "tags": [
       "ginocchio",
-      "eccentrica",
-      "forza",
-      "controllo-motorio"
+      "mobilita"
     ]
   }
 }

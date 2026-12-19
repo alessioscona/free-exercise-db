@@ -1,7 +1,7 @@
 {
   "name": "Seated Glute",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": "body only",
   "primaryMuscles": [
@@ -23,20 +23,29 @@
   "id": "Seated_Glute",
   "translations": {
     "it": {
-      "name": "Gluteo da seduto",
+      "name": "Allungamento del gluteo da seduto con gamba incrociata (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per gluteo e piriforme da seduti, eseguita con l'operatore alle spalle.",
       "instructions": [
-        "In posizione seduta con le ginocchia piegate, incrocia una caviglia sopra il ginocchio opposto. Il partner si posizionerà in piedi dietro di te. Ora inclina il busto in avanti mentre il partner ti sostiene le spalle con le mani. Questa sarà la tua posizione di partenza.",
-        "Cerca di spingere il busto indietro per 10-20 secondi, mentre il partner impedisce qualsiasi movimento reale del busto.",
-        "Ora rilascia i muscoli mentre il partner aumenta l'allungamento spingendo delicatamente il busto in avanti per 10-20 secondi."
+        "Seduto con le ginocchia piegate, appoggia una caviglia sul ginocchio opposto. L'operatore, in piedi dietro di te, appoggia le mani sulle tue spalle mentre ti inclini in avanti. Questa è la posizione di partenza.",
+        "Spingi il busto all'indietro contro le mani dell'operatore per 6-10 secondi senza che avvenga movimento.",
+        "Rilassa: l'operatore spinge delicatamente il busto in avanti e mantiene 20-30 secondi. Cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
       "anca",
-      "isometria"
+      "allungamento",
+      "con-operatore",
+      "pnf"
     ]
   }
 }

@@ -24,18 +24,27 @@
   "id": "Middle_Back_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento per dorsali medi",
+      "name": "Rotazione del tronco in piedi",
+      "description": "Mobilizzazione attiva del rachide dorsale in rotazione con bacino fermo; utile contro la rigidità da postura seduta prolungata.",
       "instructions": [
-        "Stai in piedi con i piedi alla larghezza delle spalle e le mani sui fianchi.",
-        "Ruota il busto in vita fino a sentire un allungamento. Mantieni per 10-15 secondi, poi ruota dall'altro lato."
+        "In piedi, piedi alla larghezza delle spalle e mani sui fianchi.",
+        "Mantenendo il bacino rivolto in avanti, ruota lentamente il busto da un lato fino a sentire l'allungamento; mantieni 10-15 secondi, poi ruota dall'altro lato. Ripeti 5 volte per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "dorsale",
+      "lombare"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "schiena",
-      "allungamento",
+      "dorsale",
+      "lombare",
       "mobilita"
     ]
   }

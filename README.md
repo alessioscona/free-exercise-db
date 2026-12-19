@@ -1,67 +1,64 @@
 ## Free Exercise DB 💪  &nbsp; [![Test, Lint & Deploy Site to Github Pages](https://github.com/yuhonas/free-exercise-db/actions/workflows/ci.yaml/badge.svg)](https://github.com/yuhonas/free-exercise-db/actions/workflows/ci.yaml) [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](http://unlicense.org/)
 
-Open Public Domain Exercise Dataset in `JSON` format, 800+ exercises with a browsable public searchable frontend
+Open Public Domain Exercise Dataset in `JSON` format. This fork is a curated catalog of 200+ physiotherapy exercises (Italian-first) with a browsable public searchable frontend.
 
 ### Why?
 
 I started building another fitness related app and was looking for free/open source exercise lists and imagery I stumbled upon
 [exercises.json](https://github.com/wrkout/exercises.json) which was amazing though the data wasn't structured the way I wanted it and I also wanted a browsable/searchable frontend to the data inspired by [this issue](https://github.com/wrkout/exercises.json/issues/5) so I restructured the data and built a simple frontend to it :)
 
-### Extensions in this fork
+### Physiotherapy catalog (this fork)
 
-This fork adds two optional, additive fields to every exercise document:
+This fork is a **curated physiotherapy catalog** used by ProAlly. It keeps only
+exercises a physiotherapist can assign to a patient (home exercise programs and
+in-clinic work): stretching and mobility, self-myofascial release, and
+strengthening with body weight, elastic bands, a gym ball, light dumbbells or
+everyday objects. Gym-only exercises (barbell, machines, cables, kettlebells,
+olympic lifting, powerlifting, strongman, high-intensity plyometrics) were
+removed. Forty classic rehab exercises that were missing upstream (chin tuck,
+Codman pendulum, quad sets, straight leg raise, clamshell, heel slides, ankle
+pumps, McKenzie press-up, nerve glides, balance training…) were added; they
+have no photos yet (`images: []`).
+
+Every exercise carries two additional blocks:
 
 ```json
 {
   "translations": {
     "it": {
-      "name": "Ponte glutei con bilanciere",
+      "name": "Conchiglia (clamshell) in decubito laterale",
+      "description": "Rinforzo del medio gluteo e dei rotatori esterni dell'anca…",
       "instructions": [ "…", "…", "…" ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": ["glutei", "anca", "forza"]
+    "regions": ["anca"],
+    "goals": ["rinforzo", "controllo-motorio"],
+    "position": "decubito-laterale",
+    "tags": ["anca", "rinforzo", "controllo-motorio"]
   }
 }
 ```
 
-*   **`translations`** — localized content keyed by language code. The
-    `instructions` array **must** have the same length and order as the base
-    `instructions` array, so the two stay aligned 1:1. Adding another language
-    requires no schema or code change.
-*   **`physiotherapy`** — whether the exercise is suitable for
-    physiotherapy/rehabilitation use, plus a small set of clinical tags. This
-    lets a consumer (e.g. ProAlly) default to showing rehab-suitable exercises
-    while still allowing the full catalog to be browsed.
+*   **`translations.it`** — Italian name, a one-sentence clinical purpose
+    (`description`) and patient-facing instructions with typical dosage. The
+    Italian text is an independent clinical rewrite, so its steps do not have
+    to mirror the English ones 1:1. It follows the terminology in
+    [`docs/glossary.it.md`](./docs/glossary.it.md).
+*   **`physiotherapy`** — the facets ProAlly uses to browse the catalog:
+    *   `regions` (body region): `cervicale`, `spalla`, `gomito`, `polso-mano`,
+        `dorsale`, `lombare`, `core`, `anca`, `ginocchio`, `caviglia-piede`
+    *   `goals`: `mobilita`, `allungamento`, `rinforzo`, `controllo-motorio`,
+        `equilibrio`, `rilascio-miofasciale`, `neurodinamica`, `respirazione`,
+        `aerobico`, `pliometria`
+    *   `position` (patient position): `supino`, `prono`, `decubito-laterale`,
+        `seduto`, `in-piedi`, `quadrupedia`, `in-ginocchio`
+    *   `tags`: the union of the above plus `con-operatore` (needs a therapist
+        or helper, e.g. PNF contract-relax stretches), `pnf`, `ritorno-sport`.
 
-Both fields are optional and validated by [`schema.json`](./schema.json). The
-Italian translations follow the binding terminology in
-[`docs/glossary.it.md`](./docs/glossary.it.md).
-
-### Enrichment script
-
-`scripts/enrich.mjs` generates the Italian translations and the physiotherapy
-classification using an OpenAI-compatible LLM endpoint. It is idempotent and
-safe to re-run:
-
-```sh
-# Enrich everything that is still missing translations / classification
-node scripts/enrich.mjs
-
-# Re-do specific exercises from a JSON array of ids
-node scripts/enrich.mjs --ids missing.json --force --batch 1
-
-# Preview without writing
-node scripts/enrich.mjs --dry-run
-```
-
-Configuration via environment variables: `ENRICH_BASE_URL` (default
-`http://127.0.0.1:11434/v1`), `ENRICH_MODEL` (default
-`deepseek-v4.1-flash:cloud`), `ENRICH_BATCH`, `ENRICH_TEMPERATURE`.
-
-After enriching, regenerate the combined file so the CI `dist` check stays
-green:
+Both blocks are required and validated by [`schema.json`](./schema.json)
+(`make lint`). After editing an exercise, regenerate the combined file:
 
 ```sh
 make dist/exercises.json

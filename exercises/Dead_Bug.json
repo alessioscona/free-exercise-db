@@ -25,25 +25,35 @@
   "id": "Dead_Bug",
   "translations": {
     "it": {
-      "name": "Dead Bug",
+      "name": "Dead bug (estensioni alternate di arti da supino)",
+      "description": "Esercizio di controllo motorio del core: estensioni alternate di braccio e gamba mantenendo la zona lombare stabile; indicato nella lombalgia e nella prevenzione.",
       "instructions": [
-        "Inizia sdraiato supino con le mani estese verso l'alto, in direzione del soffitto.",
-        "Porta piedi, ginocchia e anche a 90 gradi.",
-        "Espira con forza per abbassare la gabbia toracica e appiattire la schiena sul pavimento, ruotando il bacino verso l'alto e contraendo i glutei. Mantieni questa posizione per tutto il movimento. Questa sarà la tua posizione di partenza.",
-        "Inizia l'esercizio estendendo una gamba, raddrizzando ginocchio e anca per portare la gamba appena sopra il pavimento.",
-        "Mantieni la posizione dei lombari e del bacino durante l'esecuzione del movimento, poiché la schiena tenderà a inarcarsi.",
-        "Rimani in contrazione e riporta la gamba in lavoro alla posizione di partenza.",
-        "Ripeti sul lato opposto, alternando fino al completamento della serie."
+        "Sdraiati supino con le braccia tese verso il soffitto.",
+        "Porta anche e ginocchia a 90° (gambe \"a tavolino\").",
+        "Espira a fondo abbassando le costole e appoggiando la zona lombare a terra; mantieni questa posizione per tutto l'esercizio.",
+        "Distendi lentamente una gamba portandola vicino al pavimento (nella versione completa abbassa contemporaneamente il braccio opposto dietro la testa).",
+        "Non permettere alla schiena di inarcarsi: se succede, riduci l'ampiezza del movimento.",
+        "Torna alla posizione di partenza con controllo.",
+        "Alterna i lati per 8-12 ripetizioni per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "core",
+      "lombare"
+    ],
+    "goals": [
+      "controllo-motorio",
+      "rinforzo"
+    ],
+    "position": "supino",
     "tags": [
       "core",
-      "stabilizzazione",
+      "lombare",
       "controllo-motorio",
-      "lombare"
+      "rinforzo"
     ]
   }
 }

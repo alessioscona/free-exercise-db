@@ -24,22 +24,28 @@
   "id": "Hip_Extension_with_Bands",
   "translations": {
     "it": {
-      "name": "Estensione dell'anca con elastici",
+      "name": "Estensione dell'anca in piedi con elastico",
+      "description": "Rinforzo del grande gluteo in stazione eretta con elastico alla caviglia; migliora la spinta del passo.",
       "instructions": [
-        "Fissa un'estremità dell'elastico alla parte bassa di un palo e l'altra a una caviglia.",
-        "Rivolto verso il punto di ancoraggio dell'elastico, tieniti al palo per stabilizzarti.",
-        "Mantenendo la testa e il petto sollevati, porta indietro la gamba in resistenza il più possibile mantenendo il ginocchio disteso.",
-        "Riporta la gamba alla posizione di partenza."
+        "Fissa un'estremità dell'elastico in basso (es. al piede di un tavolo) e l'altra alla caviglia.",
+        "Mettiti di fronte al punto di ancoraggio e tieniti a un supporto stabile.",
+        "Mantenendo busto eretto e ginocchio disteso, porta la gamba indietro fin dove possibile senza inarcare la schiena.",
+        "Torna lentamente alla posizione di partenza. Esegui 2-3 serie da 10-15 ripetizioni per gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
-      "forza",
-      "stabilizzazione",
-      "carico-progressivo"
+      "rinforzo"
     ]
   }
 }

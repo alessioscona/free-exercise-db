@@ -25,23 +25,31 @@
   "id": "Cuban_Press",
   "translations": {
     "it": {
-      "name": "Distensione cubana",
+      "name": "Cuban press con manubri (rotazione esterna e spinta)",
+      "description": "Esercizio combinato di rotazione esterna a 90° di abduzione e spinta sopra la testa; rinforza la cuffia dei rotatori nelle fasi avanzate.",
       "instructions": [
-        "Impugna un manubrio per mano con presa prona in posizione eretta. Solleva le braccia portando la parte superiore parallela al pavimento, lasciando che gli avambracci pendano nella posizione a \"spaventapasseri\". Questa sarà la tua posizione di partenza.",
-        "Per iniziare il movimento, ruota esternamente le spalle per portare il braccio a 180 gradi. Mantieni ferma la parte superiore delle braccia, ruotandole finché i polsi non si trovano direttamente sopra i gomiti, con gli avambracci perpendicolari al pavimento.",
-        "Ora spingi i manubri estendendo i gomiti, raddrizzando le braccia sopra la testa.",
-        "Riporta alla posizione di partenza inspirando, invertendo i passaggi.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "In piedi, tieni un manubrio leggero in ogni mano. Solleva i gomiti lateralmente all'altezza delle spalle con gli avambracci rivolti verso il basso (posizione a \"spaventapasseri\").",
+        "Mantenendo fermi i gomiti, ruota le spalle verso l'esterno fino a portare gli avambracci in verticale, polsi sopra i gomiti.",
+        "Distendi i gomiti spingendo i manubri sopra la testa.",
+        "Torna alla posizione di partenza ripercorrendo le fasi al contrario, lentamente.",
+        "Esegui 2-3 serie da 8-10 ripetizioni con carichi molto leggeri."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "controllo-motorio",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

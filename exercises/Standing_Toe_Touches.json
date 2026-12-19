@@ -22,19 +22,30 @@
   "id": "Standing_Toe_Touches",
   "translations": {
     "it": {
-      "name": "Tocco delle punte dei piedi in piedi",
+      "name": "Flessione del tronco in avanti in piedi",
+      "description": "Allungamento della catena posteriore (paravertebrali, femorali, polpacci) lasciando pendere il busto in avanti.",
       "instructions": [
-        "Inizia in piedi con un po' di spazio davanti e dietro di te.",
-        "Piega il busto in avanti, mantenendo le gambe dritte, finché puoi rilassarti e lasciare che la parte superiore del corpo penda davanti a te. Lascia che le braccia e le mani pendano naturalmente. Mantieni per 10-20 secondi."
+        "In piedi, con spazio libero davanti e dietro.",
+        "Fletti il busto in avanti con le ginocchia distese o leggermente morbide e lascia pendere testa e braccia rilassate. Mantieni 15-20 secondi e risali lentamente srotolando la colonna. Evita in caso di lombalgia acuta o vertigini."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "lombare",
-      "schiena"
+      "anca"
+    ],
+    "goals": [
+      "allungamento",
+      "mobilita"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "lombare",
+      "anca",
+      "allungamento",
+      "mobilita"
     ]
   }
 }

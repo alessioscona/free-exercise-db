@@ -21,21 +21,28 @@
   "id": "Prone_Manual_Hamstring",
   "translations": {
     "it": {
-      "name": "Femorali manuali in posizione prona",
+      "name": "Flessione del ginocchio da prono con resistenza manuale",
+      "description": "Rinforzo degli ischiocrurali da prono contro la resistenza manuale graduata dell'operatore, in fase concentrica ed eccentrica.",
       "instructions": [
-        "Avrai bisogno di un partner per questo esercizio. Sdraiati a faccia in giù con le gambe dritte. Il tuo assistente posizionerà la mano sul tuo tallone.",
-        "Per iniziare, fletti il ginocchio per sollevare la gamba con un curl. Il tuo partner deve fornire resistenza, iniziando leggera e aumentando la pressione man mano che il movimento viene completato. Comunica con il tuo partner per monitorare livelli di resistenza appropriati.",
-        "Fai una pausa in alto, riportando la gamba alla posizione di partenza mentre il tuo partner fornisce resistenza nella direzione opposta."
+        "Sdraiati a pancia in giù con le gambe distese; l'operatore appoggia la mano sul tallone.",
+        "Piega il ginocchio portando il tallone verso il gluteo mentre l'operatore oppone una resistenza graduata, leggera all'inizio e crescente durante il movimento. Comunica se la resistenza è eccessiva.",
+        "Fai una pausa in alto e torna lentamente alla posizione di partenza mentre l'operatore resiste anche nella discesa (fase eccentrica). Esegui 8-12 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "prono",
     "tags": [
       "ginocchio",
-      "forza",
-      "eccentrica",
-      "controllo-motorio"
+      "rinforzo",
+      "con-operatore"
     ]
   }
 }

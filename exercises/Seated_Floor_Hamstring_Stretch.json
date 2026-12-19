@@ -22,19 +22,28 @@
   "id": "Seated_Floor_Hamstring_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento femorali da seduto a terra",
+      "name": "Allungamento dei femorali da seduto a terra (una gamba)",
+      "description": "Allungamento degli ischiocrurali da seduti con una gamba distesa e l'altra flessa.",
       "instructions": [
-        "Siediti su un tappetino con la gamba destra estesa davanti a te e la gamba sinistra piegata con il piede contro la parte interna della coscia destra.",
-        "Inclina il busto in avanti dalle anche e raggiungi la caviglia fino a sentire un allungamento ai femorali. Mantieni per 15 secondi, poi ripeti dall'altro lato."
+        "Siediti a terra con la gamba destra distesa e la sinistra piegata, con la pianta del piede contro l'interno della coscia destra.",
+        "Mantenendo la schiena dritta, inclinati in avanti a partire dalle anche verso la caviglia finché senti l'allungamento dietro la coscia. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "anca",
-      "bassa-intensita"
+      "ginocchio"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
+    "tags": [
+      "anca",
+      "ginocchio",
+      "allungamento"
     ]
   }
 }

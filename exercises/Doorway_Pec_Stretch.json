@@ -1,0 +1,46 @@
+{
+  "name": "Doorway Pec Stretch",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders"
+  ],
+  "instructions": [
+    "Stand in a doorway and place your forearm on the door frame with the elbow at shoulder height.",
+    "Step forward with the leg on the same side until you feel a stretch across the front of your chest and shoulder.",
+    "Hold for 30 seconds and repeat on the other side."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Doorway_Pec_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento del pettorale alla porta",
+      "description": "Allungamento del grande e piccolo pettorale con l'avambraccio appoggiato allo stipite; contrasta la postura a spalle anteposte.",
+      "instructions": [
+        "Mettiti sotto lo stipite di una porta e appoggia l'avambraccio allo stipite con il gomito all'altezza della spalla (più in alto per le fibre inferiori del pettorale).",
+        "Fai un passo avanti con la gamba dello stesso lato finché senti l'allungamento sulla parte anteriore del torace e della spalla, senza inarcare la schiena.",
+        "Mantieni 30 secondi, 2-3 volte per lato. Interrompi se compaiono formicolii alla mano."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "allungamento"
+    ]
+  }
+}

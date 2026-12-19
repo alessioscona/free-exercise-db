@@ -1,0 +1,46 @@
+{
+  "name": "Towel Scrunch",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "other",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit with your bare foot resting on a towel spread on the floor.",
+    "Using your toes, scrunch the towel towards you, keeping your heel on the floor.",
+    "Release and repeat until the towel is gathered. Repeat 3-5 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Towel_Scrunch",
+  "translations": {
+    "it": {
+      "name": "Raccolta dell'asciugamano con le dita dei piedi",
+      "description": "Rinforzo dei muscoli intrinseci del piede; utile nella fascite plantare, nel piede piatto e dopo distorsioni o fratture.",
+      "instructions": [
+        "Siediti con il piede nudo appoggiato su un asciugamano steso a terra.",
+        "Con le dita del piede raccogli l'asciugamano verso di te, mantenendo il tallone a terra.",
+        "Rilascia e ripeti finché l'asciugamano è tutto raccolto. Ripeti 3-5 volte. Variante: \"short foot\", accorciare l'arco plantare senza flettere le dita."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "seduto",
+    "tags": [
+      "caviglia-piede",
+      "rinforzo",
+      "controllo-motorio"
+    ]
+  }
+}

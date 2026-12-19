@@ -23,21 +23,31 @@
   "id": "Physioball_Hip_Bridge",
   "translations": {
     "it": {
-      "name": "Ponte dell'anca su fitball",
+      "name": "Ponte gluteo con spalle sulla fitball",
+      "description": "Estensione dell'anca con la parte alta della schiena appoggiata sulla fitball; rinforza glutei e femorali con richiesta di stabilità del tronco.",
       "instructions": [
-        "Sdraiati su una fitball in modo che la parte superiore della schiena sia appoggiata alla palla e le anche non siano sostenute. Entrambi i piedi devono essere appoggiati a terra, alla larghezza delle anche o più larghi. Questa sarà la tua posizione di partenza.",
-        "Inizia estendendo le anche con i glutei e i femorali, sollevando le anche verso l'alto mentre esegui il ponte.",
-        "Fai una pausa in cima al movimento e riporta alla posizione di partenza."
+        "Appoggia la parte alta della schiena sulla fitball con il bacino libero e i piedi a terra alla larghezza delle anche (o più larghi). Questa è la posizione di partenza.",
+        "Contrai glutei e femorali e solleva il bacino fino ad allineare spalle, anche e ginocchia.",
+        "Fai una pausa di 2 secondi e torna lentamente alla posizione di partenza. Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "core"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "supino",
     "tags": [
       "anca",
-      "stabilizzazione",
-      "forza",
-      "catena-cinetica"
+      "core",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

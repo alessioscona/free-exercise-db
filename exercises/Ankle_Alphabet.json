@@ -1,0 +1,44 @@
+{
+  "name": "Ankle Alphabet",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit with your leg supported and the foot free.",
+    "Using your big toe as a pen, slowly trace the letters of the alphabet in the air.",
+    "Complete the whole alphabet 1-2 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Ankle_Alphabet",
+  "translations": {
+    "it": {
+      "name": "Alfabeto con la caviglia",
+      "description": "Mobilizzazione attiva della caviglia in tutti i piani disegnando le lettere con l'alluce; indicata dopo distorsione o immobilizzazione.",
+      "instructions": [
+        "Siediti con la gamba appoggiata (ad esempio sul bordo del letto o su uno sgabello) e il piede libero.",
+        "Usando l'alluce come una penna, disegna lentamente nell'aria le lettere dell'alfabeto, muovendo solo la caviglia.",
+        "Completa l'alfabeto 1-2 volte, più volte al giorno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "caviglia-piede",
+      "mobilita"
+    ]
+  }
+}

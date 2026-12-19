@@ -1,0 +1,46 @@
+{
+  "name": "Quad Sets (Isometric Quadriceps)",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit or lie with your leg straight and a small rolled towel under the knee.",
+    "Tighten the thigh muscle, pressing the back of the knee into the towel.",
+    "Hold for 5-10 seconds, relax and repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Quad_Sets",
+  "translations": {
+    "it": {
+      "name": "Contrazione isometrica del quadricipite (quad set)",
+      "description": "Attivazione isometrica del quadricipite schiacciando il ginocchio su un asciugamano; primo esercizio dopo interventi al ginocchio (protesi, legamento crociato, menisco) per contrastare l'inibizione muscolare.",
+      "instructions": [
+        "Sdraiati supino o seduto con la gamba distesa e un piccolo asciugamano arrotolato sotto il ginocchio.",
+        "Contrai il muscolo della coscia spingendo il retro del ginocchio contro l'asciugamano e portando la punta del piede verso di te: la rotula deve risalire.",
+        "Mantieni 5-10 secondi, rilassa e ripeti 10-15 volte, più volte al giorno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "supino",
+    "tags": [
+      "ginocchio",
+      "rinforzo",
+      "controllo-motorio"
+    ]
+  }
+}

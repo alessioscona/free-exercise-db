@@ -23,18 +23,29 @@
   "id": "Bicycling",
   "translations": {
     "it": {
-      "name": "Ciclismo",
+      "name": "Cyclette",
+      "description": "Esercizio aerobico a basso impatto articolare; utile per il recupero dell'escursione del ginocchio e per il ricondizionamento cardiovascolare.",
       "instructions": [
-        "Per iniziare, siediti sulla bici e regola il sellino alla tua altezza."
+        "Siediti sulla cyclette e regola il sellino: con il pedale nel punto più basso il ginocchio deve restare leggermente flesso. Pedala a resistenza bassa per 10-30 minuti a un'intensità che ti permetta di parlare; dopo interventi al ginocchio, se non riesci a compiere il giro completo, inizia con mezzi giri avanti e indietro."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "aerobico",
+      "mobilita"
+    ],
+    "position": "seduto",
     "tags": [
       "ginocchio",
-      "mobilita",
-      "bassa-intensita"
+      "anca",
+      "aerobico",
+      "mobilita"
     ]
   }
 }

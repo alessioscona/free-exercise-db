@@ -23,20 +23,30 @@
   "id": "Downward_Facing_Balance",
   "translations": {
     "it": {
-      "name": "Equilibrio a faccia in giù",
+      "name": "Equilibrio prono sulla fitball con appoggio sulle mani",
+      "description": "Esercizio di stabilizzazione del tronco e del cingolo scapolare: avanzamento sulle mani con il corpo in appoggio sulla fitball.",
       "instructions": [
-        "Sdraiati a faccia in giù sopra una fitball.",
-        "Mentre appoggi la pancia sulla palla, cammina con le mani in avanti sul pavimento e solleva le gambe, estendendo gomiti e ginocchia."
+        "Sdraiati a pancia in giù sulla fitball con le mani e i piedi a terra.",
+        "Cammina in avanti con le mani finché la palla arriva sotto le cosce o le ginocchia, distendendo gomiti e ginocchia e mantenendo il corpo allineato. Mantieni 10-20 secondi e torna indietro."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "core",
+      "spalla"
+    ],
+    "goals": [
+      "controllo-motorio",
+      "equilibrio"
+    ],
+    "position": "prono",
     "tags": [
       "core",
-      "stabilizzazione",
-      "equilibrio",
-      "controllo-motorio"
+      "spalla",
+      "controllo-motorio",
+      "equilibrio"
     ]
   }
 }

@@ -21,20 +21,31 @@
   "id": "Standing_Hamstring_and_Calf_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento in piedi per femorali e polpacci",
+      "name": "Allungamento di femorali e polpaccio in piedi con cintura",
+      "description": "Allungamento della catena posteriore in piedi, con la gamba anteriore tesa e la punta del piede sollevata.",
       "instructions": [
-        "Inizia facendo passare una cintura, un elastico o una corda attorno a un piede. In posizione eretta, porta quel piede in avanti.",
-        "Piega la gamba posteriore mantenendo quella anteriore distesa. Ora solleva le dita del piede anteriore da terra e inclinati in avanti.",
-        "Usando la cintura, tira il dorso del piede per aumentare l'allungamento del polpaccio. Mantieni per 10-20 secondi e ripeti con l'altro piede."
+        "Fai passare una cintura o un elastico attorno a un piede e, in piedi, porta quel piede in avanti.",
+        "Piega la gamba posteriore mantenendo tesa quella anteriore, solleva la punta del piede anteriore e inclinati in avanti con la schiena dritta.",
+        "Tira la cintura per aumentare l'allungamento del polpaccio. Mantieni 20-30 secondi e cambia piede."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede",
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "allungamento",
-      "mobilita",
-      "bassa-intensita"
+      "caviglia-piede",
+      "ginocchio",
+      "anca",
+      "allungamento"
     ]
   }
 }

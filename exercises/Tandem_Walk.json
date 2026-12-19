@@ -1,0 +1,48 @@
+{
+  "name": "Tandem Walk (Heel-to-Toe)",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [
+    "abductors"
+  ],
+  "instructions": [
+    "Stand next to a wall or counter for safety.",
+    "Walk forward placing the heel of one foot directly in front of the toes of the other.",
+    "Take 10-20 steps, turn around and repeat."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Tandem_Walk",
+  "translations": {
+    "it": {
+      "name": "Cammino in tandem (tallone-punta)",
+      "description": "Allenamento dell'equilibrio dinamico camminando su una linea con un piede davanti all'altro; utile nella prevenzione delle cadute e nei disturbi vestibolari.",
+      "instructions": [
+        "Mettiti accanto a un muro o a un piano di lavoro per sicurezza.",
+        "Cammina in avanti appoggiando il tallone di un piede esattamente davanti alle dita dell'altro, come su una linea, con lo sguardo in avanti.",
+        "Fai 10-20 passi, girati e ripeti. Versione facilitata: tandem statico (mantenere la posizione 30 secondi)."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede",
+      "anca"
+    ],
+    "goals": [
+      "equilibrio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "caviglia-piede",
+      "anca",
+      "equilibrio"
+    ]
+  }
+}

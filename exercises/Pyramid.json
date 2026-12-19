@@ -22,20 +22,30 @@
   "id": "Pyramid",
   "translations": {
     "it": {
-      "name": "Piramide",
+      "name": "Posizione a piramide sulla fitball",
+      "description": "Decompressione e allungamento del rachide con il bacino appoggiato sulla fitball; attiva anche gli stabilizzatori di tronco e spalle.",
       "instructions": [
-        "Inizia facendo rotolare il busto in avanti sulla fitball, in modo che le anche si appoggino sopra la palla e diventino il punto più alto del corpo.",
-        "Appoggia mani e piedi al pavimento. Le braccia e le gambe possono essere leggermente piegate o distese, a seconda della dimensione della palla, della tua flessibilità e della lunghezza degli arti. Questo aiuta anche a sviluppare forza di stabilizzazione nel busto e nelle spalle."
+        "Appoggia il ventre sulla fitball e fai rotolare il busto in avanti finché il bacino si trova sulla sommità della palla ed è il punto più alto del corpo.",
+        "Appoggia mani e piedi a terra, con braccia e gambe tese o leggermente piegate in base alla misura della palla. Rilassa la colonna e respira lentamente per 20-30 secondi."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "schiena",
+    "regions": [
       "lombare",
-      "stabilizzazione"
+      "core"
+    ],
+    "goals": [
+      "allungamento",
+      "controllo-motorio"
+    ],
+    "position": "prono",
+    "tags": [
+      "lombare",
+      "core",
+      "allungamento",
+      "controllo-motorio"
     ]
   }
 }

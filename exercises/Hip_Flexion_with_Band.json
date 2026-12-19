@@ -22,21 +22,28 @@
   "id": "Hip_Flexion_with_Band",
   "translations": {
     "it": {
-      "name": "Flessione dell'anca con elastico",
+      "name": "Flessione dell'anca in piedi con elastico",
+      "description": "Rinforzo dei flessori dell'anca (ileopsoas, retto femorale) con elastico alla caviglia; utile per la fase di avanzamento del passo.",
       "instructions": [
-        "Fissa un'estremità dell'elastico alla parte bassa di un palo e l'altra a una caviglia.",
-        "Volgi le spalle al punto di ancoraggio dell'elastico.",
-        "Mantenendo la testa e il petto sollevati, solleva il ginocchio fino a 90 gradi e fai una pausa.",
-        "Riporta la gamba alla posizione di partenza."
+        "Fissa un'estremità dell'elastico in basso e l'altra alla caviglia.",
+        "Mettiti di spalle al punto di ancoraggio, tenendoti a un supporto se necessario.",
+        "Con busto eretto, solleva il ginocchio fino a 90° di flessione dell'anca e fai una pausa.",
+        "Torna lentamente alla posizione di partenza. Esegui 2-3 serie da 10-15 ripetizioni per gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
-      "forza",
-      "controllo-motorio"
+      "rinforzo"
     ]
   }
 }

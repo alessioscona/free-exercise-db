@@ -21,21 +21,29 @@
   "id": "Standing_Elevated_Quad_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dei Quadricipiti in Piedi con Appoggio Rialzato",
+      "name": "Allungamento del quadricipite in piedi con piede su rialzo",
+      "description": "Allungamento del quadricipite e del flessore d'anca in piedi con il piede posteriore appoggiato su un gradino o una sedia.",
       "instructions": [
-        "Inizia in piedi con la schiena a circa 60-90 cm da una panca o da un gradino.",
-        "Solleva una gamba dietro di te e appoggia il piede sul gradino, sul collo del piede o sull'avampiede, a seconda di ciò che trovi più comodo.",
-        "Mantieni il ginocchio della gamba di appoggio leggermente flesso ed evita che quel ginocchio superi la linea delle dita del piede. Cambia lato."
+        "In piedi, di spalle a una panca o a un gradino, a circa 60-90 cm di distanza.",
+        "Porta una gamba indietro e appoggia il dorso o l'avampiede sul rialzo, come risulta più comodo.",
+        "Mantieni il ginocchio di appoggio leggermente piegato senza superare la punta del piede e porta il bacino in avanti. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "allungamento",
       "ginocchio",
       "anca",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

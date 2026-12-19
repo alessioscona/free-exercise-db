@@ -20,20 +20,28 @@
   "id": "Lower_Back_Curl",
   "translations": {
     "it": {
-      "name": "Estensione lombare a terra",
+      "name": "Estensione del tronco da prono",
+      "description": "Rinforzo dei muscoli estensori del rachide sollevando il busto da prono senza aiuto delle braccia.",
       "instructions": [
-        "Sdraiati prono con le braccia distese ai lati. Questa sarà la tua posizione di partenza.",
-        "Usando i muscoli lombari, estendi la colonna vertebrale sollevando il petto da terra. Non usare le braccia per sollevarti. Mantieni la testa sollevata durante il movimento. Ripeti per 10-20 ripetizioni."
+        "Sdraiati a pancia in giù con le braccia lungo i fianchi o aperte lateralmente.",
+        "Contraendo i muscoli della schiena, solleva di pochi centimetri il petto dal pavimento senza spingere con le braccia e con lo sguardo rivolto a terra (collo in linea). Mantieni 2-3 secondi e scendi lentamente. Esegui 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "dorsale"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "prono",
     "tags": [
       "lombare",
-      "schiena",
-      "forza",
-      "controllo-motorio"
+      "dorsale",
+      "rinforzo"
     ]
   }
 }

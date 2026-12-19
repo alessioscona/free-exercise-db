@@ -20,18 +20,25 @@
   "id": "Front_Leg_Raises",
   "translations": {
     "it": {
-      "name": "Sollevamenti della gamba in avanti",
+      "name": "Slanci della gamba avanti e indietro con appoggio",
+      "description": "Mobilizzazione dinamica dell'anca in flesso-estensione con appoggio a una sedia; riscaldamento e recupero dell'escursione articolare.",
       "instructions": [
-        "Posizionati accanto a una sedia o a un altro supporto, tenendoti con una mano.",
-        "Fai oscillare la gamba in avanti, mantenendo la gamba distesa. Continua con un'oscillazione verso il basso, portando la gamba il più indietro possibile in base alla tua flessibilità. Ripeti 5-10 volte, poi cambia gamba."
+        "In piedi accanto a una sedia o a un muro, tieniti con una mano.",
+        "Fai oscillare la gamba tesa in avanti e poi indietro in modo controllato, aumentando gradualmente l'ampiezza senza inarcare la schiena. Ripeti 10 volte, poi cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
-      "allungamento",
       "mobilita"
     ]
   }

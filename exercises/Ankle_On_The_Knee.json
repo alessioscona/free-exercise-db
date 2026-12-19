@@ -21,20 +21,27 @@
   "id": "Ankle_On_The_Knee",
   "translations": {
     "it": {
-      "name": "Caviglia sul ginocchio",
+      "name": "Allungamento del piriforme e del gluteo da supino (figura 4)",
+      "description": "Allungamento dei rotatori esterni dell'anca e del piriforme con caviglia appoggiata sul ginocchio opposto; utile nella sindrome del piriforme e nella rigidità d'anca.",
       "instructions": [
-        "Da una posizione supina, piega le ginocchia e mantieni i piedi a terra.",
-        "Appoggia la caviglia di un piede sul ginocchio opposto.",
-        "Afferra la coscia o il ginocchio della gamba inferiore e tira entrambe le gambe verso il petto. Rilascia il collo e le spalle. Mantieni per 10-20 secondi, poi cambia lato."
+        "Sdraiati supino con le ginocchia piegate e i piedi a terra.",
+        "Appoggia la caviglia di una gamba sul ginocchio opposto, formando un \"4\".",
+        "Afferra la coscia della gamba di appoggio e avvicina entrambe le gambe al petto, mantenendo collo e spalle rilassati. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
       "anca",
-      "allungamento",
-      "lombare"
+      "allungamento"
     ]
   }
 }

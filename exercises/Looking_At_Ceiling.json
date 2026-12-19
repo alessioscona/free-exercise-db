@@ -1,7 +1,7 @@
 {
   "name": "Looking At Ceiling",
   "force": "static",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "isolation",
   "equipment": null,
   "primaryMuscles": [
@@ -20,20 +20,32 @@
   "id": "Looking_At_Ceiling",
   "translations": {
     "it": {
-      "name": "Sguardo al soffitto",
+      "name": "Estensione del rachide in ginocchio (cammello)",
+      "description": "Mobilizzazione del rachide in estensione e allungamento della catena anteriore (flessori d'anca, addome) in ginocchio.",
       "instructions": [
-        "Inginocchiati sul pavimento, afferrando i talloni con entrambe le mani.",
-        "Solleva i glutei in alto e in avanti mentre porti la testa indietro per guardare il soffitto, inarcando la schiena."
+        "In ginocchio con le ginocchia alla larghezza delle anche; appoggia le mani sui glutei (versione facilitata) o sui talloni.",
+        "Porta il bacino in avanti e apri il torace guardando verso il soffitto, inarcando la schiena gradualmente. Mantieni 10-20 secondi; evita in caso di dolore lombare in estensione."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
+      "lombare",
+      "dorsale",
+      "anca"
+    ],
+    "goals": [
       "mobilita",
+      "allungamento"
+    ],
+    "position": "in-ginocchio",
+    "tags": [
+      "lombare",
+      "dorsale",
       "anca",
-      "ginocchio"
+      "mobilita",
+      "allungamento"
     ]
   }
 }

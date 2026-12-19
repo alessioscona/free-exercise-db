@@ -1,0 +1,44 @@
+{
+  "name": "Ankle Pumps",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie on your back or sit with your legs straight.",
+    "Slowly pull your toes towards you, then point them away.",
+    "Repeat 20-30 times, several times a day."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Ankle_Pumps",
+  "translations": {
+    "it": {
+      "name": "Pompage della caviglia (flesso-estensione)",
+      "description": "Flesso-estensione attiva ripetuta delle caviglie; favorisce il ritorno venoso e riduce l'edema dopo interventi chirurgici e nei periodi di allettamento.",
+      "instructions": [
+        "Sdraiati supino o seduto con le gambe distese (eventualmente sollevate su un cuscino in caso di gonfiore).",
+        "Porta lentamente le punte dei piedi verso di te, poi spingile in avanti verso il basso, sfruttando tutta l'escursione disponibile.",
+        "Ripeti 20-30 volte, più volte al giorno (ogni ora nei primi giorni dopo un intervento)."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "supino",
+    "tags": [
+      "caviglia-piede",
+      "mobilita"
+    ]
+  }
+}

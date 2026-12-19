@@ -25,23 +25,33 @@
   "id": "Dumbbell_Lying_One-Arm_Rear_Lateral_Raise",
   "translations": {
     "it": {
-      "name": "Alzate laterali posteriori a un braccio da sdraiato con manubrio",
+      "name": "Abduzione orizzontale di spalla da prono con manubrio (esercizio a T)",
+      "description": "Rinforzo del deltoide posteriore, del trapezio medio e dei romboidi sdraiati a pancia in giù; migliora la stabilità della scapola.",
       "instructions": [
-        "Tenendo un manubrio in una mano, sdraiati con il petto rivolto verso il basso su una panca regolabile leggermente inclinata (circa 15 gradi misurati dal pavimento). L'altra mano può essere usata per tenersi alla gamba della panca per stabilità.",
-        "Posiziona il palmo della mano che tiene il manubrio in modo neutro (palmo rivolto verso il busto) mantenendo il braccio esteso con il gomito leggermente piegato. Questa sarà la tua posizione di partenza.",
-        "Ora solleva il braccio con il manubrio di lato finché il gomito non è all'altezza della spalla e il braccio è approssimativamente parallelo al pavimento, mentre espiri. Consiglio: mantieni il braccio perpendicolare al busto e mantienilo esteso per tutto il movimento. Inoltre, mantieni la contrazione in alto per un secondo.",
-        "Abbassa lentamente il manubrio alla posizione di partenza mentre inspiri.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Sdraiati a pancia in giù su una panca leggermente inclinata o su un lettino, con un manubrio leggero in una mano; con l'altra mano tieniti al bordo.",
+        "Il braccio pende verso il pavimento, palmo rivolto verso il corpo e gomito leggermente flesso. Questa è la posizione di partenza.",
+        "Espirando, solleva il braccio lateralmente fino all'altezza della spalla avvicinando la scapola alla colonna; mantieni 1 secondo in alto.",
+        "Inspirando, riabbassa lentamente il braccio.",
+        "Esegui 2-3 serie da 10-15 ripetizioni, poi cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "dorsale"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "prono",
     "tags": [
       "spalla",
-      "postura",
-      "stabilizzazione",
-      "forza"
+      "dorsale",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

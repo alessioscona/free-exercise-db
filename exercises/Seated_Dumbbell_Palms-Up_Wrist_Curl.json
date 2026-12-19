@@ -25,25 +25,33 @@
   "id": "Seated_Dumbbell_Palms-Up_Wrist_Curl",
   "translations": {
     "it": {
-      "name": "Curl per Polsi con Manubri a Palmi in Alto da Seduto",
+      "name": "Flessione del polso con manubrio (rinforzo dei flessori)",
+      "description": "Rinforzo dei muscoli flessori del polso e delle dita con avambraccio in appoggio; indicato nell'epitrocleite (gomito del golfista) e dopo fratture di polso.",
       "instructions": [
-        "Inizia posizionando due manubri sul pavimento davanti a una panca piana.",
-        "Siediti sul bordo della panca piana con le gambe divaricate all'incirca alla larghezza delle spalle. Assicurati di mantenere i piedi sul pavimento.",
-        "Usa le braccia per afferrare entrambi i manubri e sollevali in modo che gli avambracci siano appoggiati contro le cosce con i palmi delle mani rivolti verso l'alto. I polsi devono sporgere oltre il bordo delle cosce.",
-        "Inizia flettendo il polso verso l'alto ed espirando.",
-        "Abbassa lentamente i polsi di nuovo alla posizione di partenza mentre inspiri. Assicurati di inspirare durante questa parte dell'esercizio. Consiglio: gli avambracci devono rimanere fermi poiché il polso è l'unico movimento necessario per eseguire questo esercizio.",
-        "Ripeti per il numero di ripetizioni consigliato.",
-        "Al termine, abbassa semplicemente i manubri sul pavimento."
+        "Posiziona un manubrio leggero (0,5-2 kg) accanto a te.",
+        "Siediti su una sedia con i piedi ben appoggiati a terra.",
+        "Appoggia l'avambraccio sulla coscia (o su un tavolo) con il polso fuori dal bordo e il palmo rivolto verso l'alto, tenendo il manubrio.",
+        "Fletti il polso portando il palmo verso l'alto, espirando.",
+        "Riabbassa lentamente in 3-4 secondi. L'avambraccio resta fermo: si muove solo il polso.",
+        "Esegui 2-3 serie da 10-15 ripetizioni.",
+        "Al termine appoggia il manubrio a terra."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "polso-mano",
+      "gomito"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "seduto",
     "tags": [
-      "polso",
+      "polso-mano",
       "gomito",
-      "forza",
-      "concentrica"
+      "rinforzo"
     ]
   }
 }

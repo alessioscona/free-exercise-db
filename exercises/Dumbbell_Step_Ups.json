@@ -1,9 +1,9 @@
 {
   "name": "Dumbbell Step Ups",
   "force": "push",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": "compound",
-  "equipment": "dumbbell",
+  "equipment": "other",
   "primaryMuscles": [
     "quadriceps"
   ],
@@ -26,22 +26,32 @@
   "id": "Dumbbell_Step_Ups",
   "translations": {
     "it": {
-      "name": "Step up con manubri",
+      "name": "Salita sul gradino (step-up)",
+      "description": "Rinforzo funzionale di quadricipite e gluteo salendo su un gradino; riproduce la salita delle scale ed è centrale nella riabilitazione di ginocchio.",
       "instructions": [
-        "Stai in piedi dritto tenendo un manubrio in ciascuna mano (palmi rivolti verso il lato delle gambe).",
-        "Appoggia il piede destro sulla piattaforma rialzata. Sali sulla piattaforma estendendo l'anca e il ginocchio della gamba destra. Usa principalmente il tallone per sollevare il resto del corpo e appoggia anche il piede della gamba sinistra sulla piattaforma. Espira mentre esegui la forza necessaria per salire.",
-        "Scendi con la gamba sinistra flettendo l'anca e il ginocchio della gamba destra mentre inspiri. Torna alla posizione eretta originale appoggiando il piede destro accanto al piede sinistro nella posizione iniziale.",
-        "Ripeti con la gamba destra per il numero di ripetizioni consigliato e poi esegui con la gamba sinistra."
+        "In piedi davanti a un gradino stabile (10-30 cm), a corpo libero o con un manubrio leggero in ogni mano; tieniti al corrimano se necessario.",
+        "Appoggia tutto il piede destro sul gradino e sali distendendo anca e ginocchio destri, spingendo sul tallone; porta il piede sinistro sul gradino.",
+        "Scendi con il piede sinistro controllando la discesa con la gamba destra, poi riporta giù il destro.",
+        "Esegui 2-3 serie da 10-12 ripetizioni con la stessa gamba, poi cambia. Il ginocchio deve restare allineato con il piede."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "anca",
+    "regions": [
       "ginocchio",
-      "equilibrio",
-      "deambulazione"
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

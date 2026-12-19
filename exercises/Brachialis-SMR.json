@@ -20,19 +20,28 @@
   "id": "Brachialis-SMR",
   "translations": {
     "it": {
-      "name": "SMR del brachiale",
+      "name": "Auto-massaggio del braccio (brachiale) con foam roller",
+      "description": "Auto-trattamento miofasciale della parte laterale del braccio con foam roller.",
       "instructions": [
-        "Sdraiati su un fianco, con la parte superiore del braccio contro il foam roller. La parte superiore del braccio dovrebbe essere più o meno allineata con il corpo, con la parte esterna del bicipite premuta contro il foam roller.",
-        "Solleva le anche da terra, sostenendo il peso sul braccio e sui piedi. Mantieni per 10-30 secondi, poi cambia lato."
+        "Sdraiati sul fianco con la parte esterna del braccio appoggiata sul foam roller, il braccio allineato al corpo.",
+        "Solleva il bacino distribuendo il peso tra braccio e piedi e scorri lentamente dal gomito alla spalla, soffermandoti 10-30 secondi sui punti più tesi. Cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "gomito",
+      "spalla"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "decubito-laterale",
     "tags": [
       "gomito",
-      "allungamento",
-      "mobilita"
+      "spalla",
+      "rilascio-miofasciale"
     ]
   }
 }

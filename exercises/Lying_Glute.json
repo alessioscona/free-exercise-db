@@ -1,7 +1,7 @@
 {
   "name": "Lying Glute",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": "body only",
   "primaryMuscles": [
@@ -24,21 +24,30 @@
   "id": "Lying_Glute",
   "translations": {
     "it": {
-      "name": "Allungamento del gluteo da sdraiato",
+      "name": "Allungamento del gluteo da supino (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per il grande gluteo e i rotatori esterni dell'anca, eseguita con l'operatore.",
       "instructions": [
-        "Sdraiati sulla schiena con il partner in ginocchio accanto a te.",
-        "Fletti l'anca di una gamba, sollevandola dal pavimento. Ruota la gamba in modo che il piede sia sopra l'anca opposta, con la parte inferiore della gamba perpendicolare al corpo. Il partner deve tenere il ginocchio e la caviglia in posizione. Questa sarà la tua posizione di partenza.",
-        "Prova a spingere la gamba verso il partner, che deve impedire qualsiasi movimento effettivo della gamba.",
-        "Dopo 10-20 secondi, rilassati completamente mentre il partner spinge delicatamente la caviglia e il ginocchio verso il petto. Assicurati di informare chi ti assiste quando l'allungamento è adeguato per prevenire infortuni o allungamento eccessivo."
+        "Sdraiati supino con l'operatore in ginocchio accanto a te.",
+        "Fletti l'anca di una gamba e ruotala in modo che il piede sia sopra l'anca opposta, con la gamba perpendicolare al corpo; l'operatore tiene ginocchio e caviglia. Questa è la posizione di partenza.",
+        "Spingi la gamba contro l'operatore per 6-10 secondi mentre lui impedisce il movimento.",
+        "Rilassa completamente: l'operatore spinge delicatamente ginocchio e caviglia verso il petto e mantiene 20-30 secondi. Segnala quando l'allungamento è sufficiente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
-      "allungamento",
       "anca",
-      "mobilita"
+      "allungamento",
+      "con-operatore",
+      "pnf"
     ]
   }
 }

@@ -23,21 +23,33 @@
   "id": "Butt_Lift_Bridge",
   "translations": {
     "it": {
-      "name": "Sollevamento dei glutei (ponte)",
+      "name": "Ponte gluteo da supino",
+      "description": "Rinforzo di glutei e ischiocrurali con sollevamento del bacino da supino; esercizio di base per lombalgia, anca e ginocchio.",
       "instructions": [
-        "Sdraiati supino sul pavimento con le mani lungo i fianchi e le ginocchia piegate. I piedi devono essere posizionati circa alla larghezza delle spalle. Questa sarà la posizione di partenza.",
-        "Spingendo principalmente con i talloni, solleva i fianchi da terra mantenendo la schiena dritta. Espira durante questa parte del movimento e mantieni in alto per un secondo.",
-        "Torna lentamente alla posizione di partenza mentre inspiri."
+        "Sdraiati supino con le braccia lungo i fianchi, le ginocchia piegate e i piedi a terra alla larghezza delle anche. Questa è la posizione di partenza.",
+        "Spingendo sui talloni, solleva il bacino fino ad allineare spalle, anche e ginocchia senza inarcare la schiena; espira e mantieni 2-5 secondi contraendo i glutei.",
+        "Torna lentamente a terra inspirando. Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "lombare",
+      "core"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "supino",
     "tags": [
       "anca",
+      "lombare",
       "core",
-      "stabilizzazione",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

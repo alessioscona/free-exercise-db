@@ -24,21 +24,29 @@
   "id": "Cat_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento del gatto",
+      "name": "Flessione del rachide in quadrupedia (gatto)",
+      "description": "Mobilizzazione del rachide in flessione in quadrupedia; spesso alternata all'estensione (\"gatto-cammello\") per la lombalgia aspecifica e la rigidità dorsale.",
       "instructions": [
-        "Posizionati a terra su mani e ginocchia.",
-        "Tira in dentro la pancia e inarca la colonna, la zona lombare, le spalle e il collo, lasciando cadere la testa.",
-        "Mantieni per 15 secondi."
+        "Mettiti in quadrupedia: mani sotto le spalle e ginocchia sotto le anche.",
+        "Espirando, porta l'ombelico verso la colonna e arrotonda tutta la schiena verso il soffitto, lasciando scendere la testa.",
+        "Mantieni 5-15 secondi, poi torna in posizione neutra (o prosegui inarcando dolcemente la schiena). Ripeti 8-10 volte con movimento lento e controllato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "schiena",
+    "regions": [
       "lombare",
-      "mobilita",
-      "allungamento"
+      "dorsale"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "quadrupedia",
+    "tags": [
+      "lombare",
+      "dorsale",
+      "mobilita"
     ]
   }
 }

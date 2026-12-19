@@ -1,0 +1,46 @@
+{
+  "name": "Heel Raises",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Stand holding onto a chair or counter with your feet hip-width apart.",
+    "Rise up onto your toes as high as you can.",
+    "Lower slowly over 3 seconds. Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Heel_Raises",
+  "translations": {
+    "it": {
+      "name": "Sollevamento sulle punte a corpo libero",
+      "description": "Rinforzo del tricipite surale in stazione eretta; esercizio di base per caviglia, tendine d'Achille, equilibrio e prevenzione delle cadute.",
+      "instructions": [
+        "In piedi con i piedi alla larghezza delle anche, tieniti allo schienale di una sedia o al piano di lavoro.",
+        "Sollevati sulle punte il più in alto possibile mantenendo il peso centrato sull'alluce e sul secondo dito.",
+        "Scendi lentamente in 3 secondi. Esegui 2-3 serie da 10-15 ripetizioni. Progressioni: su una gamba, poi dal bordo di un gradino con discesa sotto il livello (eccentrico per il tendine d'Achille)."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rinforzo",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "caviglia-piede",
+      "rinforzo",
+      "equilibrio"
+    ]
+  }
+}

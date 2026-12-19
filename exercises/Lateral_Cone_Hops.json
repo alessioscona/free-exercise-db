@@ -1,7 +1,7 @@
 {
   "name": "Lateral Cone Hops",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "other",
   "primaryMuscles": [
@@ -28,21 +28,31 @@
   "id": "Lateral_Cone_Hops",
   "translations": {
     "it": {
-      "name": "Saltelli laterali sui coni",
+      "name": "Balzi laterali a due piedi sopra i coni",
+      "description": "Esercizio pliometrico bilaterale per il ritorno allo sport; allena reattività e controllo dell'atterraggio in direzione laterale.",
       "instructions": [
-        "Posiziona diversi coni in fila a una distanza di circa un metro l'uno dall'altro.",
-        "Posizionati accanto all'estremità della fila di coni, con il corpo rivolto a 90 gradi rispetto alla direzione di spostamento. Questa sarà la tua posizione di partenza.",
-        "Inizia il salto flettendo le ginocchia per attivare il riflesso da stiramento e inverti immediatamente la direzione per spingere sul terreno, saltando in alto e lateralmente sopra il cono.",
-        "Usa le gambe per assorbire l'impatto all'atterraggio e rimbalza nel salto successivo, proseguendo lungo la fila di coni."
+        "Disponi alcuni coni bassi in fila, distanziati di circa un metro.",
+        "Mettiti accanto al primo cono, rivolto di 90° rispetto alla direzione di avanzamento. Questa è la posizione di partenza.",
+        "Piega le ginocchia e spingi subito saltando lateralmente sopra il cono a piedi uniti.",
+        "Atterra morbido ammortizzando con le gambe e concatena il salto successivo lungo la fila. Le ginocchia non devono cedere verso l'interno."
       ]
     }
   },
   "physiotherapy": {
-    "suitable": false,
+    "suitable": true,
+    "regions": [
+      "ginocchio",
+      "caviglia-piede"
+    ],
+    "goals": [
+      "pliometria"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "anca",
-      "caviglia",
-      "equilibrio"
+      "ginocchio",
+      "caviglia-piede",
+      "pliometria",
+      "ritorno-sport"
     ]
   }
 }

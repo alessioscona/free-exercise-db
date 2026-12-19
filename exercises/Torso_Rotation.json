@@ -20,20 +20,32 @@
   "id": "Torso_Rotation",
   "translations": {
     "it": {
-      "name": "Rotazione del busto",
+      "name": "Rotazioni del tronco in piedi con palla",
+      "description": "Mobilizzazione attiva del rachide in rotazione tenendo una palla a braccia tese; migliora la dissociazione tra cingolo scapolare e bacino.",
       "instructions": [
-        "Stai in piedi impugnando una fitball con entrambe le mani. Estendi le braccia in modo che la palla sia distesa davanti a te. Questa sarà la tua posizione di partenza.",
-        "Ruota il busto verso un lato, mantenendo lo sguardo sulla palla mentre ti muovi. Ora ruota nella direzione opposta. Ripeti per 10-20 ripetizioni."
+        "In piedi, tieni una palla (fitball o pallone) con entrambe le mani a braccia tese davanti a te.",
+        "Ruota il busto da un lato seguendo la palla con lo sguardo, mantenendo il bacino fermo; poi ruota dall'altro lato. Esegui 10-20 ripetizioni lente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
+    "regions": [
+      "dorsale",
+      "lombare",
+      "core"
+    ],
+    "goals": [
       "mobilita",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "dorsale",
+      "lombare",
       "core",
-      "controllo-motorio",
-      "schiena"
+      "mobilita",
+      "controllo-motorio"
     ]
   }
 }

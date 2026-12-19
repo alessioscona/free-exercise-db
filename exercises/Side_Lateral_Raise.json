@@ -22,21 +22,28 @@
   "id": "Side_Lateral_Raise",
   "translations": {
     "it": {
-      "name": "Alzate laterali",
+      "name": "Abduzione di spalla con manubri",
+      "description": "Rinforzo del deltoide medio e del sovraspinoso con manubri leggeri, entro un arco di movimento libero da dolore.",
       "instructions": [
-        "Prendi un paio di manubri e resta in piedi con il busto dritto e i manubri ai lati a braccia distese, con i palmi delle mani rivolti verso di te. Questa sarà la tua posizione di partenza.",
-        "Mantenendo il busto fermo (senza oscillazioni), solleva i manubri ai lati con una leggera flessione del gomito e le mani leggermente inclinate in avanti come se versassi acqua in un bicchiere. Continua a salire finché le braccia sono parallele al pavimento. Espira mentre esegui questo movimento e fermati un secondo in alto.",
-        "Abbassa i manubri lentamente fino alla posizione di partenza inspirando.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "In piedi con il tronco eretto, tieni un manubrio leggero in ogni mano lungo i fianchi, palmi rivolti verso il corpo.",
+        "Senza slanci del tronco, solleva le braccia lateralmente con i gomiti leggermente flessi fino all'altezza delle spalle, espirando; fai una pausa di 1 secondo.",
+        "Riabbassa lentamente le braccia inspirando.",
+        "Esegui 2-3 serie da 10-12 ripetizioni. Se compare dolore nell'arco intermedio del movimento, riduci l'ampiezza o preferisci lo scaption."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "forza",
-      "carico-progressivo"
+      "rinforzo"
     ]
   }
 }

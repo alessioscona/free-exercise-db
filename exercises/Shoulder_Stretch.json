@@ -19,18 +19,25 @@
   "id": "Shoulder_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento delle spalle",
+      "name": "Allungamento posteriore della spalla (braccio incrociato)",
+      "description": "Allungamento della capsula posteriore e del deltoide posteriore portando il braccio davanti al torace; indicato in caso di rigidità posteriore della spalla.",
       "instructions": [
-        "Porta il braccio sinistro attraverso il corpo e mantienilo disteso."
+        "Porta il braccio teso davanti al torace verso la spalla opposta e, con l'altra mano appoggiata sopra il gomito, accompagnalo delicatamente verso il petto mantenendo la spalla bassa. Mantieni 20-30 secondi e ripeti 2-3 volte per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "allungamento",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

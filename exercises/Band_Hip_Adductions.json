@@ -24,24 +24,32 @@
   "id": "Band_Hip_Adductions",
   "translations": {
     "it": {
-      "name": "Adduzioni dell'anca con elastico",
+      "name": "Abduzione dell'anca in piedi con elastico",
+      "description": "Rinforzo del medio gluteo in stazione eretta con elastico alla caviglia; fondamentale per la stabilità del bacino nel cammino.",
       "instructions": [
-        "Fissa un elastico attorno a un palo solido o a un altro oggetto.",
-        "Mettiti in piedi con il fianco sinistro verso il palo e inserisci il piede destro nell'elastico, facendolo passare attorno alla caviglia.",
-        "Mantieni la posizione eretta e tieniti al palo se necessario. Questa sarà la tua posizione di partenza.",
-        "Mantenendo il ginocchio dritto, solleva la gamba destra lateralmente il più possibile.",
-        "Riporta alla posizione di partenza e ripeti per il numero di ripetizioni desiderato.",
+        "Fissa l'elastico in basso a un punto stabile.",
+        "Mettiti con il fianco sinistro verso il punto di ancoraggio e fai passare l'elastico attorno alla caviglia destra.",
+        "Stai dritto tenendoti a un supporto se necessario. Questa è la posizione di partenza.",
+        "Con il ginocchio disteso e la punta del piede in avanti, porta la gamba destra lateralmente, allontanandola dal punto di ancoraggio, senza inclinare il busto.",
+        "Torna lentamente alla posizione di partenza ed esegui 2-3 serie da 10-15 ripetizioni.",
         "Cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
-      "forza",
-      "stabilizzazione",
-      "controllo-motorio"
+      "rinforzo",
+      "equilibrio"
     ]
   }
 }

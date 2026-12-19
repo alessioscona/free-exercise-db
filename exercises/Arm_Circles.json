@@ -24,19 +24,26 @@
   "translations": {
     "it": {
       "name": "Circonduzioni delle braccia",
+      "description": "Mobilizzazione attiva della spalla con braccia abdotte; attiva i muscoli della cuffia dei rotatori ed è utile come riscaldamento.",
       "instructions": [
-        "In piedi, estendi le braccia distese ai lati. Le braccia devono essere parallele al suolo e perpendicolari (angolo di 90 gradi) al busto. Questa sarà la tua posizione di partenza.",
-        "Inizia lentamente a disegnare cerchi di circa 30 cm di diametro con ciascun braccio disteso. Respira normalmente durante il movimento.",
-        "Continua il movimento circolare delle braccia distese per circa dieci secondi. Poi inverti il movimento, andando nella direzione opposta."
+        "In piedi, porta le braccia tese lateralmente all'altezza delle spalle, palmi verso il basso.",
+        "Disegna piccoli cerchi (circa 30 cm di diametro) con entrambe le braccia, mantenendo le spalle basse e respirando normalmente.",
+        "Continua per 10-20 secondi, poi inverti la direzione. Se compare dolore, riduci l'ampiezza o abbassa le braccia."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "mobilita",
-      "controllo-motorio"
+      "mobilita"
     ]
   }
 }

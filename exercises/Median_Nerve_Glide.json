@@ -1,0 +1,52 @@
+{
+  "name": "Median Nerve Glide",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "forearms"
+  ],
+  "secondaryMuscles": [
+    "shoulders"
+  ],
+  "instructions": [
+    "Stand with your arm out to the side at shoulder height, elbow bent and palm facing up.",
+    "Slowly straighten the elbow and extend the wrist while tilting your head to the opposite side, then return.",
+    "Move gently without holding the end position. Repeat 10 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Median_Nerve_Glide",
+  "translations": {
+    "it": {
+      "name": "Scivolamento neurodinamico del nervo mediano",
+      "description": "Mobilizzazione neurodinamica del nervo mediano con movimenti combinati di gomito, polso e capo; indicata nella sindrome del tunnel carpale e nella cervicobrachialgia.",
+      "instructions": [
+        "In piedi, porta il braccio lateralmente all'altezza della spalla con il gomito piegato e il palmo rivolto verso l'alto.",
+        "Distendi lentamente il gomito ed estendi il polso inclinando contemporaneamente la testa verso il lato opposto; poi torna alla posizione di partenza piegando il gomito e inclinando la testa verso il braccio (tecnica di scivolamento).",
+        "Esegui il movimento in modo fluido senza mantenere la posizione finale. Ripeti 10 volte; un leggero formicolio passeggero è accettabile, un dolore persistente no."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "polso-mano",
+      "gomito",
+      "cervicale"
+    ],
+    "goals": [
+      "neurodinamica",
+      "mobilita"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "polso-mano",
+      "gomito",
+      "cervicale",
+      "neurodinamica",
+      "mobilita"
+    ]
+  }
+}

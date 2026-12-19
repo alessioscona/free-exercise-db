@@ -21,20 +21,29 @@
   "id": "Leg-Up_Hamstring_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dei femorali con gamba sollevata",
+      "name": "Allungamento dei femorali da supino con mani dietro la coscia",
+      "description": "Allungamento degli ischiocrurali da supino con il piede controlaterale a terra per stabilizzare la colonna.",
       "instructions": [
-        "Sdraiati supino, piega un ginocchio e appoggia quel piede a terra per stabilizzare la colonna.",
-        "Estendi l'altra gamba in aria. Se sei rigido, non riuscirai a raddrizzarla. Va bene. Estendi il ginocchio in modo che la pianta del piede sollevato sia rivolta verso il soffitto (o il più vicino possibile).",
-        "Raddrizza lentamente la gamba il più possibile, poi tira la gamba verso il naso. Cambia lato."
+        "Sdraiati supino, piega un ginocchio e appoggia il piede a terra per stabilizzare la colonna.",
+        "Solleva l'altra gamba afferrandola dietro la coscia; se i femorali sono rigidi non riuscirai a distenderla del tutto, ed è normale.",
+        "Distendi il ginocchio il più possibile con la pianta del piede verso il soffitto e avvicina delicatamente la gamba al busto. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "ginocchio"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
-      "allungamento",
-      "lombare",
-      "mobilita"
+      "anca",
+      "ginocchio",
+      "allungamento"
     ]
   }
 }

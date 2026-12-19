@@ -20,19 +20,28 @@
   "id": "Kneeling_Forearm_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento degli avambracci in ginocchio",
+      "name": "Allungamento dei flessori del polso e delle dita in quadrupedia",
+      "description": "Allungamento dei muscoli flessori dell'avambraccio con carico progressivo sul polso; utile in caso di epitrocleite e rigidità del polso.",
       "instructions": [
-        "Inizia inginocchiandoti su un tappetino con i palmi piatti e le dita rivolte all'indietro verso le ginocchia.",
-        "Inclina lentamente il busto all'indietro mantenendo i palmi piatti sul pavimento finché non senti un allungamento nei polsi e negli avambracci. Mantieni per 20-30 secondi."
+        "In ginocchio su un tappetino, appoggia i palmi a terra con le dita rivolte verso le ginocchia.",
+        "Sposta lentamente il peso indietro mantenendo i palmi aderenti al pavimento finché senti l'allungamento su polsi e avambracci. Mantieni 20-30 secondi senza dolore."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "polso-mano",
+      "gomito"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "quadrupedia",
     "tags": [
-      "polso",
-      "allungamento",
-      "mobilita"
+      "polso-mano",
+      "gomito",
+      "allungamento"
     ]
   }
 }

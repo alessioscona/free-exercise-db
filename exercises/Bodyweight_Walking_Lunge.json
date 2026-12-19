@@ -1,7 +1,7 @@
 {
   "name": "Bodyweight Walking Lunge",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": null,
   "primaryMuscles": [
@@ -26,22 +26,32 @@
   "id": "Bodyweight_Walking_Lunge",
   "translations": {
     "it": {
-      "name": "Affondo camminato a corpo libero",
+      "name": "Affondi in avanti camminando",
+      "description": "Rinforzo di quadricipiti e glutei con richiesta di equilibrio e controllo del ginocchio; fase intermedia-avanzata della riabilitazione dell'arto inferiore.",
       "instructions": [
-        "Inizia in piedi con i piedi alla larghezza delle spalle e le mani sui fianchi.",
-        "Fai un passo avanti con una gamba, flettendo le ginocchia per abbassare il bacino. Scendi finché il ginocchio posteriore non sfiora quasi il terreno. La postura deve rimanere eretta e il ginocchio anteriore deve restare sopra il piede anteriore.",
-        "Spingi attraverso il tallone del piede anteriore ed estendi entrambe le ginocchia per risollevarti.",
-        "Fai un passo avanti con il piede posteriore, ripetendo l'affondo sulla gamba opposta."
+        "In piedi, piedi alla larghezza delle spalle e mani sui fianchi.",
+        "Fai un passo in avanti e piega entrambe le ginocchia abbassando il bacino finché il ginocchio posteriore è vicino al pavimento; il busto resta eretto e il ginocchio anteriore sopra il piede.",
+        "Spingi sul tallone del piede anteriore e distendi le ginocchia per risalire.",
+        "Porta avanti il piede posteriore e ripeti con l'altra gamba. Esegui 2-3 serie da 8-12 passi per gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
       "anca",
-      "equilibrio",
-      "forza"
+      "rinforzo",
+      "equilibrio"
     ]
   }
 }

@@ -1,0 +1,50 @@
+{
+  "name": "Seated Scapular Retraction",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "traps"
+  ],
+  "instructions": [
+    "Sit tall with your arms relaxed by your sides.",
+    "Squeeze your shoulder blades back and down without shrugging or arching your back.",
+    "Hold for 5 seconds, relax and repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Scapular_Retraction_Seated",
+  "translations": {
+    "it": {
+      "name": "Retrazione delle scapole da seduto",
+      "description": "Attivazione dei muscoli retrattori e depressori della scapola senza attrezzi; base del controllo scapolare e della rieducazione posturale.",
+      "instructions": [
+        "Siediti con la schiena dritta e le braccia rilassate lungo i fianchi.",
+        "Avvicina le scapole tra loro e verso il basso, come per metterle nelle tasche posteriori dei pantaloni, senza sollevare le spalle né inarcare la schiena.",
+        "Mantieni 5 secondi, rilassa e ripeti 10-15 volte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "dorsale",
+      "spalla"
+    ],
+    "goals": [
+      "controllo-motorio",
+      "rinforzo"
+    ],
+    "position": "seduto",
+    "tags": [
+      "dorsale",
+      "spalla",
+      "controllo-motorio",
+      "rinforzo"
+    ]
+  }
+}

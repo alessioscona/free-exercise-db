@@ -20,20 +20,26 @@
   "id": "Anterior_Tibialis-SMR",
   "translations": {
     "it": {
-      "name": "Tibiale anteriore - SMR",
+      "name": "Auto-massaggio del tibiale anteriore con rullo",
+      "description": "Auto-trattamento miofasciale della loggia anteriore della gamba con rullo da massaggio o mattarello; utile nel sovraccarico dei runner.",
       "instructions": [
-        "Inizia seduto a terra con le gambe piegate e i piedi appoggiati al suolo.",
-        "Usando un foam roller o un mattarello, applica pressione sui muscoli della parte esterna degli stinchi. Lavora da appena sotto il ginocchio fino a sopra la caviglia, fermandoti sui punti di tensione per 10-30 secondi. Ripeti sull'altra gamba."
+        "Siediti a terra con le ginocchia piegate e i piedi appoggiati.",
+        "Con un rullo da massaggio o un mattarello, premi sui muscoli all'esterno della tibia (non sull'osso) e scorri da sotto il ginocchio fino sopra la caviglia, soffermandoti 10-30 secondi sui punti di tensione. Cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "seduto",
     "tags": [
-      "caviglia",
-      "allungamento",
-      "mobilita",
-      "bassa-intensita"
+      "caviglia-piede",
+      "rilascio-miofasciale"
     ]
   }
 }

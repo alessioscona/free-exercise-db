@@ -1,7 +1,7 @@
 {
   "name": "Overhead Triceps",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": "body only",
   "primaryMuscles": [
@@ -23,21 +23,31 @@
   "id": "Overhead_Triceps",
   "translations": {
     "it": {
-      "name": "Allungamento dei tricipiti sopra la testa",
+      "name": "Allungamento del tricipite sopra la testa (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per il tricipite brachiale con il braccio sopra la testa, eseguita con l'operatore.",
       "instructions": [
-        "Siediti dritto sul pavimento con il partner dietro di te. Solleva un braccio dritto verso l'alto e fletti il gomito, cercando di toccare la schiena con la mano. Il tuo partner deve tenere il gomito e il polso. Questa sarà la tua posizione di partenza.",
-        "Cerca di estendere il braccio dritto verso l'alto mentre il partner te lo impedisce.",
-        "Dopo 10-20 secondi, rilascia il braccio e lascia che il partner allunghi ulteriormente il tricipite applicando una pressione delicata sul polso. Mantieni per 10-20 secondi, poi cambia lato."
+        "Siediti a terra con l'operatore dietro di te. Porta un braccio in alto e piega il gomito portando la mano verso la schiena; l'operatore sostiene gomito e polso.",
+        "Prova a distendere il gomito verso l'alto per 6-10 secondi mentre l'operatore impedisce il movimento.",
+        "Rilassa: l'operatore aumenta delicatamente la flessione del gomito e mantiene 20-30 secondi. Ripeti dall'altro lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "gomito",
+    "regions": [
       "spalla",
-      "mobilita"
+      "gomito"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
+    "tags": [
+      "spalla",
+      "gomito",
+      "allungamento",
+      "con-operatore",
+      "pnf"
     ]
   }
 }

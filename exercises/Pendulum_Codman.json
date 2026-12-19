@@ -1,0 +1,44 @@
+{
+  "name": "Pendulum (Codman) Exercise",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lean forward supporting yourself with your healthy hand on a table, letting the affected arm hang down relaxed.",
+    "Shift your body weight to make the arm swing gently forwards and backwards, side to side and in small circles.",
+    "Continue for 30-60 seconds in each direction."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Pendulum_Codman",
+  "translations": {
+    "it": {
+      "name": "Esercizi pendolari di Codman",
+      "description": "Mobilizzazione passiva della spalla sfruttando la gravità e l'oscillazione del braccio rilassato; prima fase dopo chirurgia di spalla, capsulite adesiva e fratture dell'omero prossimale.",
+      "instructions": [
+        "Inclinati in avanti appoggiando la mano sana su un tavolo, lasciando pendere il braccio da trattare completamente rilassato verso il pavimento.",
+        "Muovi il corpo (non il braccio) per far oscillare dolcemente il braccio avanti e indietro, poi lateralmente e infine con piccoli cerchi.",
+        "Continua 30-60 secondi per ogni direzione, più volte al giorno. Il braccio resta passivo: non deve fare fatica."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "mobilita"
+    ]
+  }
+}

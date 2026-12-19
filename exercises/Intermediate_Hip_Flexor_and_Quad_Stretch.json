@@ -20,20 +20,28 @@
   "id": "Intermediate_Hip_Flexor_and_Quad_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento intermedio dei flessori dell'anca e dei quadricipiti",
+      "name": "Allungamento di flessori d'anca e quadricipite da prono con cintura",
+      "description": "Allungamento intenso del retto femorale e dell'ileopsoas da prono, tirando il piede con una cintura.",
       "instructions": [
-        "Sdraiati prono sul pavimento, con una corda, una cintura o un elastico fatto passare attorno a un piede.",
-        "Fletti il ginocchio ed estendi l'anca della gamba da allungare, usando entrambe le mani per tirare la cintura. Il ginocchio e l'anca devono sollevarsi dal pavimento, creando tensione nei flessori dell'anca e nei quadricipiti. Mantieni l'allungamento per 10-20 secondi e ripeti sull'altra gamba."
+        "Sdraiati a pancia in giù con una cintura o un elastico attorno a un piede.",
+        "Piega il ginocchio e, tirando la cintura con entrambe le mani, solleva leggermente il ginocchio da terra estendendo l'anca, senza inarcare la zona lombare. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "anca",
-      "mobilita",
-      "bassa-intensita"
+      "ginocchio"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "prono",
+    "tags": [
+      "anca",
+      "ginocchio",
+      "allungamento"
     ]
   }
 }

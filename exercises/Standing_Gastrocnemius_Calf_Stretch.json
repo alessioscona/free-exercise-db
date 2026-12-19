@@ -1,7 +1,7 @@
 {
   "name": "Standing Gastrocnemius Calf Stretch",
   "force": "static",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
@@ -23,21 +23,29 @@
   "id": "Standing_Gastrocnemius_Calf_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento del Gastrocnemio in Piedi",
+      "name": "Allungamento del polpaccio con tallone su gradino e busto flesso",
+      "description": "Allungamento combinato di polpaccio e femorali con il tallone appoggiato su un rialzo.",
       "instructions": [
-        "Appoggia il tallone destro su un gradino con il ginocchio esteso e piegati in avanti per afferrare l'alluce destro con la mano destra. Il ginocchio sinistro deve essere leggermente flesso e la schiena dritta.",
-        "Sostieni il peso sulla gamba sinistra e appoggia la mano sinistra sulla coscia sinistra.",
-        "Tira le dita del piede destro verso il ginocchio finché non avverti un allungamento nel polpaccio."
+        "Appoggia il tallone destro su un gradino con il ginocchio disteso e inclinati in avanti per afferrare la punta del piede con la mano destra; il ginocchio sinistro è leggermente flesso e la schiena dritta.",
+        "Carica il peso sulla gamba sinistra appoggiando la mano sinistra sulla coscia.",
+        "Tira la punta del piede destro verso il ginocchio finché senti l'allungamento nel polpaccio. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede",
+      "ginocchio"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "allungamento",
-      "caviglia",
-      "piede",
-      "mobilita"
+      "caviglia-piede",
+      "ginocchio",
+      "allungamento"
     ]
   }
 }

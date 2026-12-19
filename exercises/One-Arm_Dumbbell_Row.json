@@ -29,25 +29,33 @@
   "id": "One-Arm_Dumbbell_Row",
   "translations": {
     "it": {
-      "name": "Rematore con manubrio a un braccio",
+      "name": "Rematore con manubrio a un braccio in appoggio",
+      "description": "Rinforzo del gran dorsale, dei romboidi e del trapezio medio con appoggio su panca o sedia, che protegge la zona lombare.",
       "instructions": [
-        "Scegli una panca piana e posiziona un manubrio su ciascun lato.",
-        "Appoggia la gamba destra sull'estremità della panca, piega il busto in avanti a partire dalla vita finché la parte superiore del corpo è parallela al pavimento e appoggia la mano destra sull'altra estremità della panca per sostenerti.",
-        "Con la mano sinistra raccogli il manubrio dal pavimento e mantieni il peso tenendo la zona lombare dritta. Il palmo della mano deve essere rivolto verso il busto. Questa sarà la tua posizione di partenza.",
-        "Tira il peso dritto verso il lato del petto, mantenendo il braccio superiore vicino al fianco e il busto fermo. Espira durante questa fase. Suggerimento: concentrati sul contrarre i muscoli della schiena una volta raggiunta la posizione di massima contrazione. Assicurati inoltre che la forza sia generata dai muscoli della schiena e non dalle braccia. Infine, la parte superiore del busto deve rimanere ferma e solo le braccia devono muoversi. Gli avambracci non devono svolgere altro lavoro se non quello di tenere il manubrio; non cercare quindi di sollevare il manubrio usando gli avambracci.",
-        "Abbassa il peso dritto fino alla posizione di partenza. Inspira durante questa fase.",
-        "Ripeti il movimento per il numero di ripetizioni indicato.",
-        "Cambia lato e ripeti con l'altro braccio."
+        "Posiziona un manubrio accanto a una panca (o a una sedia stabile).",
+        "Appoggia sulla panca il ginocchio e la mano dello stesso lato, con la schiena piatta e parallela al pavimento.",
+        "Con l'altra mano afferra il manubrio, braccio teso verso il pavimento e palmo rivolto verso il corpo. Questa è la posizione di partenza.",
+        "Espirando, tira il manubrio verso il fianco portando il gomito indietro vicino al corpo e avvicinando la scapola alla colonna, senza ruotare il tronco.",
+        "Inspirando, riabbassa lentamente il manubrio.",
+        "Esegui 2-3 serie da 10-12 ripetizioni.",
+        "Cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "dorsale",
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "schiena",
-      "forza",
-      "stabilizzazione",
-      "carico-progressivo"
+      "dorsale",
+      "spalla",
+      "rinforzo"
     ]
   }
 }

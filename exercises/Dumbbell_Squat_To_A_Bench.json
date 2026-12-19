@@ -1,9 +1,9 @@
 {
   "name": "Dumbbell Squat To A Bench",
   "force": "push",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": "compound",
-  "equipment": "dumbbell",
+  "equipment": "other",
   "primaryMuscles": [
     "quadriceps"
   ],
@@ -28,23 +28,33 @@
   "id": "Dumbbell_Squat_To_A_Bench",
   "translations": {
     "it": {
-      "name": "Squat su panca con manubri",
+      "name": "Alzarsi e sedersi dalla sedia (sit-to-stand)",
+      "description": "Esercizio funzionale di alzata dalla sedia; rinforza quadricipiti e glutei ed è fondamentale nell'anziano, dopo protesi d'anca o di ginocchio e nella prevenzione delle cadute.",
       "instructions": [
-        "Stai in piedi dritto con una panca piatta dietro di te mentre tieni un manubrio in ciascuna mano (palmi rivolti verso il lato delle gambe).",
-        "Posiziona le gambe con una stance media alla larghezza delle spalle e le punte dei piedi leggermente rivolte verso l'esterno. Mantieni la testa alta in ogni momento, poiché guardare in basso ti farà perdere l'equilibrio, e mantieni anche la schiena dritta. Questa sarà la tua posizione di partenza. Nota: ai fini di questa descrizione utilizzeremo la stance media sopra descritta, che mira a uno sviluppo generale; tuttavia puoi scegliere una qualsiasi delle tre stance discusse nella sezione sulle posizioni dei piedi.",
-        "Inizia ad abbassare lentamente il busto piegando le ginocchia mentre mantieni una postura dritta con la testa alta. Continua a scendere finché non tocchi leggermente la panca dietro di te. Inspira mentre esegui questa parte del movimento. Suggerimento: se hai eseguito l'esercizio correttamente, la parte anteriore delle ginocchia deve formare una linea immaginaria retta con le punte dei piedi, perpendicolare al fronte. Se le ginocchia superano quella linea immaginaria (se vanno oltre le punte dei piedi), stai applicando uno stress eccessivo al ginocchio e l'esercizio è stato eseguito in modo scorretto.",
-        "Inizia a sollevare il bilanciere mentre espiri, spingendo il pavimento principalmente con il tallone del piede mentre distendi nuovamente le gambe e torni alla posizione di partenza.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "In piedi davanti a una sedia stabile (o una panca), con le braccia incrociate sul petto oppure, per aumentare il carico, con un manubrio leggero in ogni mano.",
+        "Piedi alla larghezza delle spalle e leggermente divaricati, sguardo in avanti e schiena dritta. Questa è la posizione di partenza.",
+        "Scendi lentamente portando il bacino indietro e piegando le ginocchia fino a sfiorare la seduta, inspirando; le ginocchia restano allineate con le punte dei piedi.",
+        "Spingi sui talloni ed espira mentre torni in piedi senza aiutarti con le mani (se necessario usa i braccioli).",
+        "Esegui 2-3 serie da 8-15 ripetizioni. Per facilitare usa una seduta più alta."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
       "anca",
-      "controllo-motorio",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

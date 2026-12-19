@@ -25,20 +25,28 @@
   "id": "Overhead_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento sopra la testa",
+      "name": "Allungamento globale del tronco con braccia sopra la testa",
+      "description": "Allungamento della catena anteriore e posteriore del tronco con le braccia in elevazione; esercizio di decompressione e postura.",
       "instructions": [
-        "In piedi, dritto, intreccia le dita e apri i palmi verso il soffitto. Mantieni le spalle abbassate mentre estendi le braccia verso l'alto.",
-        "Per creare un allungamento completo del tronco, tira il coccige verso il basso e stabilizza il tronco mentre lo fai. Allunga i muscoli sia sulla parte anteriore che su quella posteriore del tronco."
+        "In piedi, intreccia le dita e porta le braccia tese sopra la testa con i palmi rivolti verso il soffitto, mantenendo le spalle lontane dalle orecchie.",
+        "Porta il coccige verso il basso e stabilizza l'addome per non inarcare la schiena; allungati verso l'alto per 15-20 secondi respirando lentamente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "mobilita",
+    "regions": [
       "spalla",
-      "postura"
+      "dorsale"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "dorsale",
+      "allungamento"
     ]
   }
 }

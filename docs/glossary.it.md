@@ -9,10 +9,16 @@ garantire coerenza nel catalogo e nella ricerca.
 - **Registro**: italiano standard, impersonale, stile istruzioni tecniche.
   Usare l'infinito o l'imperativo diretto ("Solleva", "Mantieni", "Riporta"),
   non il "tu"/"lei".
-- **Frasi complete**: l'array `translations.it.instructions` deve avere la
-  **stessa lunghezza** e lo **stesso ordine** di `instructions` (1:1).
+- **Istruzioni**: `translations.it.instructions` è una riscrittura clinica
+  indipendente (non una traduzione 1:1 dei passi inglesi). Rivolgersi al
+  paziente con l'imperativo ("Sdraiati supino", "Mantieni 20-30 secondi"),
+  indicare la posizione di partenza, il movimento, il dosaggio tipico e, se
+  utile, il criterio di sicurezza (es. "interrompi se compaiono formicolii").
+- **Descrizione**: `translations.it.description` è una sola frase con scopo
+  clinico e indicazioni principali (es. "Rinforzo dei rotatori esterni…;
+  indicato nella tendinopatia della cuffia dei rotatori").
 - **Nomi esercizio**: usare il nome comune italiano quando esiste
-  (es. *Barbell Glute Bridge → Ponte glutei con bilanciere*); mantenere
+  (es. *Clamshell → Conchiglia (clamshell) in decubito laterale*); il nome descrive il movimento e la posizione, così che il fisioterapista lo trovi cercando il gesto o il distretto; mantenere
   invariati i nomi propri di attrezzi/prodotti e le sigle (es. *EZ*, *TKE*).
 - **Unità**: mantenere le unità originali; non convertire libre/pollici.
 - **Niente inglese residuo**, salvo termini entrati nell'uso tecnico
@@ -113,3 +119,12 @@ competitivo, plyometriche di alto impatto, bodybuilding isolato).
 
 In caso di dubbio: privilegiare la prudenza (`false`) e segnalare con il tag
 `review`.
+
+## Classificazione fisioterapica (`physiotherapy`)
+
+| Campo | Valori |
+|---|---|
+| `regions` (distretto) | cervicale, spalla, gomito, polso-mano, dorsale, lombare, core, anca, ginocchio, caviglia-piede |
+| `goals` (obiettivo) | mobilita, allungamento, rinforzo, controllo-motorio, equilibrio, rilascio-miofasciale, neurodinamica, respirazione, aerobico, pliometria |
+| `position` (posizione del paziente) | supino, prono, decubito-laterale, seduto, in-piedi, quadrupedia, in-ginocchio |
+| tag aggiuntivi | con-operatore, pnf, ritorno-sport |

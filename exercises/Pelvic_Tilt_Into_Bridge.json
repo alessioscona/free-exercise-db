@@ -1,7 +1,7 @@
 {
   "name": "Pelvic Tilt Into Bridge",
   "force": "static",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": "compound",
   "equipment": null,
   "primaryMuscles": [
@@ -21,21 +21,33 @@
   "id": "Pelvic_Tilt_Into_Bridge",
   "translations": {
     "it": {
-      "name": "Retroversione del bacino in ponte",
+      "name": "Retroversione del bacino e ponte vertebra per vertebra",
+      "description": "Controllo motorio della regione lombo-pelvica: retroversione del bacino seguita da sollevamento progressivo della colonna.",
       "instructions": [
-        "Sdraiati con i piedi a terra e i talloni direttamente sotto le ginocchia.",
-        "Solleva verso il soffitto solo il coccige per allungare la zona lombare. (Non sollevare ancora l'intera colonna.) Contrai l'addome.",
-        "Per entrare nel ponte, solleva l'intera colonna tranne il collo."
+        "Sdraiati supino con le ginocchia piegate e i piedi a terra, talloni sotto le ginocchia.",
+        "Appiattisci la zona lombare a terra ruotando il bacino all'indietro (retroversione), contraendo l'addome; solleva solo il coccige.",
+        "Prosegui sollevando la colonna una vertebra alla volta fino alle scapole, poi scendi lentamente nello stesso ordine. Ripeti 8-12 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "anca",
+      "core"
+    ],
+    "goals": [
+      "controllo-motorio",
+      "mobilita"
+    ],
+    "position": "supino",
     "tags": [
       "lombare",
+      "anca",
       "core",
-      "mobilita",
-      "controllo-motorio"
+      "controllo-motorio",
+      "mobilita"
     ]
   }
 }

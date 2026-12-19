@@ -1,7 +1,7 @@
 {
   "name": "Floor Glute-Ham Raise",
   "force": "pull",
-  "level": "intermediate",
+  "level": "expert",
   "mechanic": "isolation",
   "equipment": null,
   "primaryMuscles": [
@@ -25,22 +25,32 @@
   "id": "Floor_Glute-Ham_Raise",
   "translations": {
     "it": {
-      "name": "Glute-ham raise a terra",
+      "name": "Nordic hamstring (eccentrico dei femorali in ginocchio)",
+      "description": "Esercizio eccentrico per i muscoli ischiocrurali con piedi bloccati; riduce in modo documentato il rischio di lesione dei femorali negli sportivi.",
       "instructions": [
-        "Puoi usare un partner per questo esercizio oppure incastrare i piedi sotto qualcosa di stabile.",
-        "Inizia in ginocchio con le cosce e il busto eretti. Se usi un partner, questi ti terrà saldamente i piedi per mantenerti in posizione. Questa sarà la tua posizione di partenza.",
-        "Abbassati estendendo il ginocchio, facendo attenzione a NON flettere le anche mentre vai in avanti.",
-        "Metti le mani davanti a te mentre raggiungi il pavimento. Questo movimento è molto difficile e potresti non riuscire a eseguirlo senza aiuto. Usa le braccia per spingerti leggermente dal pavimento e facilitare il ritorno alla posizione di partenza."
+        "Blocca i piedi sotto un supporto stabile o fatti tenere le caviglie da un compagno.",
+        "In ginocchio su un tappetino, con cosce e busto allineati in verticale. Questa è la posizione di partenza.",
+        "Lasciati cadere in avanti il più lentamente possibile distendendo le ginocchia, senza piegarti all'anca: il corpo resta dritto dalle ginocchia alla testa.",
+        "Quando non riesci più a controllare la discesa, appoggia le mani a terra e spingi leggermente per tornare su. Esegui 1-3 serie da 3-6 ripetizioni, solo nelle fasi avanzate e senza dolore."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-ginocchio",
     "tags": [
       "ginocchio",
-      "eccentrica",
-      "forza",
-      "controllo-motorio"
+      "anca",
+      "rinforzo",
+      "ritorno-sport",
+      "con-operatore"
     ]
   }
 }

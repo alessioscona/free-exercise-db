@@ -20,19 +20,26 @@
   "id": "Standing_Hip_Flexors",
   "translations": {
     "it": {
-      "name": "Allungamento in piedi dei flessori dell'anca",
+      "name": "Allungamento dei flessori dell'anca in piedi",
+      "description": "Allungamento leggero dei flessori dell'anca in stazione eretta; alternativa per chi non può inginocchiarsi.",
       "instructions": [
-        "Stai in piedi dritto con la colonna verticale, il piede sinistro leggermente davanti al destro.",
-        "Piega entrambe le ginocchia e solleva il tallone posteriore da terra mentre spingi l'anca destra in avanti. In questa posizione, tuttavia, non è possibile ottenere un allungamento profondo e completo, perché è difficile rilassare il flessore dell'anca e allo stesso tempo starci in appoggio. Cambia lato."
+        "In piedi con la colonna dritta e il piede sinistro leggermente avanti rispetto al destro.",
+        "Piega entrambe le ginocchia, solleva il tallone posteriore e spingi l'anca destra in avanti contraendo il gluteo. L'allungamento è più leggero rispetto alla versione in ginocchio. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
-      "allungamento",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

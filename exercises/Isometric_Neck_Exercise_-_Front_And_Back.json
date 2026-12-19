@@ -23,22 +23,30 @@
   "id": "Isometric_Neck_Exercise_-_Front_And_Back",
   "translations": {
     "it": {
-      "name": "Esercizio isometrico per il collo - Fronte e retro",
+      "name": "Isometria cervicale in flessione ed estensione",
+      "description": "Rinforzo isometrico dei flessori e degli estensori cervicali contro la resistenza della mano; esercizio di base nel trattamento della cervicalgia.",
       "instructions": [
-        "Con la testa e il collo in posizione neutra (posizione normale con la testa eretta e rivolta in avanti), posiziona entrambe le mani sul lato anteriore della testa.",
-        "Ora spingi delicatamente in avanti mentre contrai i muscoli del collo, resistendo a qualsiasi movimento della testa. Inizia con una tensione lenta e aumentala gradualmente. Mantieni una respirazione normale mentre esegui questa contrazione.",
-        "Mantieni per il numero di secondi consigliato.",
-        "Ora rilascia la tensione lentamente.",
-        "Riposa per il tempo consigliato e ripeti con le mani posizionate sul lato posteriore della testa."
+        "Siediti con il capo in posizione neutra, sguardo in avanti e mento leggermente retratto.",
+        "Appoggia entrambe le mani sulla fronte e spingi la testa in avanti contro le mani, senza permettere alcun movimento del capo.",
+        "Aumenta la forza in modo graduale fino a un'intensità moderata (circa il 30-50% del massimo) e mantieni 5-10 secondi respirando normalmente.",
+        "Rilascia lentamente la tensione.",
+        "Ripeti con le mani dietro la nuca spingendo all'indietro. Esegui 5-10 ripetizioni per direzione."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "cervicale"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "seduto",
     "tags": [
-      "collo",
-      "isometria",
-      "forza",
+      "cervicale",
+      "rinforzo",
       "controllo-motorio"
     ]
   }

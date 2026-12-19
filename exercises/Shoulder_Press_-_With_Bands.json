@@ -1,7 +1,7 @@
 {
   "name": "Shoulder Press - With Bands",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "bands",
   "primaryMuscles": [
@@ -23,20 +23,27 @@
   "id": "Shoulder_Press_-_With_Bands",
   "translations": {
     "it": {
-      "name": "Distensione per le spalle con elastici",
+      "name": "Spinta sopra la testa con elastico",
+      "description": "Rinforzo dei flessori e abduttori della spalla e del dentato anteriore con spinta verticale contro elastico; fase avanzata della riabilitazione di spalla.",
       "instructions": [
-        "Per iniziare, calpesta un elastico in modo che la tensione inizi a braccia distese. Afferra le maniglie e sollevale fino a portare le mani all'altezza delle spalle su ciascun lato.",
-        "Ruota i polsi in modo che i palmi delle mani siano rivolti in avanti. I gomiti devono essere piegati, con braccia e avambracci allineati al busto. Questa è la tua posizione di partenza.",
-        "Mentre espiri, solleva le maniglie fino a estendere completamente le braccia sopra la testa."
+        "In piedi su un elastico, impugna le estremità e porta le mani all'altezza delle spalle.",
+        "Ruota i polsi con i palmi in avanti, gomiti piegati e sotto le mani. Questa è la posizione di partenza.",
+        "Espirando, spingi le mani verso l'alto fino a distendere le braccia sopra la testa senza inarcare la schiena, poi torna lentamente. Esegui 2-3 serie da 8-12 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "forza",
-      "carico-progressivo"
+      "rinforzo"
     ]
   }
 }

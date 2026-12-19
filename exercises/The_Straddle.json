@@ -23,19 +23,26 @@
   "id": "The_Straddle",
   "translations": {
     "it": {
-      "name": "Stretching a V seduto",
+      "name": "Allungamento di adduttori e femorali a gambe divaricate",
+      "description": "Allungamento combinato di adduttori e ischiocrurali da seduti a gambe divaricate.",
       "instructions": [
-        "Inizia in posizione seduta, con il busto eretto. Comincia estendendo le gambe davanti a te a formare una V.",
-        "Con le mani a terra, inclinati in avanti il più possibile. Mantieni per 10-20 secondi."
+        "Siediti a terra con la schiena dritta e le gambe distese e divaricate a V.",
+        "Con le mani a terra davanti a te, inclinati in avanti dalle anche fin dove possibile senza arrotondare la schiena. Mantieni 20-30 secondi."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
       "anca",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

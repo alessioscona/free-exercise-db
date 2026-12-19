@@ -23,18 +23,27 @@
   "translations": {
     "it": {
       "name": "Circonduzioni delle spalle",
+      "description": "Mobilizzazione attiva del cingolo scapolare in tutte le direzioni; indicata per rigidità cervico-dorsale e come attivazione prima degli esercizi di spalla.",
       "instructions": [
-        "Con le spalle rilassate e le braccia appoggiate liberamente lungo i fianchi (o in grembo se sei seduto), ruota delicatamente le spalle in avanti, verso l'alto, indietro e verso il basso.",
-        "Inverti la direzione. Puoi eseguire questo esercizio alternando le spalle o muovendole entrambe contemporaneamente."
+        "Con le spalle rilassate e le braccia lungo i fianchi (o appoggiate sulle cosce se sei seduto), disegna con le spalle ampi cerchi: avanti, in alto, indietro e in basso.",
+        "Ripeti 10 volte, poi inverti il senso di rotazione. Puoi muovere entrambe le spalle insieme o alternarle."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "cervicale"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "seduto",
     "tags": [
       "spalla",
-      "mobilita",
-      "controllo-motorio"
+      "cervicale",
+      "mobilita"
     ]
   }
 }

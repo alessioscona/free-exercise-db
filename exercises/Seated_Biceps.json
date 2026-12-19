@@ -1,7 +1,7 @@
 {
   "name": "Seated Biceps",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": "isolation",
   "equipment": "body only",
   "primaryMuscles": [
@@ -24,20 +24,31 @@
   "id": "Seated_Biceps",
   "translations": {
     "it": {
-      "name": "Allungamento dei bicipiti da seduto",
+      "name": "Allungamento del bicipite (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per il bicipite brachiale con le braccia in estensione dietro il corpo, eseguita con l'operatore.",
       "instructions": [
-        "Siediti sul pavimento con le ginocchia piegate e il partner in piedi dietro di te. Estendi le braccia dritte dietro di te con i palmi rivolti l'uno verso l'altro. Il partner ti terrà i polsi. Questa sarà la posizione di partenza.",
-        "Cerca di flettere i gomiti, mentre il partner impedisce qualsiasi movimento effettivo.",
-        "Dopo 10-20 secondi, rilascia le braccia mentre il partner tira delicatamente i polsi verso l'alto per allungare i bicipiti. Assicurati di avvisare il partner quando l'allungamento è adeguato per prevenire infortuni o allungamenti eccessivi."
+        "Siediti a terra con le ginocchia piegate e l'operatore in piedi dietro di te. Distendi le braccia dietro di te con i palmi che si guardano; l'operatore afferra i polsi.",
+        "Prova a piegare i gomiti per 6-10 secondi mentre l'operatore impedisce il movimento.",
+        "Rilassa: l'operatore solleva delicatamente i polsi per allungare il bicipite e mantiene 20-30 secondi, fermandosi appena lo segnali."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "gomito"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
+      "spalla",
       "gomito",
-      "isometria"
+      "allungamento",
+      "con-operatore",
+      "pnf"
     ]
   }
 }

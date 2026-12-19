@@ -24,20 +24,31 @@
   "id": "Chair_Leg_Extended_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento della gamba estesa sulla sedia",
+      "name": "Estensione del ginocchio da seduto con abduzione della gamba",
+      "description": "Esercizio da seduto che combina estensione attiva del ginocchio (attivazione del quadricipite) e abduzione dell'anca; adatto ad anziani e alle prime fasi del recupero.",
       "instructions": [
-        "Siediti dritto su una sedia e afferra il sedile ai lati.",
-        "Solleva una gamba estendendo il ginocchio e flettendo la caviglia.",
-        "Sposta lentamente quella gamba verso l'esterno il più possibile, poi riportala al centro e abbassala.",
-        "Ripeti con l'altra gamba."
+        "Siediti su una sedia con la schiena dritta e afferra i lati della seduta.",
+        "Distendi un ginocchio sollevando la gamba e porta la punta del piede verso di te.",
+        "Porta lentamente la gamba tesa verso l'esterno fin dove possibile, poi riportala al centro e abbassala.",
+        "Ripeti 10 volte, poi cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "rinforzo",
       "mobilita"
     ]
   }

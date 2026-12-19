@@ -1,7 +1,7 @@
 {
   "name": "Inchworm",
   "force": null,
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "body only",
   "primaryMuscles": [
@@ -23,23 +23,35 @@
   "id": "Inchworm",
   "translations": {
     "it": {
-      "name": "Inchworm",
+      "name": "Camminata sulle mani (inchworm)",
+      "description": "Esercizio dinamico che combina allungamento della catena posteriore e stabilizzazione del tronco e delle spalle.",
       "instructions": [
-        "In piedi con i piedi vicini. Mantenendo le gambe dritte, piegati in avanti e appoggia le mani sul pavimento direttamente davanti a te. Questa sarà la posizione di partenza.",
-        "Inizia camminando lentamente con le mani in avanti, alternando la sinistra e la destra. Durante il movimento, piegati solo a livello dell'anca, mantenendo le gambe dritte.",
-        "Continua fino a quando il corpo è parallelo al terreno in posizione di push-up.",
-        "Ora mantieni le mani ferme e fai lentamente piccoli passi con i piedi, spostandoti solo di pochi centimetri alla volta.",
-        "Continua a camminare fino a quando i piedi sono vicini alle mani, mantenendo le gambe dritte."
+        "In piedi a piedi uniti, fletti il busto in avanti con le gambe tese e appoggia le mani a terra davanti a te.",
+        "Avanza lentamente con le mani, alternandole, flettendo solo l'anca.",
+        "Prosegui finché il corpo è in posizione di piegamento, parallelo al pavimento, senza far cedere il bacino.",
+        "Ora tieni ferme le mani e avvicina i piedi con piccoli passi.",
+        "Continua finché i piedi arrivano vicino alle mani. Ripeti 5-8 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "core",
-      "controllo-motorio",
-      "catena-cinetica"
+      "anca",
+      "spalla"
+    ],
+    "goals": [
+      "mobilita",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "core",
+      "anca",
+      "spalla",
+      "mobilita",
+      "controllo-motorio"
     ]
   }
 }

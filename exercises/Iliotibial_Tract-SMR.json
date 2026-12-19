@@ -21,21 +21,29 @@
   "id": "Iliotibial_Tract-SMR",
   "translations": {
     "it": {
-      "name": "Tratto ileotibiale - SMR",
+      "name": "Auto-massaggio della parte laterale della coscia con foam roller",
+      "description": "Auto-trattamento miofasciale del vasto laterale e della regione della bandelletta ileotibiale; spesso usato nel dolore laterale di ginocchio del runner.",
       "instructions": [
-        "Sdraiati su un fianco, con la gamba inferiore appoggiata su un foam roller tra l'anca e il ginocchio. L'altra gamba può essere incrociata davanti a te.",
-        "Carica sulla gamba inferiore tutto il peso che riesci a tollerare; non è necessario mantenere la gamba inferiore a contatto con il terreno. Assicurati di rilassare i muscoli della gamba che stai allungando.",
-        "Fai scorrere la gamba sul foam roller dall'anca al ginocchio, fermandoti 10-30 secondi nei punti di tensione. Ripeti con la gamba opposta."
+        "Sdraiati sul fianco con il foam roller sotto la coscia, tra anca e ginocchio; la gamba superiore può essere incrociata davanti con il piede a terra per regolare il carico.",
+        "Sposta sul rullo il peso che riesci a tollerare, mantenendo rilassati i muscoli della gamba.",
+        "Scorri lentamente dall'anca al ginocchio soffermandoti 10-30 secondi sui punti di tensione. Cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "mobilita",
+    "regions": [
       "anca",
-      "bassa-intensita"
+      "ginocchio"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "decubito-laterale",
+    "tags": [
+      "anca",
+      "ginocchio",
+      "rilascio-miofasciale"
     ]
   }
 }

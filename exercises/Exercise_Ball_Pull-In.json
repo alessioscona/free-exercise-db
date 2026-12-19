@@ -1,7 +1,7 @@
 {
   "name": "Exercise Ball Pull-In",
   "force": "pull",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "exercise ball",
   "primaryMuscles": [
@@ -23,21 +23,32 @@
   "id": "Exercise_Ball_Pull-In",
   "translations": {
     "it": {
-      "name": "Pull-In con Fitball",
+      "name": "Ginocchia al petto con tibie sulla fitball",
+      "description": "Esercizio avanzato di stabilità del core e del cingolo scapolare in appoggio sulle mani con le gambe su fitball.",
       "instructions": [
-        "Posiziona una fitball nelle vicinanze e sdraiati a terra davanti ad essa con le mani appoggiate al suolo alla larghezza delle spalle in posizione di push-up.",
-        "Ora appoggia la parte inferiore delle tibie sopra la fitball. Suggerimento: a questo punto le gambe devono essere completamente estese con le tibie sopra la palla e la parte superiore del corpo in una posizione simile a un push-up, sostenuta dalle due braccia estese davanti a te. Questa sarà la tua posizione di partenza.",
-        "Mantenendo la schiena completamente dritta e la parte superiore del corpo ferma, tira le ginocchia verso il petto mentre espiri, lasciando che la palla rotoli in avanti sotto le caviglie. Contrai gli addominali e mantieni quella posizione per un secondo.",
-        "Ora distendi lentamente le gambe, riportando la palla alla posizione di partenza mentre inspiri.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Posiziona una fitball dietro di te e mettiti in appoggio sulle mani, poco più larghe delle spalle, come per un piegamento.",
+        "Appoggia le tibie sulla palla con le gambe distese: il corpo forma una linea retta. Questa è la posizione di partenza.",
+        "Mantenendo la schiena dritta, porta le ginocchia verso il petto facendo rotolare la palla sotto le caviglie, espirando; mantieni 1 secondo.",
+        "Distendi lentamente le gambe tornando alla posizione di partenza.",
+        "Esegui 2-3 serie da 8-12 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "core",
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "prono",
     "tags": [
       "core",
-      "stabilizzazione",
+      "spalla",
+      "rinforzo",
       "controllo-motorio"
     ]
   }
