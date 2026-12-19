@@ -1,7 +1,7 @@
 {
   "name": "Groin and Back Stretch",
   "force": "static",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": "compound",
   "equipment": null,
   "primaryMuscles": [
@@ -21,21 +21,31 @@
   "id": "Groin_and_Back_Stretch",
   "translations": {
     "it": {
-      "name": "Stretching per inguine e schiena",
+      "name": "Allungamento di adduttori e schiena a farfalla",
+      "description": "Allungamento dinamico degli adduttori e della zona lombare da seduti con le piante dei piedi unite.",
       "instructions": [
-        "Siediti sul pavimento con le ginocchia piegate e i piedi uniti.",
-        "Intreccia le dita dietro la testa. Questa sarà la tua posizione di partenza.",
-        "Fletti il busto verso il basso, portando i gomiti all'interno delle cosce. Dopo una breve pausa, torna alla posizione di partenza con la testa alta e la schiena dritta. Ripeti per 10-20 ripetizioni."
+        "Siediti a terra con le ginocchia piegate e le piante dei piedi unite (posizione a farfalla).",
+        "Intreccia le dita dietro la nuca. Questa è la posizione di partenza.",
+        "Fletti lentamente il busto in avanti portando i gomiti verso l'interno delle cosce; dopo una breve pausa torna su con la schiena dritta. Ripeti 10-15 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
+    "regions": [
+      "anca",
+      "lombare"
+    ],
+    "goals": [
       "allungamento",
-      "mobilita",
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "anca",
       "lombare",
-      "schiena"
+      "allungamento",
+      "mobilita"
     ]
   }
 }

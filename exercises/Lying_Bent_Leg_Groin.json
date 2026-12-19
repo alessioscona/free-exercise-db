@@ -1,7 +1,7 @@
 {
   "name": "Lying Bent Leg Groin",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": "other",
   "primaryMuscles": [
@@ -21,21 +21,29 @@
   "id": "Lying_Bent_Leg_Groin",
   "translations": {
     "it": {
-      "name": "Allungamento adduttori da supino a gambe flesse",
+      "name": "Allungamento degli adduttori a farfalla da supino (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per gli adduttori con le piante dei piedi unite, eseguita con l'operatore.",
       "instructions": [
-        "Sdraiati supino con le ginocchia flesse e le piante dei piedi premute insieme. Fai in modo che il partner ti tenga le ginocchia. Questa sarà la tua posizione di partenza.",
-        "Cerca di stringere le ginocchia insieme, mentre il partner impedisce qualsiasi movimento.",
-        "Dopo 10-20 secondi, rilascia i muscoli mentre il partner spinge delicatamente le ginocchia verso il pavimento. Assicurati di avvisare chi ti assiste quando lo stretching è adeguato, per prevenire infortuni o allungamenti eccessivi."
+        "Sdraiati supino con le ginocchia piegate e le piante dei piedi unite; l'operatore appoggia le mani sulle ginocchia. Questa è la posizione di partenza.",
+        "Prova a chiudere le ginocchia per 6-10 secondi mentre l'operatore impedisce il movimento.",
+        "Rilassa i muscoli: l'operatore spinge delicatamente le ginocchia verso il pavimento e mantiene 20-30 secondi. Segnala quando l'allungamento è sufficiente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
       "anca",
       "allungamento",
-      "isometria",
-      "bassa-intensita"
+      "con-operatore",
+      "pnf"
     ]
   }
 }

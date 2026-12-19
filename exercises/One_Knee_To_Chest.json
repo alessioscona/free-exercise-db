@@ -25,22 +25,30 @@
   "id": "One_Knee_To_Chest",
   "translations": {
     "it": {
-      "name": "Un ginocchio al petto",
+      "name": "Ginocchio al petto da supino (una gamba)",
+      "description": "Allungamento di gluteo e zona lombare della gamba flessa e del flessore d'anca della gamba distesa.",
       "instructions": [
-        "Inizia sdraiandoti sul pavimento.",
-        "Estendi una gamba dritta e tira l'altro ginocchio verso il petto. Mantieni sotto l'articolazione del ginocchio per proteggere la rotula.",
-        "Tira delicatamente quel ginocchio verso il naso.",
-        "Cambia lato. Questo allunga i glutei e la parte lombare della gamba piegata e il flessore dell'anca della gamba dritta."
+        "Sdraiati supino.",
+        "Distendi una gamba e porta l'altro ginocchio verso il petto, afferrandolo sotto il ginocchio.",
+        "Avvicina delicatamente il ginocchio verso la spalla dello stesso lato.",
+        "Mantieni 20-30 secondi e cambia lato. La gamba distesa deve restare appoggiata a terra."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
       "lombare",
-      "allungamento",
       "anca",
-      "schiena"
+      "allungamento"
     ]
   }
 }

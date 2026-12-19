@@ -21,20 +21,27 @@
   "id": "Calf_Stretch_Hands_Against_Wall",
   "translations": {
     "it": {
-      "name": "Allungamento dei polpacci con le mani contro il muro",
+      "name": "Allungamento del gastrocnemio al muro",
+      "description": "Allungamento del gastrocnemio con la gamba posteriore tesa e il tallone a terra; utile in tendinopatia achillea, fascite plantare e rigidità di caviglia.",
       "instructions": [
-        "Posizionati in piedi di fronte a un muro a circa un metro di distanza. Metti i piedi sfalsati, posizionando un piede in avanti.",
-        "Piegati in avanti e appoggia le mani al muro, mantenendo tallone, anca e testa in linea retta.",
-        "Cerca di mantenere il tallone a terra. Mantieni per 10-20 secondi e poi cambia lato."
+        "In piedi di fronte a un muro, con un piede avanti e uno indietro.",
+        "Appoggia le mani al muro e inclinati in avanti mantenendo il ginocchio posteriore disteso: tallone, anca e testa in linea retta.",
+        "Mantieni il tallone posteriore a terra e la punta rivolta in avanti. Mantieni 20-30 secondi, 2-3 volte per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "allungamento",
-      "caviglia",
-      "mobilita"
+      "caviglia-piede",
+      "allungamento"
     ]
   }
 }

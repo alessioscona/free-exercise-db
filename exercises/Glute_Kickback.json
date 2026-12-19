@@ -24,20 +24,31 @@
   "id": "Glute_Kickback",
   "translations": {
     "it": {
-      "name": "Calcio Indietro per i Glutei",
+      "name": "Estensione dell'anca in quadrupedia con ginocchio flesso",
+      "description": "Rinforzo del grande gluteo in quadrupedia mantenendo stabile la zona lombare; esercizio di base per anca e lombalgia.",
       "instructions": [
-        "Inginocchiati sul pavimento o su un tappetino e piegati in avanti dalla vita con le braccia estese davanti a te (perpendicolari al busto) per assumere una posizione di push-up in ginocchio, ma con le braccia alla larghezza delle spalle. La testa deve guardare in avanti e la piega delle ginocchia deve creare un angolo di 90 gradi tra femorali e polpacci. Questa sarà la tua posizione di partenza.",
-        "Mentre espiri, solleva la gamba destra finché i femorali sono in linea con la schiena, mantenendo la piega a 90 gradi. Contrai i glutei per tutto il movimento e mantieni la contrazione in alto per un secondo. Suggerimento: al termine del movimento la coscia deve essere parallela al pavimento mentre il polpaccio deve esservi perpendicolare.",
-        "Torna alla posizione iniziale inspirando e ora ripeti con la gamba sinistra.",
-        "Continua ad alternare le gambe finché non hai eseguito tutte le ripetizioni consigliate."
+        "Mettiti in quadrupedia (o in appoggio sugli avambracci) con mani sotto le spalle, ginocchia sotto le anche e ginocchia a 90°. Questa è la posizione di partenza.",
+        "Espirando, solleva la gamba destra mantenendo il ginocchio a 90° finché la coscia è in linea con il tronco, senza inarcare la schiena né ruotare il bacino; mantieni 1-2 secondi contraendo il gluteo.",
+        "Torna alla posizione di partenza inspirando e ripeti con la sinistra.",
+        "Alterna le gambe per 2-3 serie da 10-12 ripetizioni per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "lombare"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "quadrupedia",
     "tags": [
       "anca",
-      "stabilizzazione",
+      "lombare",
+      "rinforzo",
       "controllo-motorio"
     ]
   }

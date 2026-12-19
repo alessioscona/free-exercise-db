@@ -1,7 +1,7 @@
 {
   "name": "One Half Locust",
   "force": "static",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": null,
   "primaryMuscles": [
@@ -26,22 +26,34 @@
   "id": "One_Half_Locust",
   "translations": {
     "it": {
-      "name": "Mezza Locusta",
+      "name": "Mezza locusta (allungamento del quadricipite da prono con estensione del tronco)",
+      "description": "Allungamento del quadricipite e del flessore d'anca combinato a un'estensione attiva del tronco da prono.",
       "instructions": [
-        "Sdraiati prono sul pavimento.",
-        "Metti la mano sinistra sotto l'anca sinistra per proteggere l'anca e il pube.",
-        "Piega il ginocchio destro in modo da poter afferrare il piede con la mano destra.",
-        "Solleva il piede in aria e contemporaneamente solleva le spalle dal pavimento. Questo allunga anche il flessore dell'anca destro, il petto e le spalle. Cambia lato. Se non dà fastidio alla schiena, puoi provarlo con entrambe le braccia e le gambe contemporaneamente."
+        "Sdraiati a pancia in giù.",
+        "Metti la mano sinistra sotto l'anca sinistra per proteggere bacino e pube.",
+        "Piega il ginocchio destro e afferra il piede con la mano destra.",
+        "Solleva il piede verso l'alto e contemporaneamente stacca leggermente le spalle da terra. Mantieni 10-20 secondi e cambia lato; evita in caso di dolore lombare."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "anca",
-      "schiena",
-      "postura"
+      "ginocchio",
+      "lombare"
+    ],
+    "goals": [
+      "allungamento",
+      "rinforzo"
+    ],
+    "position": "prono",
+    "tags": [
+      "anca",
+      "ginocchio",
+      "lombare",
+      "allungamento",
+      "rinforzo"
     ]
   }
 }

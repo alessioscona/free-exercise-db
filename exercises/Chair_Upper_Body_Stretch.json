@@ -23,19 +23,26 @@
   "id": "Chair_Upper_Body_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento della parte superiore del corpo sulla sedia",
+      "name": "Allungamento di pettorali e spalle anteriori da seduto con presa allo schienale",
+      "description": "Allungamento dei pettorali e del deltoide anteriore da seduto, con presa sullo schienale della sedia; adatto anche a pazienti anziani o con equilibrio ridotto.",
       "instructions": [
-        "Siediti sul bordo di una sedia, afferrandone lo schienale.",
-        "Distendi le braccia, mantenendo la schiena dritta, e tira la parte superiore del corpo in avanti fino a sentire l'allungamento. Mantieni per 20-30 secondi."
+        "Siediti sul bordo di una sedia stabile e afferra lo schienale dietro di te con entrambe le mani.",
+        "Con le braccia distese e la schiena dritta, porta il busto in avanti aprendo il torace finché senti l'allungamento sulla parte anteriore di spalle e petto. Mantieni 20-30 secondi."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
       "spalla",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

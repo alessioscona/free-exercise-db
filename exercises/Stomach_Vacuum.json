@@ -23,23 +23,31 @@
   "id": "Stomach_Vacuum",
   "translations": {
     "it": {
-      "name": "Vacuum addominale",
+      "name": "Attivazione del trasverso dell'addome (vacuum addominale)",
+      "description": "Contrazione isolata del muscolo trasverso dell'addome con rientro dell'ombelico; base del controllo motorio lombo-pelvico e del recupero post-partum.",
       "instructions": [
-        "Per iniziare, stai dritto con i piedi alla larghezza delle spalle. Metti le mani sui fianchi. Questa è la posizione di partenza.",
-        "Ora inspira lentamente quanta più aria possibile, poi inizia a espirare il più possibile mentre porti la pancia verso l'interno il più possibile e mantieni questa posizione. Cerca di visualizzare l'ombelico che tocca la colonna vertebrale.",
-        "Una contrazione isometrica dura circa 20 secondi. Durante i 20 secondi di mantenimento, cerca di respirare normalmente. Poi inspira e riporta la pancia alla posizione di partenza.",
-        "Una volta acquisita la pratica di questo esercizio, prova a eseguirlo per più di 20 secondi. Suggerimento: puoi arrivare progressivamente fino a 40-60 secondi.",
-        "Ripeti per il numero di serie consigliato."
+        "In piedi (o supino a ginocchia piegate, più facile), con le mani sui fianchi.",
+        "Inspira, poi espira lentamente e porta l'ombelico verso la colonna, come per stringere una cintura in vita, senza trattenere il respiro né muovere il bacino.",
+        "Mantieni la contrazione 10-20 secondi continuando a respirare normalmente.",
+        "Con la pratica, aumenta progressivamente fino a 30-60 secondi.",
+        "Esegui 5-10 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "core",
+      "lombare"
+    ],
+    "goals": [
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "core",
-      "isometria",
-      "controllo-motorio",
-      "respirazione"
+      "lombare",
+      "controllo-motorio"
     ]
   }
 }

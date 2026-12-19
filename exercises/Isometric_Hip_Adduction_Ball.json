@@ -1,0 +1,44 @@
+{
+  "name": "Isometric Hip Adduction with Ball",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "other",
+  "primaryMuscles": [
+    "adductors"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie on your back with knees bent and a ball or pillow between your knees.",
+    "Squeeze the ball with your knees and hold for 5-10 seconds.",
+    "Relax and repeat 10 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Isometric_Hip_Adduction_Ball",
+  "translations": {
+    "it": {
+      "name": "Isometria degli adduttori con palla tra le ginocchia",
+      "description": "Contrazione isometrica degli adduttori stringendo una palla o un cuscino tra le ginocchia; indicata nella pubalgia e nel dolore inguinale e come attivazione del pavimento pelvico.",
+      "instructions": [
+        "Sdraiati supino con le ginocchia piegate e una palla morbida o un cuscino tra le ginocchia.",
+        "Stringi la palla con le ginocchia a un'intensità moderata e indolore, mantenendo 5-10 secondi.",
+        "Rilassa e ripeti 10 volte. Progressione: aumenta la durata o esegui la stessa contrazione durante un ponte gluteo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "supino",
+    "tags": [
+      "anca",
+      "rinforzo"
+    ]
+  }
+}

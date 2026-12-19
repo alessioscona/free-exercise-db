@@ -20,19 +20,26 @@
   "id": "Foot-SMR",
   "translations": {
     "it": {
-      "name": "SMR del piede",
+      "name": "Auto-massaggio della pianta del piede con pallina o rullo",
+      "description": "Auto-trattamento della fascia plantare facendo rotolare una pallina o un piccolo rullo sotto l'arco del piede; indicato nella fascite plantare.",
       "instructions": [
-        "Questo esercizio allunga la fascia dei muscoli del piede. Inizia seduto senza scarpe. Usando un rullo per piedi o un oggetto simile, come un piccolo pezzo di tubo in PVC, appoggia il piede contro il rullo lungo l'arco plantare. Questa sarà la tua posizione di partenza.",
-        "Premi con decisione, facendo rotolare il rullo lungo l'arco del piede. Mantieni per 10-30 secondi, poi cambia piede."
+        "Seduto senza scarpe, appoggia l'arco del piede su una pallina da tennis, un rullo per piedi o una bottiglietta d'acqua (anche congelata). Questa è la posizione di partenza.",
+        "Premi con decisione e fai rotolare il piede dal tallone alle dita, soffermandoti 10-30 secondi sui punti più sensibili. Continua 1-2 minuti, poi cambia piede."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "seduto",
     "tags": [
-      "piede",
-      "mobilita",
-      "allungamento"
+      "caviglia-piede",
+      "rilascio-miofasciale"
     ]
   }
 }

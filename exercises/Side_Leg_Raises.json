@@ -21,21 +21,27 @@
   "id": "Side_Leg_Raises",
   "translations": {
     "it": {
-      "name": "Sollevamenti laterali della gamba",
+      "name": "Slanci laterali della gamba con appoggio",
+      "description": "Mobilizzazione dinamica dell'anca in abduzione e adduzione con appoggio; prepara il lavoro di rinforzo dei glutei.",
       "instructions": [
-        "Posizionati accanto a una sedia, che puoi tenere come supporto. Stai in appoggio su una gamba. Questa sarà la tua posizione di partenza.",
-        "Mantenendo la gamba distesa, sollevala il più possibile verso l'esterno e falla oscillare verso il basso, permettendole di incrociare la gamba opposta.",
-        "Ripeti questo movimento oscillatorio 5-10 volte, aumentando progressivamente il range di movimento."
+        "In piedi accanto a una sedia, tieniti per l'equilibrio e mettiti in appoggio su una gamba.",
+        "Con la gamba libera tesa, portala lateralmente fin dove possibile e poi lasciala oscillare incrociando davanti alla gamba di appoggio.",
+        "Ripeti 10 volte aumentando gradualmente l'ampiezza, poi cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
-      "mobilita",
-      "allungamento",
-      "equilibrio"
+      "mobilita"
     ]
   }
 }

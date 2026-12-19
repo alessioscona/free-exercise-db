@@ -25,22 +25,34 @@
   "id": "Dancers_Stretch",
   "translations": {
     "it": {
-      "name": "Stretching del ballerino",
+      "name": "Rotazione del tronco da seduto con gamba incrociata",
+      "description": "Mobilizzazione in rotazione del rachide dorso-lombare con allungamento del gluteo e dell'anca; posizione da seduto a terra.",
       "instructions": [
-        "Siediti sul pavimento.",
-        "Incrocia la gamba destra sopra la sinistra, mantenendo il ginocchio flesso. La gamba sinistra è distesa e appoggiata al pavimento.",
-        "Appoggia il braccio sinistro sulla gamba destra e la mano destra sul pavimento.",
-        "Ruota il busto verso destra e mantieni per 10-20 secondi. Cambia lato."
+        "Siediti a terra con la schiena dritta.",
+        "Incrocia la gamba destra piegata sopra la sinistra, che resta distesa a terra.",
+        "Appoggia il gomito sinistro all'esterno del ginocchio destro e la mano destra a terra dietro di te.",
+        "Ruota lentamente il busto verso destra, crescendo in altezza con la colonna; mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "schiena",
+    "regions": [
       "lombare",
-      "allungamento",
-      "mobilita"
+      "dorsale",
+      "anca"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "seduto",
+    "tags": [
+      "lombare",
+      "dorsale",
+      "anca",
+      "mobilita",
+      "allungamento"
     ]
   }
 }

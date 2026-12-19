@@ -23,20 +23,31 @@
   "id": "Hug_Knees_To_Chest",
   "translations": {
     "it": {
-      "name": "Ginocchia al petto",
+      "name": "Ginocchia al petto da supino",
+      "description": "Mobilizzazione in flessione del rachide lombare e allungamento dei glutei; posizione antalgica spesso utile nella lombalgia da carico in estensione.",
       "instructions": [
-        "Sdraiati supino e porta entrambe le ginocchia al petto.",
-        "Passa le braccia sotto le ginocchia, non sopra (così facendo eserciteresti troppa pressione sulle articolazioni del ginocchio).",
-        "Tira lentamente le ginocchia verso le spalle. Questo allunga anche i muscoli dei glutei."
+        "Sdraiati supino e porta entrambe le ginocchia verso il petto.",
+        "Afferra le gambe sotto le ginocchia (non sopra, per non comprimere le rotule).",
+        "Avvicina lentamente le ginocchia alle spalle fino a sentire l'allungamento della zona lombare e dei glutei. Mantieni 20-30 secondi, 3 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "anca"
+    ],
+    "goals": [
+      "allungamento",
+      "mobilita"
+    ],
+    "position": "supino",
     "tags": [
       "lombare",
+      "anca",
       "allungamento",
-      "schiena"
+      "mobilita"
     ]
   }
 }

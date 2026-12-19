@@ -1,7 +1,7 @@
 {
   "name": "Posterior Tibialis Stretch",
   "force": "static",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": null,
   "equipment": "other",
   "primaryMuscles": [
@@ -20,20 +20,26 @@
   "id": "Posterior_Tibialis_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento del tibiale posteriore",
+      "name": "Allungamento del tibiale posteriore (eversione della caviglia con cintura)",
+      "description": "Allungamento del tibiale posteriore portando il piede in eversione con una cintura.",
       "instructions": [
-        "In posizione seduta, fai passare una cintura, una corda o un elastico attorno a un piede. Questa è la posizione di partenza.",
-        "Con la gamba estesa e il tallone sollevato da terra, tira la cintura in modo che il piede sia extraruotato, con il lato esterno del piede tirato verso di te. Mantieni per 10-20 secondi, poi cambia lato."
+        "Seduto, fai passare una cintura o un elastico attorno a un piede. Questa è la posizione di partenza.",
+        "Con la gamba distesa e il tallone sollevato da terra, tira la cintura ruotando la pianta del piede verso l'esterno (eversione). Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "caviglia",
-      "piede",
-      "allungamento",
-      "mobilita"
+      "caviglia-piede",
+      "allungamento"
     ]
   }
 }

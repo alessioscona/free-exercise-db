@@ -23,20 +23,27 @@
   "id": "Elbow_Circles",
   "translations": {
     "it": {
-      "name": "Circonduzioni dei gomiti",
+      "name": "Circonduzioni dei gomiti con mani sulle spalle",
+      "description": "Mobilizzazione attiva della spalla e della scapola con le mani appoggiate sulle spalle; esercizio dolce adatto alle fasi iniziali del recupero.",
       "instructions": [
-        "Siediti o resta in piedi con i piedi leggermente divaricati.",
-        "Appoggia le mani sulle spalle con i gomiti all'altezza delle spalle e rivolti verso l'esterno.",
-        "Disegna lentamente un cerchio con i gomiti. Espira quando inizi il cerchio e inspira quando lo completi."
+        "Seduto o in piedi, con i piedi leggermente divaricati.",
+        "Appoggia le mani sulle spalle, con i gomiti all'altezza delle spalle e rivolti verso l'esterno.",
+        "Disegna lentamente ampi cerchi con i gomiti, espirando nella prima metà del cerchio e inspirando nella seconda. Ripeti 10 volte per senso."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "seduto",
     "tags": [
       "spalla",
-      "mobilita",
-      "controllo-motorio"
+      "mobilita"
     ]
   }
 }

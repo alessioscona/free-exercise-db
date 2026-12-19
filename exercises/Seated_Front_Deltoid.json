@@ -1,7 +1,7 @@
 {
   "name": "Seated Front Deltoid",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": "body only",
   "primaryMuscles": [
@@ -23,20 +23,29 @@
   "id": "Seated_Front_Deltoid",
   "translations": {
     "it": {
-      "name": "Deltoide anteriore da seduto",
+      "name": "Allungamento di deltoide anteriore e pettorali (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per la parte anteriore della spalla con le braccia in abduzione orizzontale, eseguita con l'operatore.",
       "instructions": [
-        "Siediti dritto a terra con le gambe piegate, con il partner in piedi dietro di te. Distendi le braccia lateralmente, con i palmi rivolti verso il terreno. Cerca di portarle il più possibile dietro di te, mentre l'assistente ti tiene i polsi. Questa sarà la tua posizione di partenza.",
-        "Mantenendo i gomiti distesi, cerca di portare le braccia in avanti, mentre il partner ti trattiene delicatamente per impedire qualsiasi movimento reale per 10-20 secondi.",
-        "Ora rilascia i muscoli e lascia che il partner aumenti delicatamente l'allungamento su spalle e pettorali. Mantieni per 10-20 secondi."
+        "Siediti a terra con le ginocchia piegate e l'operatore in piedi dietro di te. Apri le braccia tese lateralmente, palmi verso il basso, e portale indietro il più possibile; l'operatore afferra i polsi.",
+        "Mantenendo i gomiti tesi, prova a portare le braccia in avanti per 6-10 secondi mentre l'operatore impedisce il movimento.",
+        "Rilassa: l'operatore aumenta delicatamente l'allungamento su spalle e petto e mantiene 20-30 secondi."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
       "spalla",
-      "isometria"
+      "allungamento",
+      "con-operatore",
+      "pnf"
     ]
   }
 }

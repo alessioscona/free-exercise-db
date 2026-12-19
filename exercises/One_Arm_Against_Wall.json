@@ -20,19 +20,28 @@
   "id": "One_Arm_Against_Wall",
   "translations": {
     "it": {
-      "name": "Allungamento di un braccio contro il muro",
+      "name": "Allungamento del gran dorsale al muro",
+      "description": "Allungamento del gran dorsale e del grande rotondo con il braccio appoggiato al muro; utile per recuperare la flessione della spalla.",
       "instructions": [
-        "In posizione eretta, appoggia un braccio piegato contro un muro o uno stipite.",
-        "Inclina lentamente il corpo verso il braccio fino a sentire un allungamento ai dorsali."
+        "In piedi accanto a un muro o allo stipite di una porta, appoggia l'avambraccio con il gomito piegato più in alto della testa.",
+        "Spostati lentamente con il busto verso il muro, lasciando scendere il torace, finché senti l'allungamento sul fianco e sotto l'ascella. Mantieni 20-30 secondi, 2-3 volte per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "spalla",
-      "mobilita"
+      "dorsale"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "dorsale",
+      "allungamento"
     ]
   }
 }

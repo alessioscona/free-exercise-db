@@ -25,25 +25,35 @@
   "id": "Reverse_Flyes_With_External_Rotation",
   "translations": {
     "it": {
-      "name": "Croci inverse con rotazione esterna",
+      "name": "Aperture da prono con rotazione esterna (esercizio a Y-T)",
+      "description": "Rinforzo combinato di retrattori scapolari e rotatori esterni su panca inclinata; migliora il controllo scapolo-omerale.",
       "instructions": [
-        "Per iniziare, sdraiati su una panca inclinata impostata a 30 gradi con il petto e l'addome premuti contro l'inclinazione.",
-        "Tieni un manubrio in ciascuna mano con i palmi rivolti verso il pavimento. Le braccia devono essere davanti a te in modo che siano perpendicolari all'angolo della panca. Consiglio: i gomiti devono avere una leggera flessione. Le gambe devono rimanere ferme applicando pressione con l'avampiede (i talloni non devono toccare il pavimento). Questa è la posizione di partenza.",
-        "Mantenendo la leggera flessione dei gomiti, allontana i pesi l'uno dall'altro con un movimento ad arco mentre espiri.",
-        "Mentre sollevi il peso, il polso deve ruotare esternamente di 90 gradi in modo da passare da una presa con i palmi verso il basso (prona) a una presa con i palmi rivolti l'uno verso l'altro (neutra). Consiglio: cerca di contrarre le scapole tra loro per ottenere i migliori risultati da questo esercizio.",
-        "Le braccia devono essere sollevate fino a essere all'altezza della testa.",
-        "Percepisci la contrazione e abbassa lentamente i pesi riportandoli alla posizione di partenza mentre inspiri.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Sdraiati a pancia in giù su una panca inclinata a circa 30°, con petto e addome appoggiati.",
+        "Tieni un manubrio leggero in ogni mano, palmi verso il basso, braccia davanti a te con i gomiti leggermente flessi. Questa è la posizione di partenza.",
+        "Espirando, apri le braccia lateralmente descrivendo un arco.",
+        "Durante la salita ruota i polsi verso l'esterno, passando da palmi verso il basso a palmi che si guardano, e avvicina le scapole.",
+        "Sali fino a portare le braccia all'altezza della testa, senza sollevare le spalle verso le orecchie.",
+        "Mantieni 1 secondo e torna lentamente inspirando.",
+        "Esegui 2-3 serie da 10-12 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "dorsale"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "prono",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "controllo-motorio",
-      "forza"
+      "dorsale",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

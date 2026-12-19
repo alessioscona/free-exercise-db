@@ -1,0 +1,48 @@
+{
+  "name": "Wall Slides",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "traps"
+  ],
+  "instructions": [
+    "Stand facing a wall with the little-finger side of your forearms resting on it at shoulder height.",
+    "Slowly slide your forearms up the wall as far as comfortable, keeping your shoulders down.",
+    "Slide back down slowly. Repeat 10 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Wall_Slides",
+  "translations": {
+    "it": {
+      "name": "Scivolamento degli avambracci al muro (wall slide)",
+      "description": "Recupero dell'elevazione della spalla con controllo scapolare, facendo scivolare gli avambracci sul muro; attiva il dentato anteriore e il trapezio inferiore.",
+      "instructions": [
+        "In piedi di fronte a un muro, appoggia il lato ulnare degli avambracci (lato del mignolo) sul muro all'altezza delle spalle, gomiti piegati a 90°.",
+        "Fai scivolare lentamente gli avambracci verso l'alto fin dove è confortevole, mantenendo le spalle basse e una leggera pressione contro il muro.",
+        "Torna lentamente in basso. Ripeti 10-12 volte. Versione facilitata: fai \"camminare\" le dita lungo il muro."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "mobilita",
+      "controllo-motorio"
+    ]
+  }
+}

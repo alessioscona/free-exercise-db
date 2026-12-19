@@ -1,0 +1,46 @@
+{
+  "name": "Toe Raises (Ankle Dorsiflexion)",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Stand with your back against a wall, heels about 15 cm from it.",
+    "Lift your toes and the front of your feet off the floor, keeping your heels down.",
+    "Lower slowly. Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Toe_Raises",
+  "translations": {
+    "it": {
+      "name": "Sollevamento delle punte dei piedi (dorsiflessione in piedi)",
+      "description": "Rinforzo del tibiale anteriore sollevando le punte dei piedi in stazione eretta; utile per il controllo della caviglia nel cammino e nella prevenzione delle cadute.",
+      "instructions": [
+        "In piedi con la schiena appoggiata al muro e i talloni a circa 15 cm dal muro (oppure tenendoti a una sedia).",
+        "Solleva le punte e l'avampiede da terra mantenendo i talloni appoggiati.",
+        "Riabbassa lentamente. Esegui 2-3 serie da 10-15 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rinforzo",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "caviglia-piede",
+      "rinforzo",
+      "equilibrio"
+    ]
+  }
+}

@@ -21,18 +21,27 @@
   "id": "Shoulder_Raise",
   "translations": {
     "it": {
-      "name": "Sollevamento delle spalle",
+      "name": "Elevazione e abbassamento delle spalle",
+      "description": "Mobilizzazione attiva del cingolo scapolare in elevazione e depressione; utile per ridurre la tensione del trapezio superiore e come riscaldamento.",
       "instructions": [
-        "Rilascia le braccia lungo i fianchi e solleva le spalle verso le orecchie, poi riabbassale."
+        "Con le braccia rilassate lungo i fianchi, solleva lentamente le spalle verso le orecchie, mantieni 2 secondi, poi abbassale il più possibile allontanandole dalle orecchie. Ripeti 10-15 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "cervicale",
+      "spalla"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
+      "cervicale",
       "spalla",
-      "mobilita",
-      "controllo-motorio"
+      "mobilita"
     ]
   }
 }

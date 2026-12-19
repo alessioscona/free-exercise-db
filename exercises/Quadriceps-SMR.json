@@ -20,20 +20,28 @@
   "id": "Quadriceps-SMR",
   "translations": {
     "it": {
-      "name": "Auto-rilascio miofasciale dei quadricipiti",
+      "name": "Auto-massaggio del quadricipite con foam roller",
+      "description": "Auto-trattamento miofasciale del quadricipite con foam roller, da prono in appoggio sugli avambracci.",
       "instructions": [
-        "Sdraiati prono a terra con il peso sostenuto dalle mani o dagli avambracci. Posiziona un foam roller sotto una gamba, sui quadricipiti, e mantieni il piede sollevato da terra. Assicurati di rilassare la gamba il più possibile. Questa sarà la tua posizione di partenza.",
-        "Spostando quanto più peso possibile sulla gamba da trattare, fai scorrere il foam roller da sopra il ginocchio a sotto l'anca, mantenendo i punti di tensione per 10-30 secondi. Cambia lato."
+        "Sdraiati a pancia in giù in appoggio sugli avambracci, con il foam roller sotto la coscia e il piede sollevato da terra; rilassa la gamba. Questa è la posizione di partenza.",
+        "Sposta sul rullo il peso che riesci a tollerare e scorri dal ginocchio all'anca, soffermandoti 10-30 secondi sui punti di tensione. Cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "mobilita",
+    "regions": [
       "ginocchio",
       "anca"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "prono",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "rilascio-miofasciale"
     ]
   }
 }

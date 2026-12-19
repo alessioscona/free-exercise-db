@@ -1,0 +1,52 @@
+{
+  "name": "Seated Sciatic Nerve Glide",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "lower back"
+  ],
+  "instructions": [
+    "Sit on a chair with a slight slump.",
+    "Straighten your knee while looking up, then bend the knee while looking down.",
+    "Move smoothly without holding. Repeat 10-15 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Sciatic_Nerve_Glide",
+  "translations": {
+    "it": {
+      "name": "Scivolamento neurodinamico del nervo sciatico da seduto",
+      "description": "Mobilizzazione neurodinamica del nervo sciatico combinando estensione del ginocchio ed estensione del capo; indicata nella lombosciatalgia e nella rigidità neurale della catena posteriore.",
+      "instructions": [
+        "Siediti su una sedia con la schiena leggermente arrotondata e le mani appoggiate sulle cosce.",
+        "Distendi il ginocchio portando la punta del piede verso di te mentre sollevi lo sguardo verso il soffitto; poi piega il ginocchio mentre abbassi il mento verso il petto (tecnica di scivolamento).",
+        "Esegui il movimento in modo fluido, senza mantenere la posizione finale. Ripeti 10-15 volte; interrompi se i sintomi alla gamba aumentano e non si riducono rapidamente."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "lombare",
+      "anca",
+      "ginocchio"
+    ],
+    "goals": [
+      "neurodinamica",
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "lombare",
+      "anca",
+      "ginocchio",
+      "neurodinamica",
+      "mobilita"
+    ]
+  }
+}

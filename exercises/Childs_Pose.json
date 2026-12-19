@@ -24,21 +24,31 @@
   "id": "Childs_Pose",
   "translations": {
     "it": {
-      "name": "Posizione del bambino",
+      "name": "Posizione di riposo in ginocchio (child's pose)",
+      "description": "Allungamento globale del rachide e dei glutei con decompressione lombare; posizione di scarico frequentemente usata nella lombalgia.",
       "instructions": [
-        "Mettiti a quattro zampe, cammina con le mani in avanti.",
-        "Abbassa i glutei fino a sederti sui talloni. Lascia che le braccia si trascinino lungo il pavimento mentre ti siedi indietro per allungare l'intera colonna vertebrale.",
-        "Una volta sistemato sui talloni, porta le mani accanto ai piedi e rilassati. \"Respira\" nella schiena. Appoggia la fronte sul pavimento. Evita questa posizione se hai problemi alle ginocchia."
+        "Parti in quadrupedia e porta le mani in avanti sul pavimento.",
+        "Siediti lentamente sui talloni lasciando scivolare le braccia sul pavimento, così da allungare tutta la colonna.",
+        "Appoggia la fronte a terra, rilassa le spalle e respira profondamente \"nella schiena\" per 30-60 secondi. Evita la posizione in caso di dolore al ginocchio (puoi mettere un cuscino tra glutei e talloni)."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "dorsale"
+    ],
+    "goals": [
+      "allungamento",
+      "mobilita"
+    ],
+    "position": "in-ginocchio",
     "tags": [
       "lombare",
+      "dorsale",
       "allungamento",
-      "mobilita",
-      "respirazione"
+      "mobilita"
     ]
   }
 }

@@ -1,0 +1,44 @@
+{
+  "name": "Sleeper Stretch",
+  "force": null,
+  "level": "intermediate",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie on your affected side with the shoulder and elbow bent to 90 degrees in front of you.",
+    "With the other hand, gently push the forearm towards the floor (internal rotation) until you feel a stretch at the back of the shoulder.",
+    "Hold for 30 seconds and repeat 3 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Sleeper_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento della capsula posteriore della spalla (sleeper stretch)",
+      "description": "Allungamento della capsula posteriore e dei rotatori esterni in decubito laterale; indicato nel deficit di rotazione interna (GIRD) di lanciatori e tennisti.",
+      "instructions": [
+        "Sdraiati sul fianco della spalla da trattare, con spalla e gomito flessi a 90° davanti a te; ruota leggermente il busto all'indietro per non schiacciare la spalla.",
+        "Con l'altra mano spingi delicatamente l'avambraccio verso il pavimento (rotazione interna) finché senti l'allungamento sulla parte posteriore della spalla.",
+        "Mantieni 30 secondi e ripeti 3 volte. Non deve comparire dolore anteriore alla spalla."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "decubito-laterale",
+    "tags": [
+      "spalla",
+      "allungamento"
+    ]
+  }
+}

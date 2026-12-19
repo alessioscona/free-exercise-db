@@ -20,20 +20,30 @@
   "id": "Side-Lying_Floor_Stretch",
   "translations": {
     "it": {
-      "name": "Stretching laterale da sdraiato",
+      "name": "Allungamento della catena laterale in decubito laterale",
+      "description": "Allungamento di tutta la catena laterale (gran dorsale, obliqui, quadrato dei lombi, fascia lata) sdraiati sul fianco.",
       "instructions": [
-        "Inizia sdraiato sul fianco sinistro, flettendo il ginocchio sinistro davanti a te per stabilizzare il busto (usa anche gli addominali per mantenerti eretto).",
-        "Estendi la gamba destra e appoggia il piede destro a terra dietro il sinistro. Estendi il braccio destro sopra la testa e tira delicatamente il polso destro per allungare tutto il lato destro del corpo. Cambia lato."
+        "Sdraiati sul fianco sinistro con il ginocchio sinistro piegato davanti a te per stabilizzare il tronco, mantenendo l'addome attivo.",
+        "Distendi la gamba destra appoggiando il piede a terra dietro la sinistra, porta il braccio destro teso sopra la testa e tira delicatamente il polso per allungare tutto il fianco. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "dorsale",
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "decubito-laterale",
     "tags": [
-      "schiena",
-      "allungamento",
-      "mobilita",
-      "postura"
+      "lombare",
+      "dorsale",
+      "anca",
+      "allungamento"
     ]
   }
 }

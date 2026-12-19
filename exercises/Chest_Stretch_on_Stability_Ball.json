@@ -21,20 +21,27 @@
   "id": "Chest_Stretch_on_Stability_Ball",
   "translations": {
     "it": {
-      "name": "Allungamento pettorali su fitball",
+      "name": "Allungamento del pettorale con gomito sulla fitball",
+      "description": "Allungamento del grande e piccolo pettorale con il braccio in appoggio su fitball; alternativa allo stretching alla porta per la spalla anteriore.",
       "instructions": [
-        "Mettiti a quattro zampe accanto a una fitball.",
-        "Posiziona i gomiti sopra la palla, mantenendo il braccio aperto di lato. Questa sarà la tua posizione di partenza.",
-        "Abbassa il busto verso il pavimento, mantenendo il gomito sopra la palla. Mantieni l'allungamento per 20-30 secondi, poi ripeti con l'altro braccio."
+        "Mettiti in quadrupedia accanto a una fitball.",
+        "Appoggia il gomito e l'avambraccio sulla palla con il braccio aperto lateralmente, all'altezza della spalla.",
+        "Abbassa lentamente il busto verso il pavimento mantenendo il gomito sulla palla, finché senti l'allungamento sul petto. Mantieni 20-30 secondi e ripeti con l'altro braccio."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "quadrupedia",
     "tags": [
       "spalla",
-      "allungamento",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Step-up with Knee Raise",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "body only",
   "primaryMuscles": [
@@ -24,21 +24,31 @@
   "id": "Step-up_with_Knee_Raise",
   "translations": {
     "it": {
-      "name": "Step-up con sollevamento del ginocchio",
+      "name": "Salita sul gradino con sollevamento del ginocchio",
+      "description": "Step-up con flessione dell'anca controlaterale in cima; aggiunge una richiesta di equilibrio monopodalico.",
       "instructions": [
-        "Posizionati in piedi davanti a un box o a una panca di altezza adeguata con i piedi uniti. Questa sarà la tua posizione di partenza.",
-        "Inizia il movimento salendo, appoggiando il piede sinistro sulla sommità della panca. Estendi l'anca e il ginocchio della gamba anteriore per sollevarti sul box. Mentre ti alzi sul box con la gamba sinistra, flette il ginocchio e l'anca destri, portando il ginocchio il più in alto possibile.",
-        "Inverti il movimento per scendere dal box, poi ripeti la sequenza con la gamba opposta."
+        "In piedi davanti a un gradino o una panca di altezza adeguata, piedi uniti.",
+        "Sali appoggiando il piede sinistro sul gradino e distendi anca e ginocchio; in cima solleva il ginocchio destro portando l'anca a 90° e mantieni l'equilibrio 1-2 secondi.",
+        "Scendi con controllo e ripeti con l'altra gamba. Esegui 2-3 serie da 8-10 ripetizioni per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "anca",
+    "regions": [
       "ginocchio",
-      "equilibrio",
-      "forza"
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "rinforzo",
+      "equilibrio"
     ]
   }
 }

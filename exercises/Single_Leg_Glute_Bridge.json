@@ -1,7 +1,7 @@
 {
   "name": "Single Leg Glute Bridge",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "isolation",
   "equipment": "body only",
   "primaryMuscles": [
@@ -24,22 +24,32 @@
   "id": "Single_Leg_Glute_Bridge",
   "translations": {
     "it": {
-      "name": "Ponte per glutei su una gamba",
+      "name": "Ponte gluteo su una gamba",
+      "description": "Progressione monopodalica del ponte; rinforza gluteo e femorali e sollecita la stabilità del bacino.",
       "instructions": [
-        "Sdraiati sul pavimento con i piedi piatti e le ginocchia piegate.",
-        "Solleva una gamba da terra, portando il ginocchio al petto. Questa sarà la posizione di partenza.",
-        "Esegui il movimento spingendo attraverso il tallone, estendendo l'anca verso l'alto e sollevando i glutei da terra.",
-        "Estendi il più possibile, fai una pausa e poi riporta alla posizione di partenza."
+        "Sdraiati supino con le ginocchia piegate e i piedi a terra.",
+        "Solleva una gamba portando il ginocchio verso il petto (o distesa in linea con la coscia). Questa è la posizione di partenza.",
+        "Spingi sul tallone della gamba a terra e solleva il bacino, senza che si inclini da un lato.",
+        "Mantieni 2-3 secondi e scendi lentamente. Esegui 2-3 serie da 8-12 ripetizioni per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "core"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "supino",
     "tags": [
       "anca",
       "core",
-      "stabilizzazione",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

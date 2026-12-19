@@ -1,0 +1,48 @@
+{
+  "name": "Wall Sit",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "glutes"
+  ],
+  "instructions": [
+    "Stand with your back against a wall and feet about 30-50 cm away from it.",
+    "Slide down the wall until your knees are bent to a comfortable angle (up to 90 degrees).",
+    "Hold for 20-45 seconds, then slide back up. Repeat 3-5 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Wall_Sit",
+  "translations": {
+    "it": {
+      "name": "Squat isometrico al muro (wall sit)",
+      "description": "Rinforzo isometrico del quadricipite con la schiena appoggiata al muro; l'angolo di flessione si regola in base alla tolleranza, utile nelle tendinopatie rotulee e nel dolore femoro-rotuleo.",
+      "instructions": [
+        "In piedi con la schiena appoggiata al muro e i piedi a 30-50 cm di distanza, alla larghezza delle anche.",
+        "Scivola lungo il muro piegando le ginocchia fino a un angolo confortevole (da 30° fino a 90°), con le ginocchia allineate ai piedi.",
+        "Mantieni 20-45 secondi, poi risali scivolando lungo il muro. Ripeti 3-5 volte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "rinforzo"
+    ]
+  }
+}

@@ -20,19 +20,27 @@
   "id": "Plank",
   "translations": {
     "it": {
-      "name": "Plank",
+      "name": "Plank frontale sugli avambracci",
+      "description": "Stabilizzazione isometrica del tronco in appoggio su avambracci e punte dei piedi; rinforzo globale del core.",
       "instructions": [
-        "Mettiti in posizione prona sul pavimento, sostenendo il tuo peso sulle punte dei piedi e sugli avambracci. Le braccia sono piegate e direttamente sotto le spalle.",
-        "Mantieni il corpo dritto in ogni momento e mantieni questa posizione il più a lungo possibile. Per aumentare la difficoltà, puoi sollevare un braccio o una gamba."
+        "Appoggia gli avambracci a terra con i gomiti sotto le spalle e distendi le gambe in appoggio sulle punte (versione facilitata: ginocchia a terra).",
+        "Mantieni il corpo in linea retta dalla testa ai talloni, senza far cadere il bacino né sollevarlo, respirando normalmente. Mantieni 10-30 secondi e ripeti 3-5 volte, aumentando gradualmente il tempo."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "core"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "prono",
     "tags": [
       "core",
-      "stabilizzazione",
-      "isometria",
+      "rinforzo",
       "controllo-motorio"
     ]
   }

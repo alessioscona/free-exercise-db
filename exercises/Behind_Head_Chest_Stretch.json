@@ -1,7 +1,7 @@
 {
   "name": "Behind Head Chest Stretch",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
@@ -24,22 +24,30 @@
   "id": "Behind_Head_Chest_Stretch",
   "translations": {
     "it": {
-      "name": "Stretching del petto dietro la testa",
+      "name": "Allungamento dei pettorali con mani dietro la nuca (contrazione-rilassamento con operatore)",
+      "description": "Tecnica di allungamento PNF contrazione-rilassamento per i pettorali, eseguita con l'aiuto del fisioterapista o di un familiare.",
       "instructions": [
-        "Siediti dritto sul pavimento con il partner dietro di te.",
-        "Posiziona le mani dietro la testa e spingi i gomiti indietro il più possibile. Il partner deve tenere i tuoi gomiti. Questa sarà la tua posizione di partenza.",
-        "Tenta delicatamente di tirare i gomiti in avanti con le mani ancora dietro la testa per 10 secondi o più. Il partner deve impedire ai gomiti di muoversi.",
-        "Ora rilascia i muscoli e fai tirare delicatamente i gomiti indietro dal partner fino a dove è confortevole per te. Assicurati di avvisare il partner quando lo stretching è adeguato per evitare allungamenti eccessivi o infortuni."
+        "Siediti a terra con la schiena dritta; l'operatore si posiziona dietro di te.",
+        "Intreccia le mani dietro la nuca e porta i gomiti indietro fin dove possibile; l'operatore afferra i gomiti. Questa è la posizione di partenza.",
+        "Spingi delicatamente i gomiti in avanti per 6-10 secondi mentre l'operatore impedisce il movimento (contrazione isometrica).",
+        "Rilassa i muscoli: l'operatore porta lentamente i gomiti più indietro fino a un allungamento confortevole e mantiene 20-30 secondi. Comunica sempre quando l'allungamento è sufficiente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
       "spalla",
       "allungamento",
-      "mobilita",
-      "bassa-intensita"
+      "con-operatore",
+      "pnf"
     ]
   }
 }

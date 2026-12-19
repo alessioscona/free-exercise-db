@@ -24,21 +24,33 @@
   "id": "Hug_A_Ball",
   "translations": {
     "it": {
-      "name": "Abbraccio della fitball",
+      "name": "Accosciata assistita abbracciando la fitball",
+      "description": "Mobilizzazione di anche, ginocchia e caviglie in accosciata profonda con il sostegno della fitball; allunga adduttori e zona lombare.",
       "instructions": [
-        "Siediti sul pavimento.",
-        "Metti una fitball tra le gambe a cavalcioni e abbassa i fianchi verso il pavimento.",
-        "Abbraccia la palla con le braccia per sostenere il corpo. Regola le gambe in modo che i piedi siano ben appoggiati al pavimento e le ginocchia allineate sopra le caviglie. Mantieni una buona presa sulla palla, così che non rotoli via e non ti faccia cadere all'indietro sui glutei."
+        "Mettiti di fronte a una fitball con i piedi più larghi delle spalle.",
+        "Abbraccia la palla tra le gambe e abbassa lentamente il bacino verso il pavimento.",
+        "Tieni la palla con le braccia per sostenerti, con i piedi ben appoggiati e le ginocchia allineate sopra le caviglie; mantieni 20-30 secondi respirando lentamente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
+    "regions": [
+      "anca",
       "lombare",
-      "allungamento",
-      "schiena",
-      "mobilita"
+      "caviglia-piede"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "anca",
+      "lombare",
+      "caviglia-piede",
+      "mobilita",
+      "allungamento"
     ]
   }
 }

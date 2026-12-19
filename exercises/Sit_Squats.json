@@ -25,21 +25,31 @@
   "id": "Sit_Squats",
   "translations": {
     "it": {
-      "name": "Squat parziale",
+      "name": "Mini squat (accosciata parziale)",
+      "description": "Accosciata parziale con escursione limitata, sopra il parallelo; prima progressione dello squat nella riabilitazione di ginocchio e anca.",
       "instructions": [
-        "Inizia in piedi con i piedi alla larghezza delle spalle. Questa sarà la posizione di partenza.",
-        "Inizia il movimento flettendo le ginocchia e le anche, spingendo indietro il bacino.",
-        "Continua finché non hai eseguito uno squat parziale, rimanendo sopra il parallelismo, quindi inverti rapidamente il movimento fino a tornare alla posizione di partenza. Ripeti per 5-10 ripetizioni."
+        "In piedi, piedi alla larghezza delle spalle (puoi tenerti a una sedia o al piano di lavoro).",
+        "Piega anche e ginocchia portando il bacino indietro, come per sederti, mantenendo le ginocchia allineate con le punte dei piedi.",
+        "Scendi solo per un tratto, senza arrivare al parallelo, e risali in modo controllato. Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
       "anca",
-      "mobilita",
-      "forza"
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

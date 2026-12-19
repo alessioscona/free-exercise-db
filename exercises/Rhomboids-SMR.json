@@ -22,20 +22,28 @@
   "id": "Rhomboids-SMR",
   "translations": {
     "it": {
-      "name": "SMR dei romboidi",
+      "name": "Auto-massaggio della regione dorsale con foam roller",
+      "description": "Auto-trattamento miofasciale dei muscoli interscapolari e paravertebrali dorsali; favorisce anche la mobilità in estensione del tratto toracico.",
       "instructions": [
-        "Sdraiati supino con la schiena sul pavimento. Posiziona un foam roller sotto la parte superiore della schiena e incrocia le braccia davanti a te, protraendo le spalle. Questa sarà la tua posizione di partenza.",
-        "Solleva i fianchi da terra, caricando il peso sul foam roller. Sposta il peso su un lato alla volta, rotolando sulla parte centrale e superiore della schiena. Fermati sui punti di tensione per 10-30 secondi."
+        "Sdraiati supino con il foam roller sotto la parte alta della schiena; incrocia le braccia davanti al petto allontanando le scapole.",
+        "Solleva il bacino e scorri lentamente sulla regione tra le scapole, spostando il peso da un lato all'altro; soffermati 10-30 secondi sui punti più tesi. Non scendere sulla zona lombare."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "dorsale"
+    ],
+    "goals": [
+      "rilascio-miofasciale",
+      "mobilita"
+    ],
+    "position": "supino",
     "tags": [
-      "schiena",
-      "mobilita",
-      "allungamento",
-      "postura"
+      "dorsale",
+      "rilascio-miofasciale",
+      "mobilita"
     ]
   }
 }

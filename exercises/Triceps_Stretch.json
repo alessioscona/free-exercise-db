@@ -21,19 +21,27 @@
   "id": "Triceps_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento per tricipiti",
+      "name": "Allungamento del tricipite sopra la testa",
+      "description": "Allungamento del tricipite brachiale e del gran dorsale con il braccio in massima flessione; richiede buona mobilità di spalla.",
       "instructions": [
-        "Porta la mano dietro la testa, afferra il gomito e tira delicatamente. Mantieni per 10-20 secondi, poi cambia lato."
+        "Porta una mano dietro la testa verso la scapola, afferra il gomito con l'altra mano e spingilo delicatamente verso il basso e dietro. Mantieni 20-30 secondi, poi cambia lato. Evita se il braccio sopra la testa provoca dolore alla spalla."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "gomito",
+    "regions": [
       "spalla",
-      "mobilita"
+      "gomito"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "gomito",
+      "allungamento"
     ]
   }
 }

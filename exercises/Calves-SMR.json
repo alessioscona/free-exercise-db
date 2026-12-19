@@ -20,19 +20,26 @@
   "id": "Calves-SMR",
   "translations": {
     "it": {
-      "name": "Auto-rilascio miofasciale dei polpacci",
+      "name": "Auto-massaggio del polpaccio con foam roller",
+      "description": "Auto-trattamento miofasciale del tricipite surale con foam roller.",
       "instructions": [
-        "Inizia seduto a terra. Posiziona un foam roller sotto la parte inferiore della gamba. L'altra gamba può essere incrociata sopra quella opposta oppure appoggiata a terra, sostenendo parte del tuo peso. Questa sarà la tua posizione di partenza.",
-        "Posiziona le mani ai lati o appena dietro di te e spingi verso il basso per sollevare i fianchi da terra, scaricando gran parte del peso sul muscolo del polpaccio. Fai rotolare dalla parte sotto il ginocchio fino sopra la caviglia, fermandoti sui punti di tensione per 10-30 secondi. Ripeti per l'altra gamba."
+        "Seduto a terra, posiziona il foam roller sotto il polpaccio; l'altra gamba può essere incrociata sopra (più carico) o appoggiata a terra (meno carico). Questa è la posizione di partenza.",
+        "Con le mani a terra dietro di te, solleva il bacino e scorri dal ginocchio alla caviglia, soffermandoti 10-30 secondi sui punti di tensione. Cambia gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
-      "mobilita",
-      "caviglia"
+      "caviglia-piede",
+      "rilascio-miofasciale"
     ]
   }
 }

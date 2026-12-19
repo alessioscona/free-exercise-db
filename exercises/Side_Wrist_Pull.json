@@ -23,19 +23,28 @@
   "id": "Side_Wrist_Pull",
   "translations": {
     "it": {
-      "name": "Trazione laterale del polso",
+      "name": "Allungamento della spalla posteriore e del dorso con trazione del polso",
+      "description": "Allungamento del romboide, del trapezio medio e della spalla posteriore tirando il polso davanti al corpo.",
       "instructions": [
-        "Questo allungamento funziona meglio in piedi. Incrocia il braccio sinistro oltre la linea mediana del corpo e afferra il polso sinistro con la mano destra in basso, all'altezza delle anche. Inizia l'allungamento con il braccio sinistro piegato.",
-        "Estendi lentamente, tira e solleva il braccio fino all'altezza delle spalle, come illustrato. Senti che questo allungamento origina dalla schiena, non dalle spalle, e non tirare troppo sull'articolazione della spalla. Cambia lato."
+        "In piedi, porta il braccio sinistro piegato davanti al corpo e afferra il polso sinistro con la mano destra all'altezza dei fianchi.",
+        "Distendi lentamente il braccio e tiralo verso destra e verso l'alto fino all'altezza della spalla: l'allungamento va percepito tra le scapole, non nell'articolazione della spalla. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "dorsale",
+      "spalla"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
+      "dorsale",
       "spalla",
-      "allungamento",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

@@ -23,19 +23,28 @@
   "id": "Upper_Back-Leg_Grab",
   "translations": {
     "it": {
-      "name": "Allungamento schiena alta e gambe",
+      "name": "Flessione del tronco da seduto abbracciando le cosce",
+      "description": "Allungamento dei muscoli paravertebrali e interscapolari in flessione da seduto.",
       "instructions": [
-        "Da seduto, piegati in avanti per abbracciare le cosce dal basso con entrambe le braccia.",
-        "Mantieni le ginocchia unite e le gambe estese mentre porti il petto verso le ginocchia. Puoi anche allungare i dorsali medi allontanando la schiena dalle ginocchia mentre le abbracci."
+        "Seduto, piegati in avanti e abbraccia le cosce passando le braccia sotto di esse.",
+        "Con le ginocchia unite, porta il petto verso le ginocchia; per allungare la zona tra le scapole spingi la schiena all'indietro mantenendo l'abbraccio. Mantieni 20-30 secondi."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "schiena",
+    "regions": [
+      "dorsale",
       "lombare"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
+    "tags": [
+      "dorsale",
+      "lombare",
+      "allungamento"
     ]
   }
 }

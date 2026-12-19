@@ -1,0 +1,46 @@
+{
+  "name": "Wrist Flexor Stretch",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "forearms"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Hold your arm straight in front of you with the palm facing up.",
+    "With the other hand, gently bend the wrist and fingers back until you feel a stretch on the underside of the forearm.",
+    "Hold for 30 seconds and repeat 3 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Wrist_Flexor_Stretch",
+  "translations": {
+    "it": {
+      "name": "Allungamento dei flessori del polso",
+      "description": "Allungamento dei muscoli flessori dell'avambraccio; indicato nell'epitrocleite (gomito del golfista) e nella rigidità del polso.",
+      "instructions": [
+        "Porta il braccio teso davanti a te con il palmo rivolto verso l'alto.",
+        "Con l'altra mano porta delicatamente all'indietro polso e dita finché senti l'allungamento sulla parte interna dell'avambraccio.",
+        "Mantieni 30 secondi e ripeti 3 volte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "gomito",
+      "polso-mano"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "gomito",
+      "polso-mano",
+      "allungamento"
+    ]
+  }
+}

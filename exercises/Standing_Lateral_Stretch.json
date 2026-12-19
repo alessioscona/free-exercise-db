@@ -22,22 +22,30 @@
   "id": "Standing_Lateral_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento laterale in piedi",
+      "name": "Inclinazione laterale del tronco in piedi",
+      "description": "Allungamento dei muscoli laterali del tronco (quadrato dei lombi, obliqui, gran dorsale) in stazione eretta.",
       "instructions": [
-        "Assumi una posizione con i piedi leggermente più larghi delle anche e le ginocchia leggermente piegate.",
-        "Appoggia la mano destra sull'anca destra per sostenere la colonna.",
-        "Solleva il braccio sinistro in linea verticale e porta la mano sinistra dietro la testa. Mantienila lì mentre inclini il busto verso destra.",
-        "Mantieni il peso distribuito uniformemente su entrambe le gambe (non caricare sull'anca sinistra). Cambia lato."
+        "In piedi, con i piedi poco più larghi delle anche e le ginocchia morbide.",
+        "Appoggia la mano destra sul fianco destro per sostenere la colonna.",
+        "Porta il braccio sinistro in alto e appoggia la mano dietro la testa; inclina il busto verso destra.",
+        "Mantieni il peso distribuito su entrambe le gambe senza spostare il bacino. Mantieni 15-20 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "dorsale"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "schiena",
-      "allungamento",
-      "mobilita",
-      "postura"
+      "lombare",
+      "dorsale",
+      "allungamento"
     ]
   }
 }

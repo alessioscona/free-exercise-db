@@ -1,0 +1,48 @@
+{
+  "name": "Clamshell",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "abductors"
+  ],
+  "instructions": [
+    "Lie on your side with hips and knees bent and feet together.",
+    "Keeping your feet together and pelvis still, lift the top knee as high as you can.",
+    "Lower slowly. Repeat 10-15 times, then switch sides."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Clamshell",
+  "translations": {
+    "it": {
+      "name": "Conchiglia (clamshell) in decubito laterale",
+      "description": "Rinforzo del medio gluteo e dei rotatori esterni dell'anca in decubito laterale; esercizio di base per dolore laterale d'anca, dolore femoro-rotuleo e protesi d'anca.",
+      "instructions": [
+        "Sdraiati sul fianco con anche flesse a circa 45°, ginocchia piegate e piedi uniti; appoggia la testa sul braccio inferiore.",
+        "Mantenendo i piedi a contatto e il bacino fermo (non ruotarlo all'indietro), solleva il ginocchio superiore aprendo le gambe come una conchiglia.",
+        "Mantieni 1-2 secondi e riabbassa lentamente. Esegui 2-3 serie da 10-15 ripetizioni per lato; progressione con elastico sopra le ginocchia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "decubito-laterale",
+    "tags": [
+      "anca",
+      "rinforzo",
+      "controllo-motorio"
+    ]
+  }
+}

@@ -22,15 +22,24 @@
   "id": "Dynamic_Chest_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dinamico dei pettorali",
+      "name": "Aperture dinamiche delle braccia (allungamento dinamico dei pettorali)",
+      "description": "Mobilizzazione dinamica della spalla in abduzione orizzontale; allunga i pettorali e attiva i retrattori della scapola.",
       "instructions": [
-        "In piedi con le mani unite e le braccia estese direttamente davanti a te. Questa sarà la posizione di partenza.",
-        "Mantenendo le braccia distese, porta rapidamente le braccia indietro il più possibile e poi di nuovo in avanti, simile a un movimento esagerato di battito delle mani. Ripeti 5-10 volte, aumentando la velocità."
+        "In piedi, braccia tese davanti a te all'altezza delle spalle, palmi uniti.",
+        "Mantenendo le braccia tese, aprile lateralmente portandole indietro il più possibile senza dolore, poi richiudile davanti. Ripeti 5-10 volte aumentando gradualmente ampiezza e velocità."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
       "mobilita",

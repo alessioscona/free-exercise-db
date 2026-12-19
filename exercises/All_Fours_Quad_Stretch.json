@@ -23,21 +23,31 @@
   "id": "All_Fours_Quad_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento del quadricipite a quattro zampe",
+      "name": "Allungamento del quadricipite in quadrupedia",
+      "description": "Allungamento del quadricipite e dei flessori d'anca in quadrupedia; richiede buon equilibrio e controllo del tronco.",
       "instructions": [
-        "Parti in appoggio su mani e ginocchia, poi solleva una gamba da terra e afferra il piede con la mano.",
-        "Usa la mano per tenere il piede o la caviglia, mantenendo il ginocchio completamente flesso, allungando i quadricipiti e i flessori dell'anca.",
-        "Concentrati sull'estensione dell'anca, spingendo il bacino verso il pavimento. Mantieni per 10-20 secondi, poi cambia lato."
+        "Mettiti in quadrupedia, solleva una gamba da terra e afferra il piede con la mano dello stesso lato.",
+        "Mantieni il ginocchio completamente piegato per allungare quadricipite e flessori d'anca.",
+        "Spingi le anche in avanti verso il pavimento senza inarcare la schiena. Mantieni 15-20 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "anca",
+    "regions": [
       "ginocchio",
-      "mobilita"
+      "anca"
+    ],
+    "goals": [
+      "allungamento",
+      "equilibrio"
+    ],
+    "position": "quadrupedia",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "allungamento",
+      "equilibrio"
     ]
   }
 }

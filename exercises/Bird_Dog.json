@@ -1,0 +1,54 @@
+{
+  "name": "Bird Dog",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "abdominals",
+    "shoulders"
+  ],
+  "instructions": [
+    "Start on your hands and knees with a neutral spine.",
+    "Slowly extend one arm forward and the opposite leg back, keeping your back flat and pelvis level.",
+    "Hold for 5-10 seconds, return and switch sides. Repeat 8-10 times per side."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Bird_Dog",
+  "translations": {
+    "it": {
+      "name": "Bird dog (estensione di braccio e gamba opposti in quadrupedia)",
+      "description": "Stabilizzazione lombo-pelvica in quadrupedia con estensione di braccio e gamba controlaterali; tra i principali esercizi di stabilità lombare (McGill).",
+      "instructions": [
+        "Mettiti in quadrupedia con mani sotto le spalle, ginocchia sotto le anche e schiena in posizione neutra.",
+        "Distendi lentamente un braccio in avanti e la gamba opposta indietro, mantenendo la schiena piatta e il bacino orizzontale (immagina un bicchiere d'acqua sulla schiena). Versione facilitata: muovi solo la gamba.",
+        "Mantieni 5-10 secondi, torna e cambia lato. Esegui 8-10 ripetizioni per lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "core",
+      "lombare",
+      "anca"
+    ],
+    "goals": [
+      "controllo-motorio",
+      "rinforzo"
+    ],
+    "position": "quadrupedia",
+    "tags": [
+      "core",
+      "lombare",
+      "anca",
+      "controllo-motorio",
+      "rinforzo"
+    ]
+  }
+}

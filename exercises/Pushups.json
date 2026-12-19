@@ -1,7 +1,7 @@
 {
   "name": "Pushups",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "body only",
   "primaryMuscles": [
@@ -25,22 +25,30 @@
   "id": "Pushups",
   "translations": {
     "it": {
-      "name": "Piegamenti",
+      "name": "Piegamenti sulle braccia",
+      "description": "Rinforzo di pettorali, tricipiti, deltoide anteriore e dentato anteriore con stabilizzazione del tronco; fase avanzata del recupero dell'arto superiore.",
       "instructions": [
-        "Sdraiati a terra prono e posiziona le mani a circa 90 cm di distanza, mantenendo il busto sollevato a braccia distese.",
-        "Poi abbassati fino a quando il petto quasi tocca il pavimento, inspirando.",
-        "Ora espira e spingi la parte superiore del corpo di nuovo alla posizione di partenza contraendo i pettorali.",
-        "Dopo una breve pausa nella posizione alta di contrazione, puoi iniziare ad abbassarti di nuovo per tutte le ripetizioni necessarie."
+        "Appoggia le mani a terra poco più larghe delle spalle e distendi le gambe dietro: il corpo deve formare una linea retta (versione facilitata: ginocchia a terra).",
+        "Inspirando, piega i gomiti a circa 45° dal tronco e scendi finché il petto è vicino al pavimento, senza far cedere il bacino.",
+        "Espirando, spingi fino a distendere le braccia.",
+        "Esegui 2-3 serie da 6-15 ripetizioni in base alla tolleranza."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "core"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "prono",
     "tags": [
       "spalla",
-      "forza",
-      "catena-cinetica",
-      "core"
+      "core",
+      "rinforzo"
     ]
   }
 }

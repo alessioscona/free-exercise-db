@@ -1,7 +1,7 @@
 {
   "name": "Lying Prone Quadriceps",
   "force": null,
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": "body only",
   "primaryMuscles": [
@@ -22,21 +22,32 @@
   "id": "Lying_Prone_Quadriceps",
   "translations": {
     "it": {
-      "name": "Allungamento dei quadricipiti in posizione prona",
+      "name": "Allungamento del quadricipite da prono (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per il quadricipite e i flessori d'anca da prono, eseguita con l'operatore.",
       "instructions": [
-        "Sdraiati prono a terra con il partner in ginocchio accanto a te. Fletti un ginocchio e solleva quella gamba da terra, cercando di toccare i glutei con il piede. Il partner deve tenere il ginocchio e la caviglia. Questa sarà la posizione di partenza.",
-        "Cerca di estendere il ginocchio mentre il partner impedisce qualsiasi movimento effettivo.",
-        "Dopo 10-20 secondi, rilascia i muscoli mentre il partner spinge delicatamente il piede verso i glutei, allungando ulteriormente i quadricipiti e i flessori dell'anca.",
-        "Dopo 10-20 secondi, cambia lato."
+        "Sdraiati a pancia in giù con l'operatore accanto a te. Piega un ginocchio portando il piede verso il gluteo; l'operatore tiene ginocchio e caviglia. Questa è la posizione di partenza.",
+        "Prova a distendere il ginocchio per 6-10 secondi mentre l'operatore impedisce il movimento.",
+        "Rilassa: l'operatore porta delicatamente il piede verso il gluteo e mantiene 20-30 secondi.",
+        "Cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "prono",
     "tags": [
-      "allungamento",
+      "ginocchio",
       "anca",
-      "isometria"
+      "allungamento",
+      "con-operatore",
+      "pnf"
     ]
   }
 }

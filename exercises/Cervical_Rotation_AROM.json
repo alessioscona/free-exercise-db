@@ -1,0 +1,46 @@
+{
+  "name": "Neck Rotation (Active Range of Motion)",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "neck"
+  ],
+  "secondaryMuscles": [
+    "traps"
+  ],
+  "instructions": [
+    "Sit tall with your shoulders relaxed.",
+    "Slowly turn your head to one side as far as is comfortable, then return to the centre and turn to the other side.",
+    "Repeat 10 times to each side."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Cervical_Rotation_AROM",
+  "translations": {
+    "it": {
+      "name": "Rotazione attiva del collo",
+      "description": "Mobilizzazione attiva del rachide cervicale in rotazione entro il range libero da dolore; indicata nella rigidità cervicale e dopo colpo di frusta.",
+      "instructions": [
+        "Siediti con la schiena dritta e le spalle rilassate, mento leggermente retratto.",
+        "Ruota lentamente la testa da un lato fin dove è confortevole, torna al centro e ruota dall'altro lato, senza inclinare il capo.",
+        "Ripeti 10 volte per lato. Puoi aggiungere una leggera sovrapressione con la mano a fine movimento se indicato dal fisioterapista."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "cervicale"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "cervicale",
+      "mobilita"
+    ]
+  }
+}

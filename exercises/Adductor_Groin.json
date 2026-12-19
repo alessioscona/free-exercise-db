@@ -22,21 +22,30 @@
   "id": "Adductor_Groin",
   "translations": {
     "it": {
-      "name": "Adduttori/Inguine",
+      "name": "Allungamento degli adduttori da supino (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per gli adduttori con le gambe sollevate e divaricate, eseguita con l'operatore.",
       "instructions": [
-        "Sdraiati supino con i piedi sollevati verso il soffitto.",
-        "Fai tenere i piedi o le caviglie al tuo partner. Abduci le gambe il più possibile. Questa sarà la tua posizione di partenza.",
-        "Cerca di stringere le gambe tra loro per 10 secondi o più, mentre il partner te lo impedisce.",
-        "Ora rilassa i muscoli delle gambe mentre il partner allontana i tuoi piedi, allungando quanto è confortevole per te. Assicurati di avvisare il partner quando l'allungamento è sufficiente, per evitare uno stiramento eccessivo o infortuni."
+        "Sdraiati supino con le gambe sollevate verso il soffitto.",
+        "L'operatore afferra piedi o caviglie; divarica le gambe fin dove possibile. Questa è la posizione di partenza.",
+        "Prova a chiudere le gambe per 6-10 secondi mentre l'operatore impedisce il movimento.",
+        "Rilassa i muscoli: l'operatore divarica delicatamente le gambe fino a un allungamento confortevole e mantiene 20-30 secondi. Comunica sempre quando l'allungamento è sufficiente."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
-      "allungamento",
       "anca",
-      "mobilita"
+      "allungamento",
+      "con-operatore",
+      "pnf"
     ]
   }
 }

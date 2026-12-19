@@ -1,0 +1,44 @@
+{
+  "name": "Tendon Gliding Exercises",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "forearms"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Start with your fingers straight.",
+    "Move slowly through these positions: hook fist, full fist, straight fist (tabletop), and back to straight fingers.",
+    "Hold each position for 3-5 seconds. Repeat the sequence 10 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Tendon_Gliding",
+  "translations": {
+    "it": {
+      "name": "Scivolamento tendineo delle dita (tendon gliding)",
+      "description": "Sequenza di posizioni delle dita che fa scorrere i tendini flessori; indicata nella sindrome del tunnel carpale, dopo fratture di polso e nella rigidità della mano.",
+      "instructions": [
+        "Seduto con il gomito appoggiato sul tavolo e la mano in verticale, dita distese.",
+        "Passa lentamente attraverso le posizioni: pugno ad uncino (dita piegate solo nelle falangi distali), pugno completo, pugno dritto (dita piegate alle nocche e distese, \"a tavolino\") e ritorno a dita distese.",
+        "Mantieni ogni posizione 3-5 secondi. Ripeti la sequenza 10 volte, 3-5 volte al giorno."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "polso-mano"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "polso-mano",
+      "mobilita"
+    ]
+  }
+}

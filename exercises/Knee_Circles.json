@@ -24,20 +24,29 @@
   "id": "Knee_Circles",
   "translations": {
     "it": {
-      "name": "Cerchi con le ginocchia",
+      "name": "Circonduzioni delle ginocchia in piedi",
+      "description": "Mobilizzazione dolce di ginocchia e caviglie in stazione eretta; utile come riscaldamento.",
       "instructions": [
-        "Stai in piedi con le gambe unite e le mani ai fianchi.",
-        "Ora muovi le ginocchia con un movimento circolare mentre respiri normalmente.",
-        "Ripeti per il numero raccomandato di ripetizioni."
+        "In piedi con le gambe unite, le ginocchia leggermente piegate e le mani sulle ginocchia o sui fianchi.",
+        "Disegna con le ginocchia piccoli cerchi lenti respirando normalmente.",
+        "Esegui 10 cerchi per senso."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "caviglia-piede"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
-      "mobilita",
-      "controllo-motorio"
+      "caviglia-piede",
+      "mobilita"
     ]
   }
 }

@@ -23,19 +23,28 @@
   "id": "Chair_Lower_Back_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento lombare sulla sedia",
+      "name": "Inclinazione laterale del tronco da seduto",
+      "description": "Allungamento del quadrato dei lombi e dei muscoli laterali del tronco da seduto; adatto a pazienti con equilibrio ridotto.",
       "instructions": [
-        "Siediti dritto su una sedia.",
-        "Piega su un lato con il braccio sopra la testa. Puoi tenerti alla sedia con la mano libera.",
-        "Mantieni per 10 secondi, poi ripeti dall'altro lato."
+        "Siediti su una sedia con la schiena dritta e i piedi appoggiati.",
+        "Porta un braccio sopra la testa e inclina il tronco dal lato opposto; con la mano libera tieniti alla sedia.",
+        "Mantieni 15-20 secondi e ripeti dall'altro lato, 2-3 volte per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
+    "regions": [
+      "lombare"
+    ],
+    "goals": [
       "allungamento",
-      "schiena",
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "lombare",
+      "allungamento",
       "mobilita"
     ]
   }

@@ -23,20 +23,27 @@
   "id": "Side_Lying_Groin_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dell'inguine in decubito laterale",
+      "name": "Allungamento di adduttori e femorali in decubito laterale",
+      "description": "Allungamento dell'interno coscia e dei femorali sdraiati sul fianco, con intensità regolabile.",
       "instructions": [
-        "Inizia sdraiato sul fianco destro e piega il ginocchio destro davanti a te per stabilizzare il busto.",
-        "Appoggia la testa sulla mano destra o sulla spalla. Solleva la gamba sinistra verso l'alto e afferrala dietro il ginocchio (più facile) o per il piede (più difficile).",
-        "Tira il ginocchio sinistro verso la spalla sinistra e contemporaneamente spingi il piede o il ginocchio verso il pavimento. Per intensificare questo allungamento, estendi la gamba sinistra. Cambia lato."
+        "Sdraiati sul fianco destro con il ginocchio destro piegato davanti a te per stabilizzare il tronco.",
+        "Appoggia la testa sulla mano destra. Solleva la gamba sinistra e afferrala dietro il ginocchio (più facile) o al piede (più difficile).",
+        "Porta il ginocchio sinistro verso la spalla sinistra; per intensificare distendi la gamba. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "decubito-laterale",
     "tags": [
       "anca",
-      "allungamento",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

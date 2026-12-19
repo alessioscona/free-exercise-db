@@ -22,21 +22,28 @@
   "id": "Lateral_Raise_-_With_Bands",
   "translations": {
     "it": {
-      "name": "Alzate laterali con elastici",
+      "name": "Abduzione di spalla con elastico",
+      "description": "Rinforzo del deltoide medio con elastico sotto i piedi; la resistenza progressiva dell'elastico è ben tollerata nelle fasi di recupero.",
       "instructions": [
-        "Per iniziare, mettiti in piedi su un elastico in modo che la tensione inizi a braccia distese. Afferra le maniglie con una presa prona (palmi rivolti verso le cosce) leggermente più stretta della larghezza delle spalle. Le maniglie devono appoggiarsi ai lati delle cosce. Le braccia devono essere estese con una leggera flessione dei gomiti e la schiena dritta. Questa sarà la tua posizione di partenza.",
-        "Usa le spalle per sollevare le maniglie lateralmente mentre espiri. Continua a sollevare le maniglie finché non sono leggermente sopra il parallelo. Suggerimento: mentre sollevi le maniglie, inclina leggermente la mano come se stessi versando dell'acqua e mantieni le braccia estese. Inoltre, mantieni il busto fermo e fermati per un secondo in cima al movimento.",
-        "Abbassa lentamente le maniglie riportandole alla posizione di partenza. Inspira durante questa fase del movimento.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "In piedi su un elastico, impugna le estremità con le braccia lungo i fianchi, gomiti leggermente flessi e schiena dritta.",
+        "Espirando, solleva le braccia lateralmente fino all'altezza delle spalle mantenendo il tronco fermo; fai una pausa di 1 secondo.",
+        "Inspirando, riabbassa lentamente le braccia controllando l'elastico.",
+        "Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "forza",
-      "carico-progressivo"
+      "rinforzo"
     ]
   }
 }

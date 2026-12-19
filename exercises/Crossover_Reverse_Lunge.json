@@ -27,21 +27,33 @@
   "id": "Crossover_Reverse_Lunge",
   "translations": {
     "it": {
-      "name": "Affondo inverso incrociato",
+      "name": "Affondo indietro con rotazione del tronco",
+      "description": "Affondo posteriore dinamico con rotazione del busto verso la gamba anteriore; migliora mobilità di anca e rachide toracico e il controllo del ginocchio.",
       "instructions": [
-        "In piedi con i piedi alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
-        "Esegui un affondo indietro portando un piede dietro e flettendo l'anca e il ginocchio anteriore. Durante il movimento, ruota il busto sopra la gamba anteriore.",
-        "Dopo una breve pausa, riporta alla posizione di partenza e ripeti dall'altro lato, proseguendo in modo alternato."
+        "In piedi, piedi alla larghezza delle spalle.",
+        "Fai un passo indietro piegando anche e ginocchio anteriore in un affondo; contemporaneamente ruota il busto verso la gamba anteriore. Il ginocchio anteriore resta allineato sopra il piede.",
+        "Dopo una breve pausa torna in piedi e ripeti dall'altro lato, alternando per 8-10 ripetizioni per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "ginocchio",
+      "dorsale"
+    ],
+    "goals": [
+      "mobilita",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
+      "ginocchio",
+      "dorsale",
       "mobilita",
-      "allungamento",
-      "equilibrio"
+      "controllo-motorio"
     ]
   }
 }

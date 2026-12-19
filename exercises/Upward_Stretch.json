@@ -23,17 +23,28 @@
   "id": "Upward_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento verso l'alto",
+      "name": "Allungamento in elevazione delle braccia",
+      "description": "Allungamento globale degli arti superiori e del tronco in elevazione; favorisce l'escursione della spalla in flessione e l'estensione dorsale.",
       "instructions": [
-        "Estendi entrambe le mani dritte sopra la testa, con i palmi uniti.",
-        "Spingi lentamente le mani verso l'alto e indietro, mantenendo la schiena dritta."
+        "Porta entrambe le braccia tese sopra la testa con i palmi a contatto.",
+        "Spingi lentamente le mani verso l'alto e leggermente indietro mantenendo la schiena dritta e l'addome attivo, senza inarcare la zona lombare. Mantieni 15-20 secondi."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "dorsale"
+    ],
+    "goals": [
+      "allungamento",
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
+      "dorsale",
       "allungamento",
       "mobilita"
     ]

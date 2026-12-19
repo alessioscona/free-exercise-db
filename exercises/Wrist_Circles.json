@@ -21,20 +21,27 @@
   "id": "Wrist_Circles",
   "translations": {
     "it": {
-      "name": "Circonduzioni del polso",
+      "name": "Circonduzioni dei polsi",
+      "description": "Mobilizzazione attiva del polso in tutte le direzioni; indicata dopo immobilizzazione o fratture di polso e come riscaldamento.",
       "instructions": [
-        "Inizia in piedi, dritto, con i piedi alla larghezza delle spalle. Solleva le braccia ai lati finché non sono completamente estese e parallele al pavimento, a un'altezza allineata con le spalle. Suggerimento: il busto e le braccia devono formare la lettera \"T\". I palmi devono essere rivolti verso il basso. Questa è la posizione di partenza.",
-        "Mantenendo tutto il corpo fermo tranne i polsi, inizia a ruotare entrambi i polsi in avanti con un movimento circolare. Suggerimento: immagina di disegnare cerchi usando le mani come pennello. Respira normalmente durante l'esecuzione di questo esercizio.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Seduto o in piedi, porta le braccia davanti a te o lateralmente all'altezza delle spalle (oppure appoggia gli avambracci su un tavolo), palmi verso il basso.",
+        "Mantenendo fermi braccia e avambracci, disegna con le mani ampi cerchi lenti.",
+        "Esegui 10 cerchi in un senso e 10 nell'altro."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "polso-mano"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "polso",
-      "mobilita",
-      "bassa-intensita"
+      "polso-mano",
+      "mobilita"
     ]
   }
 }

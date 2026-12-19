@@ -1,0 +1,44 @@
+{
+  "name": "Ankle Eversion with Band",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit with your leg straight and a band looped around the forefoot, anchored to the inside.",
+    "Turn the sole of your foot outward against the band without rotating the leg.",
+    "Return slowly. Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Ankle_Band_Eversion",
+  "translations": {
+    "it": {
+      "name": "Eversione della caviglia con elastico",
+      "description": "Rinforzo dei muscoli peronieri con elastico; esercizio chiave nella riabilitazione della distorsione laterale di caviglia e dell'instabilità cronica.",
+      "instructions": [
+        "Seduto con la gamba distesa, fai passare un elastico attorno all'avampiede e fissalo verso l'interno (al piede del tavolo o sotto l'altro piede).",
+        "Ruota la pianta del piede verso l'esterno contro la resistenza dell'elastico, senza ruotare la gamba.",
+        "Torna lentamente. Esegui 2-3 serie da 10-15 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "seduto",
+    "tags": [
+      "caviglia-piede",
+      "rinforzo"
+    ]
+  }
+}

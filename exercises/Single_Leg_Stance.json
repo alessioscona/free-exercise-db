@@ -1,0 +1,53 @@
+{
+  "name": "Single Leg Stance",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "quadriceps"
+  ],
+  "instructions": [
+    "Stand next to a counter or chair for safety.",
+    "Lift one foot off the floor and balance on the other leg.",
+    "Hold for 30 seconds, then switch legs. Repeat 3 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Single_Leg_Stance",
+  "translations": {
+    "it": {
+      "name": "Equilibrio monopodalico",
+      "description": "Allenamento dell'equilibrio statico su una gamba; esercizio cardine nella prevenzione delle cadute, dopo distorsioni di caviglia e nella riabilitazione di ginocchio e anca.",
+      "instructions": [
+        "In piedi accanto al piano di lavoro o a una sedia stabile, per sicurezza.",
+        "Solleva un piede da terra e mantieni l'equilibrio sull'altra gamba con il ginocchio leggermente morbido e il bacino orizzontale.",
+        "Mantieni 30 secondi, poi cambia gamba; ripeti 3 volte. Progressioni: occhi chiusi, superficie morbida (cuscino), movimenti delle braccia o del capo."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "caviglia-piede",
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "equilibrio",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "caviglia-piede",
+      "ginocchio",
+      "anca",
+      "equilibrio",
+      "controllo-motorio"
+    ]
+  }
+}

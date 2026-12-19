@@ -1,0 +1,44 @@
+{
+  "name": "Short Arc Quad",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "other",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie on your back with a rolled towel or foam roller under your knee.",
+    "Straighten the knee by lifting your heel off the floor, keeping the back of the knee on the roll.",
+    "Hold for 3-5 seconds and lower slowly. Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Short_Arc_Quad",
+  "translations": {
+    "it": {
+      "name": "Estensione del ginocchio su rullo (short arc quad)",
+      "description": "Rinforzo del quadricipite negli ultimi gradi di estensione con un rullo sotto il ginocchio; indicato nelle prime fasi della riabilitazione e nel recupero dell'estensione completa.",
+      "instructions": [
+        "Sdraiati supino con un rullo, una bottiglia o un asciugamano arrotolato sotto il ginocchio.",
+        "Distendi completamente il ginocchio sollevando il tallone da terra, mantenendo il retro del ginocchio appoggiato sul rullo.",
+        "Mantieni 3-5 secondi e riabbassa lentamente. Esegui 2-3 serie da 10-15 ripetizioni; progressione con cavigliera."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "supino",
+    "tags": [
+      "ginocchio",
+      "rinforzo"
+    ]
+  }
+}

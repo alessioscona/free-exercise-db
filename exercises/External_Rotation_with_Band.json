@@ -23,23 +23,29 @@
   "id": "External_Rotation_with_Band",
   "translations": {
     "it": {
-      "name": "Rotazione Esterna con Elastico",
+      "name": "Rotazione esterna di spalla con elastico (gomito al fianco)",
+      "description": "Rinforzo dei rotatori esterni (sottospinoso, piccolo rotondo) con elastico; esercizio cardine nella riabilitazione della cuffia dei rotatori e nell'instabilità di spalla.",
       "instructions": [
-        "Fissa l'elastico attorno a un palo. L'elastico deve trovarsi alla stessa altezza del gomito. Mettiti in piedi con il fianco sinistro rivolto verso l'elastico, a un paio di passi di distanza.",
-        "Afferra l'estremità dell'elastico con la mano destra e mantieni il gomito ben premuto contro il fianco. Si consiglia di tenere un cuscinetto o un foam roller in posizione con il gomito per mantenerlo saldamente in sede.",
-        "Con il braccio in posizione, il gomito deve essere flesso a 90 gradi con la mano che raggiunge la parte anteriore del busto. Questa sarà la tua posizione di partenza.",
-        "Esegui il movimento ruotando il braccio con un movimento a rovescio, mantenendo il gomito in sede.",
-        "Continua il più possibile, fai una pausa, poi riporta alla posizione di partenza."
+        "Fissa l'elastico all'altezza del gomito e mettiti di fianco al punto di ancoraggio, con il lato sinistro rivolto verso di esso.",
+        "Afferra l'elastico con la mano destra tenendo il gomito aderente al fianco; un asciugamano arrotolato tra gomito e tronco aiuta a mantenere la posizione.",
+        "Gomito piegato a 90° con la mano davanti all'addome: questa è la posizione di partenza.",
+        "Ruota l'avambraccio verso l'esterno allontanando la mano dall'addome, senza staccare il gomito dal fianco.",
+        "Arriva fin dove possibile senza dolore, fai una pausa e torna lentamente. Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "forza",
-      "riabilitazione-post-operatoria"
+      "rinforzo"
     ]
   }
 }

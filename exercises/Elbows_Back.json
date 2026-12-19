@@ -23,20 +23,31 @@
   "id": "Elbows_Back",
   "translations": {
     "it": {
-      "name": "Gomiti indietro",
+      "name": "Retrazione scapolare con mani sui fianchi",
+      "description": "Apertura del torace e attivazione dei muscoli retrattori della scapola (romboidi, trapezio medio); contrasta la postura a spalle chiuse.",
       "instructions": [
-        "Stai in piedi dritto.",
-        "Appoggia entrambe le mani sulla zona lombare, con le dita rivolte verso il basso e i gomiti verso l'esterno.",
-        "Poi tira delicatamente i gomiti indietro cercando di avvicinarli tra loro."
+        "In piedi, con la schiena dritta.",
+        "Appoggia le mani sulla zona lombare, dita rivolte verso il basso e gomiti aperti.",
+        "Porta delicatamente i gomiti indietro avvicinando le scapole, senza inarcare la zona lombare. Mantieni 5-10 secondi e ripeti 8-10 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "spalla",
-      "postura"
+      "dorsale"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "dorsale",
+      "mobilita",
+      "allungamento"
     ]
   }
 }

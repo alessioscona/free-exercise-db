@@ -22,19 +22,28 @@
   "id": "Kneeling_Hip_Flexor",
   "translations": {
     "it": {
-      "name": "Allungamento dei flessori dell'anca in ginocchio",
+      "name": "Allungamento dei flessori dell'anca in ginocchio (ileopsoas)",
+      "description": "Allungamento dell'ileopsoas e del retto femorale in posizione di affondo con ginocchio a terra; indicato quando la rigidità dei flessori d'anca contribuisce alla lombalgia.",
       "instructions": [
-        "Inginocchiati su un tappetino e porta il ginocchio destro in avanti in modo che la pianta del piede sia appoggiata al pavimento, poi estendi la gamba sinistra dietro di te in modo che il dorso del piede sia appoggiato al pavimento.",
-        "Sposta il peso in avanti finché non avverti un allungamento nell'anca. Mantieni per 15 secondi, poi ripeti dall'altro lato."
+        "In ginocchio su un tappetino (o un cuscino sotto il ginocchio), porta avanti il piede destro appoggiandolo a terra con il ginocchio a 90°; la gamba sinistra resta dietro con il dorso del piede a terra.",
+        "Contrai i glutei, porta il bacino in retroversione e sposta il peso in avanti finché senti l'allungamento davanti all'anca sinistra, senza inarcare la schiena. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "lombare"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-ginocchio",
     "tags": [
       "anca",
-      "allungamento",
-      "mobilita"
+      "lombare",
+      "allungamento"
     ]
   }
 }

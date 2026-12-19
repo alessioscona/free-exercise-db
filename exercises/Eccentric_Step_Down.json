@@ -1,0 +1,50 @@
+{
+  "name": "Eccentric Step Down",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "glutes"
+  ],
+  "instructions": [
+    "Stand on a step on one leg, the other leg hanging off the edge.",
+    "Slowly bend the standing knee to lower the other heel towards the floor, keeping the knee in line with the foot.",
+    "Lightly touch the floor with the heel and straighten back up. Repeat 8-12 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Eccentric_Step_Down",
+  "translations": {
+    "it": {
+      "name": "Discesa controllata dal gradino (step-down eccentrico)",
+      "description": "Rinforzo eccentrico del quadricipite e controllo del ginocchio scendendo lentamente da un gradino; riproduce la discesa delle scale ed è indicato nel dolore femoro-rotuleo e dopo chirurgia del ginocchio.",
+      "instructions": [
+        "In piedi su un gradino in appoggio su una gamba, con l'altra libera oltre il bordo (anteriore o laterale); tieniti al corrimano se necessario.",
+        "Piega lentamente il ginocchio di appoggio in 3 secondi, abbassando il tallone dell'altra gamba verso il pavimento; il ginocchio resta allineato al piede e il bacino orizzontale.",
+        "Sfiora il pavimento con il tallone e torna su. Esegui 2-3 serie da 8-12 ripetizioni; inizia con un gradino basso."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "rinforzo",
+      "controllo-motorio"
+    ]
+  }
+}

@@ -22,21 +22,30 @@
   "id": "On-Your-Back_Quad_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento del quadricipite sdraiati sulla schiena",
+      "name": "Allungamento del quadricipite da supino al bordo del lettino",
+      "description": "Allungamento del quadricipite e del flessore d'anca con la gamba che scende dal bordo del lettino o della panca.",
       "instructions": [
-        "Sdraiati su una panca piana o su un gradino e lascia penzolare una gamba e un braccio oltre il bordo.",
-        "Piega il ginocchio e afferra la parte superiore del piede. Mentre esegui il movimento, fai attenzione a non inarcare la zona lombare.",
-        "Porta l'ombelico verso la colonna per mantenere il bacino in posizione neutra. Spingi il piede verso il basso contro la mano. Per accentuare l'allungamento dell'anca, solleva verso il soffitto l'anca della gamba che stai tenendo.",
-        "Cambia lato."
+        "Sdraiati supino su un lettino o una panca vicino al bordo e lascia scendere una gamba e un braccio dal lato.",
+        "Piega il ginocchio e afferra il dorso del piede, senza inarcare la zona lombare.",
+        "Porta l'ombelico verso la colonna per mantenere la schiena neutra e spingi il piede contro la mano; per aggiungere l'allungamento dell'anca solleva verso il soffitto il fianco della gamba tenuta.",
+        "Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
-      "allungamento",
+      "ginocchio",
       "anca",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

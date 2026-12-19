@@ -1,7 +1,7 @@
 {
   "name": "Middle Back Shrug",
   "force": "pull",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": "isolation",
   "equipment": "dumbbell",
   "primaryMuscles": [
@@ -22,22 +22,32 @@
   "id": "Middle_Back_Shrug",
   "translations": {
     "it": {
-      "name": "Scrollata per dorsali medi",
+      "name": "Retrazione scapolare da prono con manubri",
+      "description": "Attivazione selettiva dei romboidi e del trapezio medio senza movimento del braccio; esercizio di base per la discinesia scapolare.",
       "instructions": [
-        "Sdraiati prono su una panca inclinata tenendo un manubrio in ciascuna mano. Le braccia devono essere completamente estese, pendenti verso il pavimento. I palmi delle mani devono essere rivolti l'uno verso l'altro. Questa sarà la tua posizione di partenza.",
-        "Mentre espiri, contrai le scapole l'una verso l'altra e mantieni la contrazione per un secondo intero. Suggerimento: questo movimento è come l'azione inversa di un abbraccio, o come cercare di eseguire delle alzate laterali posteriori come se non avessi le braccia.",
-        "Mentre inspiri, riporta alla posizione di partenza.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Sdraiati a pancia in giù su una panca inclinata (o sul bordo del letto) con un manubrio leggero in ogni mano, braccia tese verso il pavimento e palmi che si guardano.",
+        "Espirando, avvicina le scapole tra loro e verso il basso senza piegare i gomiti, come in un \"abbraccio al contrario\"; mantieni 2-3 secondi.",
+        "Inspirando, rilascia lentamente.",
+        "Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "dorsale",
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "prono",
     "tags": [
-      "schiena",
-      "stabilizzazione",
-      "forza",
-      "postura"
+      "dorsale",
+      "spalla",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

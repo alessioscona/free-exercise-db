@@ -20,19 +20,26 @@
   "id": "Side_Neck_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento laterale del collo",
+      "name": "Allungamento laterale del collo (trapezio superiore e scaleni)",
+      "description": "Allungamento del trapezio superiore e degli scaleni con inclinazione laterale del capo; indicato per tensioni cervico-scapolari e postura prolungata al computer.",
       "instructions": [
-        "Inizia con le spalle rilassate, inclina delicatamente la testa verso la spalla.",
-        "Aiuta l'allungamento con una trazione delicata sul lato della testa."
+        "Seduto o in piedi, con le spalle rilassate e abbassate, inclina lentamente l'orecchio verso la spalla senza sollevare la spalla opposta.",
+        "Per aumentare l'allungamento appoggia la mano dello stesso lato sulla testa e accompagna con una leggera pressione. Mantieni 20-30 secondi e ripeti dall'altro lato, 2-3 volte per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "cervicale"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "collo",
-      "allungamento",
-      "mobilita"
+      "cervicale",
+      "allungamento"
     ]
   }
 }

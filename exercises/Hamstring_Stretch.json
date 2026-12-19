@@ -21,20 +21,29 @@
   "id": "Hamstring_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dei femorali",
+      "name": "Allungamento dei femorali da supino con cintura",
+      "description": "Allungamento passivo degli ischiocrurali e del polpaccio da supino con cintura o elastico; posizione che protegge la zona lombare.",
       "instructions": [
-        "Sdraiati sulla schiena con una gamba estesa verso l'alto, con l'anca a novanta gradi. Mantieni l'altra gamba piatta a terra.",
-        "Passa una cintura, un elastico o una corda attorno all'avampiede. Questa sarà la tua posizione di partenza.",
-        "Tira la cintura per creare tensione nei polpacci e nei femorali. Mantieni questo allungamento per 10-30 secondi e ripeti con l'altra gamba."
+        "Sdraiati supino con una gamba sollevata verso il soffitto (anca a circa 90°) e l'altra distesa a terra.",
+        "Fai passare una cintura, un asciugamano o un elastico sotto la pianta del piede sollevato.",
+        "Tira la cintura mantenendo il ginocchio il più disteso possibile finché senti l'allungamento dietro la coscia e il polpaccio. Mantieni 20-30 secondi, 2-3 volte per lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "ginocchio"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
-      "allungamento",
-      "mobilita",
-      "bassa-intensita"
+      "anca",
+      "ginocchio",
+      "allungamento"
     ]
   }
 }

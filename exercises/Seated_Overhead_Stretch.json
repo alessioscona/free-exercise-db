@@ -22,22 +22,30 @@
   "id": "Seated_Overhead_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento sopra la testa da seduto",
+      "name": "Inclinazione laterale del tronco da seduto a terra",
+      "description": "Allungamento laterale del tronco seduti a terra con le piante dei piedi unite; allunga anche gli adduttori.",
       "instructions": [
-        "Siediti con la schiena dritta su un tappetino per esercizi.",
-        "Unisci le piante dei piedi con i piedi a circa 15-20 cm davanti alle anche.",
-        "Appoggia una mano sul pavimento accanto a te e l'altra dietro la testa.",
-        "Solleva il gomito verso il soffitto inclinando il busto dal lato opposto. Mantieni per 10-20 secondi, poi cambia lato."
+        "Siediti a terra con la schiena dritta.",
+        "Unisci le piante dei piedi a circa 15-20 cm dal bacino.",
+        "Appoggia una mano a terra accanto a te e l'altra dietro la testa.",
+        "Solleva il gomito verso il soffitto inclinando il busto dal lato opposto. Mantieni 15-20 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "dorsale"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "allungamento",
-      "mobilita",
-      "schiena",
-      "respirazione"
+      "lombare",
+      "dorsale",
+      "allungamento"
     ]
   }
 }

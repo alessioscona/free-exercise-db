@@ -1,7 +1,7 @@
 {
   "name": "Quad Stretch",
   "force": "static",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": null,
   "equipment": "other",
   "primaryMuscles": [
@@ -20,20 +20,28 @@
   "id": "Quad_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dei quadricipiti",
+      "name": "Allungamento del quadricipite in decubito laterale con cintura",
+      "description": "Allungamento del quadricipite e del flessore d'anca sdraiati sul fianco con l'aiuto di una cintura; adatto a chi non raggiunge il piede con la mano.",
       "instructions": [
-        "Sdraiati su un fianco. Fai passare una cintura, una corda o un elastico attorno al piede superiore. Fletti il ginocchio ed estendi l'anca, cercando di toccare i glutei con il piede, e tieni la cintura con le mani. Questa sarà la tua posizione di partenza.",
-        "Con la cintura tenuta sopra la spalla o sopra la testa, tira delicatamente per aumentare l'allungamento dei quadricipiti. Mantieni per 10-20 secondi, poi cambia lato."
+        "Sdraiati sul fianco e fai passare una cintura attorno al piede superiore. Piega il ginocchio portando il piede verso il gluteo ed estendi l'anca, tenendo la cintura con le mani. Questa è la posizione di partenza.",
+        "Tira delicatamente la cintura per aumentare l'allungamento davanti alla coscia, senza inarcare la schiena. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
-      "anca",
+    "regions": [
       "ginocchio",
-      "mobilita"
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "decubito-laterale",
+    "tags": [
+      "ginocchio",
+      "anca",
+      "allungamento"
     ]
   }
 }

@@ -1,0 +1,46 @@
+{
+  "name": "Terminal Knee Extension with Band",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Loop a band around a sturdy post and behind your knee, facing the anchor.",
+    "Start with the knee slightly bent, then straighten it fully against the band, squeezing the thigh.",
+    "Hold for 2 seconds and return slowly. Repeat 10-15 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Terminal_Knee_Extension_Band",
+  "translations": {
+    "it": {
+      "name": "Estensione terminale del ginocchio con elastico (TKE)",
+      "description": "Rinforzo del quadricipite (in particolare del vasto mediale) negli ultimi gradi di estensione in catena cinetica chiusa; indicato dopo ricostruzione del legamento crociato e nel dolore femoro-rotuleo.",
+      "instructions": [
+        "Fissa un elastico ad anello a un supporto stabile all'altezza del ginocchio e fallo passare dietro il ginocchio, in piedi di fronte al punto di ancoraggio.",
+        "Parti con il ginocchio leggermente piegato e distendilo completamente contro la resistenza dell'elastico, contraendo la coscia; il tallone resta a terra.",
+        "Mantieni 2 secondi e torna lentamente. Esegui 2-3 serie da 10-15 ripetizioni."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "ginocchio",
+      "rinforzo",
+      "controllo-motorio"
+    ]
+  }
+}

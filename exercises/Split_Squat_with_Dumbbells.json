@@ -1,7 +1,7 @@
 {
   "name": "Split Squat with Dumbbells",
   "force": "push",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "dumbbell",
   "primaryMuscles": [
@@ -25,22 +25,32 @@
   "id": "Split_Squat_with_Dumbbells",
   "translations": {
     "it": {
-      "name": "Split Squat con Manubri",
+      "name": "Split squat con piede posteriore rialzato (bulgaro)",
+      "description": "Rinforzo monopodalico di quadricipite e gluteo con piede posteriore su un rialzo; fase avanzata della riabilitazione di ginocchio e anca.",
       "instructions": [
-        "Posizionati in una stance sfalsata con il piede posteriore sollevato e il piede anteriore avanti.",
-        "Tieni un manubrio in ciascuna mano, lasciandoli pendere ai lati. Questa sarà la tua posizione di partenza.",
-        "Inizia scendendo, flettendo ginocchio e anca per abbassare il corpo. Mantieni una buona postura durante tutto il movimento. Mantieni il ginocchio anteriore allineato con il piede durante l'esecuzione dell'esercizio.",
-        "Nel punto più basso del movimento, spingi attraverso il tallone per estendere ginocchio e anca e riportarti alla posizione di partenza."
+        "Mettiti in posizione divaricata sagittale con il piede posteriore appoggiato su un rialzo (sedia, gradino) e il piede anteriore ben avanti.",
+        "Tieni le braccia lungo i fianchi, a corpo libero o con un manubrio in ogni mano. Questa è la posizione di partenza.",
+        "Scendi piegando ginocchio e anca della gamba anteriore, mantenendo il busto eretto e il ginocchio allineato al piede.",
+        "Spingi sul tallone anteriore per risalire. Esegui 2-3 serie da 6-10 ripetizioni per gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
       "anca",
-      "forza",
-      "stabilizzazione"
+      "rinforzo",
+      "equilibrio"
     ]
   }
 }

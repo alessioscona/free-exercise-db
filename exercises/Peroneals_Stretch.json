@@ -1,7 +1,7 @@
 {
   "name": "Peroneals Stretch",
   "force": "static",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": null,
   "equipment": "other",
   "primaryMuscles": [
@@ -20,20 +20,26 @@
   "id": "Peroneals_Stretch",
   "translations": {
     "it": {
-      "name": "Stretching dei peronei",
+      "name": "Allungamento dei peronieri (inversione della caviglia con cintura)",
+      "description": "Allungamento dei muscoli peronieri portando il piede in inversione con una cintura.",
       "instructions": [
-        "In posizione seduta, avvolgi una cintura, una corda o un elastico attorno a un piede. Questa sarà la tua posizione di partenza.",
-        "Con la gamba estesa e il tallone sollevato da terra, tira la cintura in modo che il piede sia in inversione, con la parte interna del piede tirata verso di te. Mantieni per 10-20 secondi, poi cambia lato."
+        "Seduto, fai passare una cintura o un elastico attorno a un piede. Questa è la posizione di partenza.",
+        "Con la gamba distesa e il tallone sollevato da terra, tira la cintura ruotando la pianta del piede verso l'interno (inversione). Mantieni 20-30 secondi e cambia lato; evita nelle prime settimane dopo una distorsione laterale di caviglia."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "seduto",
     "tags": [
-      "caviglia",
-      "piede",
-      "allungamento",
-      "mobilita"
+      "caviglia-piede",
+      "allungamento"
     ]
   }
 }

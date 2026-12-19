@@ -24,19 +24,32 @@
   "id": "Trail_Running_Walking",
   "translations": {
     "it": {
-      "name": "Corsa/Camminata su sentiero",
+      "name": "Cammino a passo sostenuto (anche su terreno vario)",
+      "description": "Attività aerobica di base per il ricondizionamento generale, la lombalgia cronica e l'artrosi di anca e ginocchio; il terreno vario aggiunge una componente propriocettiva.",
       "instructions": [
-        "Correre o camminare su sentieri farà pompare il sangue e battere il cuore quasi immediatamente. Assicurati di avere scarpe adeguate. Mentre usi i muscoli di polpacci e glutei per tirarti su per una salita, ginocchia, articolazioni e caviglie assorbono la maggior parte dell'impatto nella discesa. Fai passi più piccoli quando cammini in discesa, mantieni le ginocchia piegate per ridurre l'impatto e rallenta per evitare di cadere.",
-        "Una persona di 150 libbre può bruciare oltre 200 calorie in 30 minuti camminando in salita, rispetto a 175 su una superficie piana. Se corre sul sentiero, una persona di 150 libbre può bruciare ben oltre 500 calorie in 30 minuti."
+        "Indossa scarpe comode e ammortizzate. Cammina a passo sostenuto per 20-40 minuti, a un'intensità che ti faccia respirare più velocemente ma ti permetta ancora di parlare. Inizia su terreno piano e passa gradualmente a percorsi con salite o sterrati.",
+        "In discesa accorcia il passo e mantieni le ginocchia leggermente flesse per ridurre l'impatto. Aumenta durata e intensità in modo graduale, senza peggioramento dei sintomi il giorno dopo."
       ]
     }
   },
   "physiotherapy": {
-    "suitable": false,
-    "tags": [
-      "deambulazione",
+    "suitable": true,
+    "regions": [
+      "anca",
       "ginocchio",
-      "caviglia"
+      "caviglia-piede"
+    ],
+    "goals": [
+      "aerobico",
+      "equilibrio"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "anca",
+      "ginocchio",
+      "caviglia-piede",
+      "aerobico",
+      "equilibrio"
     ]
   }
 }

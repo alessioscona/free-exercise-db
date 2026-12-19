@@ -1,0 +1,46 @@
+{
+  "name": "Open Book Thoracic Rotation",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "chest"
+  ],
+  "instructions": [
+    "Lie on your side with hips and knees bent to 90 degrees and both arms straight in front of you.",
+    "Keeping your knees together, open the top arm across your body towards the floor behind you, following your hand with your eyes.",
+    "Hold for 3-5 seconds and return. Repeat 10 times on each side."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Thoracic_Open_Book",
+  "translations": {
+    "it": {
+      "name": "Rotazione toracica in decubito laterale (open book)",
+      "description": "Mobilizzazione del rachide toracico in rotazione con il bacino stabilizzato; utile nella rigidità dorsale, nella cervicalgia e nei problemi di spalla.",
+      "instructions": [
+        "Sdraiati sul fianco con anche e ginocchia piegate a 90° e le braccia tese davanti a te, palmi uniti; un cuscino sotto la testa.",
+        "Mantenendo le ginocchia unite e appoggiate, apri il braccio superiore portandolo verso il pavimento dietro di te, come se aprissi un libro, seguendo la mano con lo sguardo.",
+        "Mantieni 3-5 secondi respirando e torna. Ripeti 10 volte per lato."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "dorsale"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "decubito-laterale",
+    "tags": [
+      "dorsale",
+      "mobilita"
+    ]
+  }
+}

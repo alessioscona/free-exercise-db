@@ -1,7 +1,7 @@
 {
   "name": "Lying Crossover",
   "force": "static",
-  "level": "expert",
+  "level": "intermediate",
   "mechanic": null,
   "equipment": "body only",
   "primaryMuscles": [
@@ -22,22 +22,34 @@
   "id": "Lying_Crossover",
   "translations": {
     "it": {
-      "name": "Incrocio da sdraiato",
+      "name": "Rotazione lombare da supino con ginocchio incrociato (contrazione-rilassamento con operatore)",
+      "description": "Tecnica PNF contrazione-rilassamento per i rotatori del tronco e il gluteo, eseguita con l'operatore che stabilizza la spalla.",
       "instructions": [
-        "Sdraiati sulla schiena con le gambe estese.",
-        "Incrocia una gamba sopra il corpo con il ginocchio flesso, cercando di toccare il pavimento con il ginocchio. Il partner deve inginocchiarsi accanto a te, tenendo la spalla verso il basso con una mano e controllando la gamba incrociata con l'altra. Questa sarà la tua posizione di partenza.",
-        "Cerca di sollevare il ginocchio flesso da terra mentre il partner impedisce qualsiasi movimento effettivo.",
-        "Dopo 10-20 secondi, rilascia la gamba mentre il partner spinge delicatamente il ginocchio verso il pavimento. Ripeti dall'altro lato."
+        "Sdraiati supino con le gambe distese.",
+        "Incrocia una gamba sopra il corpo con il ginocchio piegato, portandolo verso il pavimento; l'operatore, in ginocchio accanto a te, tiene ferma la spalla con una mano e controlla la gamba con l'altra. Questa è la posizione di partenza.",
+        "Prova a sollevare il ginocchio da terra per 6-10 secondi mentre l'operatore impedisce il movimento.",
+        "Rilassa: l'operatore accompagna delicatamente il ginocchio verso il pavimento e mantiene 20-30 secondi. Ripeti dall'altro lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "anca"
+    ],
+    "goals": [
+      "allungamento",
+      "mobilita"
+    ],
+    "position": "supino",
     "tags": [
+      "lombare",
       "anca",
       "allungamento",
       "mobilita",
-      "propriocezione"
+      "con-operatore",
+      "pnf"
     ]
   }
 }

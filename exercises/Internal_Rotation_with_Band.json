@@ -23,23 +23,29 @@
   "id": "Internal_Rotation_with_Band",
   "translations": {
     "it": {
-      "name": "Rotazione interna con elastico",
+      "name": "Rotazione interna di spalla con elastico (gomito al fianco)",
+      "description": "Rinforzo dei rotatori interni (sottoscapolare) con elastico; completa il lavoro sulla cuffia dei rotatori.",
       "instructions": [
-        "Fissa l'elastico attorno a un palo. L'elastico deve trovarsi alla stessa altezza del gomito. Posizionati in piedi con il fianco destro verso l'elastico a una distanza di circa mezzo metro.",
-        "Afferra l'estremità dell'elastico con la mano destra e mantieni il gomito ben premuto contro il fianco. Si consiglia di tenere un cuscinetto o un foam roller in posizione con il gomito per mantenerlo saldamente in sede.",
-        "Con il braccio in posizione, il gomito deve essere flesso a 90 gradi con la mano lontana dal busto. Questa sarà la tua posizione di partenza.",
-        "Esegui il movimento ruotando il braccio con un movimento di rotazione interna, mantenendo il gomito in posizione.",
-        "Continua il più possibile, fai una pausa, poi riporta alla posizione di partenza."
+        "Fissa l'elastico all'altezza del gomito e mettiti di fianco al punto di ancoraggio, con il lato destro rivolto verso di esso.",
+        "Afferra l'elastico con la mano destra tenendo il gomito aderente al fianco; un asciugamano arrotolato tra gomito e tronco aiuta a mantenere la posizione.",
+        "Gomito piegato a 90° con la mano rivolta verso l'esterno: questa è la posizione di partenza.",
+        "Ruota l'avambraccio verso l'interno portando la mano verso l'addome, senza staccare il gomito dal fianco.",
+        "Fai una pausa e torna lentamente alla posizione di partenza. Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "forza",
-      "riabilitazione-post-operatoria"
+      "rinforzo"
     ]
   }
 }

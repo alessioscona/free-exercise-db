@@ -27,21 +27,30 @@
   "id": "Spinal_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento spinale",
+      "name": "Rotazione e flessione del tronco da seduto con mani dietro la nuca",
+      "description": "Mobilizzazione del rachide dorsale in rotazione e flessione laterale da seduto su sedia.",
       "instructions": [
-        "Siediti su una sedia con la schiena dritta e i piedi ben appoggiati a terra.",
-        "Intreccia le dita dietro la testa, con i gomiti verso l'esterno e il mento abbassato.",
-        "Ruota la parte superiore del corpo verso un lato di circa tre volte tanto quanto riesci. Poi piegati in avanti e ruota il busto per portare il gomito verso il pavimento all'interno del ginocchio.",
-        "Riporta il busto in posizione eretta e poi ripeti dall'altro lato."
+        "Siediti su una sedia con la schiena dritta e i piedi ben appoggiati.",
+        "Intreccia le dita dietro la nuca, gomiti aperti e mento leggermente abbassato.",
+        "Ruota lentamente il busto da un lato per 3 volte, fin dove possibile senza dolore; poi inclinati in avanti ruotando, portando il gomito verso il pavimento all'interno del ginocchio.",
+        "Torna in posizione eretta e ripeti dall'altro lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "dorsale",
+      "lombare"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "seduto",
     "tags": [
-      "schiena",
-      "mobilita",
-      "allungamento"
+      "dorsale",
+      "lombare",
+      "mobilita"
     ]
   }
 }

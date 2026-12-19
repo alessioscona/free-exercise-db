@@ -25,23 +25,31 @@
   "id": "Leg_Lift",
   "translations": {
     "it": {
-      "name": "Sollevamento della gamba",
+      "name": "Flessione del ginocchio in piedi con appoggio",
+      "description": "Rinforzo dei muscoli ischiocrurali in stazione eretta portando il tallone verso il gluteo; esercizio semplice per la riabilitazione del ginocchio.",
       "instructions": [
-        "In piedi, ben dritto, con entrambi i piedi vicini alla larghezza delle spalle, afferra una superficie stabile come i lati di un rack per squat o lo schienale di una sedia per sostenerti e mantenere l'equilibrio.",
-        "Con o senza un peso alla caviglia, solleva una gamba dietro di te come se eseguissi un leg curl ma in piedi, mantenendo l'altra gamba distesa. Espira mentre esegui questo movimento.",
-        "Riporta lentamente la gamba sollevata verso il pavimento mentre inspiri.",
-        "Ripeti per il numero di ripetizioni consigliato.",
-        "Ripeti il movimento con la gamba opposta."
+        "In piedi con i piedi vicini, tieniti a un supporto stabile (schienale di una sedia, piano di lavoro).",
+        "Piega lentamente un ginocchio portando il tallone verso il gluteo, mantenendo le cosce allineate e la gamba di appoggio distesa; puoi aggiungere una cavigliera per aumentare il carico.",
+        "Riporta lentamente il piede a terra.",
+        "Esegui 2-3 serie da 10-15 ripetizioni.",
+        "Ripeti con l'altra gamba."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo",
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "anca",
-      "forza",
-      "equilibrio",
-      "stabilizzazione"
+      "ginocchio",
+      "rinforzo",
+      "mobilita"
     ]
   }
 }

@@ -10,7 +10,11 @@
   "secondaryMuscles": [
     "shoulders"
   ],
-  "instructions": [],
+  "instructions": [
+    "Lie on your side with your forearm on the floor, elbow directly under your shoulder, legs straight and stacked.",
+    "Lift your hips off the floor so your body forms a straight line from head to feet. Hold, breathing normally.",
+    "Lower your hips under control and repeat on the other side."
+  ],
   "category": "strength",
   "images": [
     "Side_Bridge/0.jpg",
@@ -19,16 +23,32 @@
   "id": "Side_Bridge",
   "translations": {
     "it": {
-      "name": "Ponte laterale",
-      "instructions": []
+      "name": "Plank laterale (side bridge)",
+      "description": "Stabilizzazione isometrica laterale del tronco (obliqui, quadrato dei lombi) e dei glutei medi; uno degli esercizi cardine per la stabilità lombare.",
+      "instructions": [
+        "Sdraiati sul fianco con l'avambraccio a terra, il gomito sotto la spalla e le gambe distese e sovrapposte (versione facilitata: ginocchia piegate a 90°).",
+        "Solleva il bacino da terra fino ad allineare testa, tronco e piedi, senza ruotare il busto; respira normalmente e mantieni 10-30 secondi.",
+        "Riabbassa il bacino con controllo e ripeti dall'altro lato, 3-5 volte per lato."
+      ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "core",
+      "lombare",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "decubito-laterale",
     "tags": [
       "core",
-      "stabilizzazione",
       "lombare",
+      "anca",
+      "rinforzo",
       "controllo-motorio"
     ]
   }

@@ -1,7 +1,7 @@
 {
   "name": "Superman",
   "force": "static",
-  "level": "beginner",
+  "level": "intermediate",
   "mechanic": "compound",
   "equipment": "body only",
   "primaryMuscles": [
@@ -25,22 +25,30 @@
   "id": "Superman",
   "translations": {
     "it": {
-      "name": "Superman",
+      "name": "Estensione di braccia e gambe da prono (superman)",
+      "description": "Rinforzo degli estensori del rachide, dei glutei e degli stabilizzatori scapolari da prono; fase intermedia del ricondizionamento lombare.",
       "instructions": [
-        "Per iniziare, sdraiati disteso e prono sul pavimento o sul tappetino. Le braccia devono essere completamente estese davanti a te. Questa è la posizione di partenza.",
-        "Solleva contemporaneamente braccia, gambe e petto dal pavimento e mantieni questa contrazione per 2 secondi. Consiglio: contrai i lombari per ottenere i migliori risultati da questo esercizio. Ricorda di espirare durante questo movimento. Nota: quando mantieni la posizione contratta, dovresti sembrare Superman mentre vola.",
-        "Inizia lentamente ad abbassare braccia, gambe e petto fino alla posizione di partenza inspirando.",
-        "Ripeti per il numero di ripetizioni raccomandato prescritto nel tuo programma."
+        "Sdraiati a pancia in giù con le braccia distese in avanti.",
+        "Solleva contemporaneamente di pochi centimetri braccia, gambe e petto dal pavimento, mantenendo lo sguardo verso terra; mantieni 2-5 secondi espirando. Versione facilitata: solleva solo braccio e gamba opposti.",
+        "Torna lentamente a terra inspirando.",
+        "Esegui 8-12 ripetizioni. Interrompi se compare dolore lombare."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare",
+      "dorsale"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "prono",
     "tags": [
       "lombare",
-      "schiena",
-      "stabilizzazione",
-      "forza"
+      "dorsale",
+      "rinforzo"
     ]
   }
 }

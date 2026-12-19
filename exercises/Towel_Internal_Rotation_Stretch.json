@@ -1,0 +1,46 @@
+{
+  "name": "Towel Internal Rotation Stretch",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "other",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Hold a towel behind your back: the healthy arm overhead and the affected arm behind your lower back.",
+    "Pull the towel upward with the healthy arm to slide the affected hand up your back.",
+    "Hold for 10-20 seconds and lower slowly. Repeat 5-10 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Towel_Internal_Rotation_Stretch",
+  "translations": {
+    "it": {
+      "name": "Rotazione interna della spalla con asciugamano dietro la schiena",
+      "description": "Mobilizzazione attivo-assistita della spalla in rotazione interna ed estensione (mano dietro la schiena); utile nella spalla congelata e dopo interventi.",
+      "instructions": [
+        "Tieni un asciugamano dietro la schiena: il braccio sano sopra la spalla e quello da trattare dietro la zona lombare.",
+        "Con il braccio sano tira l'asciugamano verso l'alto, facendo salire la mano del braccio da trattare lungo la schiena.",
+        "Mantieni 10-20 secondi e torna lentamente. Ripeti 5-10 volte."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "mobilita",
+      "allungamento"
+    ]
+  }
+}

@@ -25,20 +25,28 @@
   "translations": {
     "it": {
       "name": "Squat a corpo libero",
+      "description": "Rinforzo di quadricipiti, glutei e femorali in catena cinetica chiusa; esercizio funzionale di base per arto inferiore.",
       "instructions": [
-        "Stai in piedi con i piedi alla larghezza delle spalle. Puoi mettere le mani dietro la testa. Questa sarà la tua posizione di partenza.",
-        "Inizia il movimento flettendo le ginocchia e le anche, portando indietro il bacino.",
-        "Continua fino alla massima profondità se sei in grado, poi inverti rapidamente il movimento fino a tornare alla posizione di partenza. Mentre scendi, mantieni la testa e il petto alti e spingi le ginocchia verso l'esterno."
+        "In piedi, piedi alla larghezza delle spalle, braccia avanti o mani sui fianchi.",
+        "Piega anche e ginocchia portando il bacino indietro, mantenendo il busto eretto e il peso sui talloni.",
+        "Scendi fino a dove riesci senza dolore mantenendo le ginocchia allineate con le punte dei piedi (non devono cedere verso l'interno), poi risali spingendo sui talloni. Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "ginocchio",
+      "anca"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
     "tags": [
       "ginocchio",
       "anca",
-      "forza",
-      "controllo-motorio"
+      "rinforzo"
     ]
   }
 }

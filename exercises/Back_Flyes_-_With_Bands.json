@@ -27,24 +27,34 @@
   "id": "Back_Flyes_-_With_Bands",
   "translations": {
     "it": {
-      "name": "Croci inverse con elastici",
+      "name": "Aperture orizzontali con elastico (rinforzo dei retrattori scapolari)",
+      "description": "Rinforzo del deltoide posteriore, dei romboidi e del trapezio medio con elastico ancorato; migliora il controllo scapolare e la postura.",
       "instructions": [
-        "Fai passare un elastico attorno a un supporto fisso, come quello di un rack per squat.",
-        "Afferra l'elastico dalle maniglie e allontanati in modo che la tensione dell'elastico aumenti.",
-        "Estendi e solleva le braccia distese davanti a te. Suggerimento: le braccia devono essere distese e parallele al pavimento, perpendicolari al busto. I piedi devono essere ben saldi a terra, alla larghezza delle spalle. Questa sarà la tua posizione di partenza.",
-        "Mentre espiri, porta le braccia ai lati e indietro. Mantieni le braccia distese e parallele al pavimento. Continua il movimento finché le braccia non sono distese ai lati.",
-        "Dopo una pausa, torna alla posizione originale mentre inspiri.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Fissa l'elastico a un punto stabile (spalliera, maniglia di una porta chiusa) all'altezza del petto.",
+        "Afferra le estremità e allontanati finché l'elastico è leggermente in tensione.",
+        "Porta le braccia tese davanti a te all'altezza delle spalle, piedi alla larghezza delle spalle. Questa è la posizione di partenza.",
+        "Espirando, apri le braccia lateralmente avvicinando le scapole, mantenendo i gomiti quasi tesi e le spalle basse.",
+        "Fai una breve pausa e torna lentamente alla posizione di partenza inspirando.",
+        "Esegui 2-3 serie da 10-15 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "dorsale"
+    ],
+    "goals": [
+      "rinforzo",
+      "controllo-motorio"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "postura",
-      "forza"
+      "dorsale",
+      "rinforzo",
+      "controllo-motorio"
     ]
   }
 }

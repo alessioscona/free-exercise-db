@@ -1,0 +1,46 @@
+{
+  "name": "Chin Tuck",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "neck"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit or stand tall with your shoulders relaxed and eyes looking straight ahead.",
+    "Gently glide your head straight back, tucking your chin as if making a double chin, without tilting your head up or down.",
+    "Hold for 5 seconds, relax, and repeat 10 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Chin_Tuck",
+  "translations": {
+    "it": {
+      "name": "Retrazione cervicale (chin tuck)",
+      "description": "Attivazione dei flessori profondi del collo con scivolamento indietro del capo; esercizio di base per cervicalgia, cefalea cervicogenica e postura a capo protruso.",
+      "instructions": [
+        "Siediti (o stai in piedi) con la schiena dritta, le spalle rilassate e lo sguardo in avanti.",
+        "Fai scivolare dolcemente la testa all'indietro, come per creare un \"doppio mento\", senza inclinare il capo verso l'alto o verso il basso.",
+        "Mantieni 5 secondi, rilassa e ripeti 10 volte. Progressione: eseguilo da supino sollevando la testa di pochi millimetri dal cuscino."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "cervicale"
+    ],
+    "goals": [
+      "controllo-motorio",
+      "mobilita"
+    ],
+    "position": "seduto",
+    "tags": [
+      "cervicale",
+      "controllo-motorio",
+      "mobilita"
+    ]
+  }
+}

@@ -24,23 +24,30 @@
   "id": "External_Rotation",
   "translations": {
     "it": {
-      "name": "Rotazione Esterna",
+      "name": "Rotazione esterna di spalla in decubito laterale con manubrio",
+      "description": "Rinforzo dei rotatori esterni della spalla in decubito laterale con un manubrio leggero; tra gli esercizi con maggiore attivazione del sottospinoso.",
       "instructions": [
-        "Sdraiati su un fianco su una panca piana con un braccio che impugna un manubrio e l'altra mano appoggiata sopra la panca, piegata in modo da potervi appoggiare la testa.",
-        "Piega il gomito del braccio che impugna il manubrio in modo da creare un angolo di 90 gradi tra braccio e avambraccio. Suggerimento: mantieni il braccio parallelo al busto.",
-        "Ora piega il gomito mantenendo fermo il braccio. In questo modo l'avambraccio sarà parallelo al pavimento e perpendicolare al busto (Suggerimento: quindi l'avambraccio sarà direttamente davanti a te). Il braccio resterà fermo accanto al busto e dovrà essere parallelo al pavimento (allineato al busto in ogni momento). Questa sarà la tua posizione di partenza.",
-        "Mentre espiri, ruota esternamente l'avambraccio in modo che il manubrio venga sollevato con un movimento a semicerchio, mantenendo l'angolo di 90 gradi tra braccio e avambraccio. Continua questa rotazione esterna finché l'avambraccio è perpendicolare al pavimento e il busto è rivolto verso il soffitto. A questo punto mantieni la contrazione per un secondo.",
-        "Mentre inspiri, torna lentamente alla posizione di partenza.",
-        "Ripeti per il numero di ripetizioni consigliato, poi passa all'altro braccio."
+        "Sdraiati sul fianco (sul lettino o a terra) con la testa appoggiata sul braccio inferiore; tieni un manubrio leggero (0,5-2 kg) nella mano superiore.",
+        "Piega il gomito a 90° e tienilo appoggiato al fianco; un asciugamano arrotolato tra gomito e tronco aiuta a mantenere l'allineamento.",
+        "L'avambraccio è davanti all'addome, parallelo al pavimento: questa è la posizione di partenza.",
+        "Espirando, ruota il braccio sollevando il manubrio verso il soffitto senza staccare il gomito dal fianco; mantieni 1 secondo in alto.",
+        "Inspirando, torna lentamente alla posizione di partenza.",
+        "Esegui 2-3 serie da 10-15 ripetizioni, poi cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "decubito-laterale",
     "tags": [
       "spalla",
-      "stabilizzazione",
-      "forza"
+      "rinforzo"
     ]
   }
 }

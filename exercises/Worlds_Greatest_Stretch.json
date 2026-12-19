@@ -25,21 +25,31 @@
   "id": "Worlds_Greatest_Stretch",
   "translations": {
     "it": {
-      "name": "Il miglior stretching del mondo",
+      "name": "Affondo con rotazione toracica (world's greatest stretch)",
+      "description": "Sequenza di mobilità globale che combina affondo, apertura dell'anca, rotazione toracica e allungamento dei femorali; ottima come riscaldamento nelle fasi avanzate.",
       "instructions": [
-        "Questo è uno stretching in tre parti. Inizia con un affondo in avanti, con il piede anteriore appoggiato a terra e sulle punte del piede posteriore. Con le ginocchia piegate, accovacciati finché il ginocchio non è quasi a contatto con il terreno. Mantieni il busto eretto e mantieni questa posizione per 10-20 secondi.",
-        "Ora appoggia a terra il braccio dello stesso lato della gamba anteriore, con il gomito accanto al piede. L'altra mano deve essere appoggiata a terra, parallela alla gamba anteriore, per aiutarti a sostenerti durante questa parte dello stretching.",
-        "Dopo 10-20 secondi, appoggia le mani ai lati del piede anteriore. Solleva le punte del piede anteriore da terra ed estendi la gamba. Potresti dover riposizionare la gamba posteriore per farlo. Mantieni per 10-20 secondi, poi ripeti l'intera sequenza dall'altro lato."
+        "Esegui un affondo in avanti con il piede anteriore a terra e il ginocchio posteriore vicino al pavimento, busto eretto; mantieni 10-20 secondi.",
+        "Appoggia a terra la mano dal lato della gamba anteriore, all'interno del piede, e porta il gomito verso la caviglia; l'altra mano è a terra per sostegno (variante: ruota il busto portando il braccio verso il soffitto).",
+        "Dopo 10-20 secondi appoggia le mani ai lati del piede anteriore, solleva la punta e distendi il ginocchio anteriore. Mantieni 10-20 secondi e ripeti la sequenza dall'altro lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca",
+      "dorsale"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
       "anca",
-      "allungamento",
+      "dorsale",
       "mobilita",
-      "catena-cinetica"
+      "allungamento"
     ]
   }
 }

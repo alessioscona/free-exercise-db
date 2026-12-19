@@ -20,19 +20,26 @@
   "id": "Neck-SMR",
   "translations": {
     "it": {
-      "name": "Auto-rilascio miofasciale del collo",
+      "name": "Auto-massaggio della muscolatura paravertebrale cervicale con rullo",
+      "description": "Auto-trattamento miofasciale dei muscoli paravertebrali cervicali con rullo o mattarello; riduce la sensazione di tensione nella regione posteriore del collo.",
       "instructions": [
-        "Usando un rullo muscolare o un mattarello, posiziona il rullo dietro la testa e contro il collo. Assicurati di non posizionare il rullo direttamente contro la colonna vertebrale, ma leggermente ruotato in modo che sia premuto contro i muscoli ai lati della colonna. Questa sarà la tua posizione di partenza.",
-        "Partendo dalla parte superiore del collo, fai rotolare lentamente verso il basso i muscoli del collo, fermandoti nei punti di tensione per 10-30 secondi."
+        "Appoggia un rullo da massaggio (o un mattarello) dietro il collo, leggermente di lato rispetto alla colonna: il rullo deve premere sui muscoli, mai sulle vertebre.",
+        "Scorri lentamente dall'attaccatura del cranio verso la base del collo, soffermandoti 10-30 secondi sui punti più tesi. Ripeti sull'altro lato. Evita in caso di vertigini o dolore irradiato al braccio."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "cervicale"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "seduto",
     "tags": [
-      "collo",
-      "mobilita",
-      "allungamento"
+      "cervicale",
+      "rilascio-miofasciale"
     ]
   }
 }

@@ -1,0 +1,44 @@
+{
+  "name": "Isometric Shoulder External Rotation",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Stand side-on to a wall with your elbow bent to 90 degrees and tucked into your side, the back of your hand against the wall.",
+    "Push the back of your hand into the wall without moving the arm.",
+    "Hold for 5-10 seconds, relax and repeat 10 times."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Isometric_Shoulder_External_Rotation",
+  "translations": {
+    "it": {
+      "name": "Isometria di rotazione esterna della spalla al muro",
+      "description": "Contrazione isometrica dei rotatori esterni contro il muro; ben tollerata nelle fasi iniziali o dolorose delle tendinopatie della cuffia dei rotatori.",
+      "instructions": [
+        "In piedi di fianco a un muro, gomito piegato a 90° e aderente al fianco, con il dorso della mano appoggiato al muro (un asciugamano piegato fa da cuscinetto).",
+        "Spingi il dorso della mano contro il muro senza muovere il braccio, con un'intensità moderata e indolore.",
+        "Mantieni 5-10 secondi (fino a 30-45 secondi se indicato per effetto analgesico), rilassa e ripeti 5-10 volte. Puoi eseguire la stessa isometria in rotazione interna spingendo il palmo contro uno stipite."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "in-piedi",
+    "tags": [
+      "spalla",
+      "rinforzo"
+    ]
+  }
+}

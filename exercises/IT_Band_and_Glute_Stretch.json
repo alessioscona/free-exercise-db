@@ -1,7 +1,7 @@
 {
   "name": "IT Band and Glute Stretch",
   "force": "static",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": null,
   "equipment": "other",
   "primaryMuscles": [
@@ -20,19 +20,28 @@
   "id": "IT_Band_and_Glute_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento della bandelletta ileotibiale e dei glutei",
+      "name": "Allungamento di gluteo e tensore della fascia lata da supino con cintura",
+      "description": "Allungamento della catena laterale dell'anca (gluteo medio, tensore della fascia lata, bandelletta ileotibiale) portando la gamba tesa attraverso il corpo.",
       "instructions": [
-        "Fai passare una cintura, una corda o un elastico attorno a uno dei tuoi piedi e porta quella gamba attraverso il corpo verso il lato opposto, mantenendo la gamba estesa mentre sei sdraiato a terra. Questa sarà la tua posizione di partenza.",
-        "Mantenendo il piede sollevato dal pavimento, tira la cintura, usando la tensione per portare le dita del piede verso l'alto. Mantieni per 10-20 secondi e ripeti dall'altro lato."
+        "Sdraiato supino, fai passare una cintura sotto un piede e porta la gamba tesa attraverso il corpo verso il lato opposto, mantenendo le spalle a terra. Questa è la posizione di partenza.",
+        "Con il piede sollevato da terra, tira la cintura per aumentare l'allungamento sulla parte esterna di anca e coscia. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
-    "tags": [
-      "allungamento",
+    "regions": [
       "anca",
       "ginocchio"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
+    "tags": [
+      "anca",
+      "ginocchio",
+      "allungamento"
     ]
   }
 }

@@ -20,20 +20,28 @@
   "id": "Dynamic_Back_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dinamico della schiena",
+      "name": "Slanci delle braccia in flessione",
+      "description": "Mobilizzazione dinamica della spalla in flessione con ampiezza progressiva; utile come riscaldamento e per recuperare l'escursione articolare sopra la testa.",
       "instructions": [
-        "In piedi con i piedi alla larghezza delle spalle. Questa sarà la posizione di partenza.",
-        "Mantenendo le braccia distese, oscillale verso l'alto davanti a te per 5-10 volte, aumentando ogni volta il range di movimento finché le braccia non sono sopra la testa."
+        "In piedi, piedi alla larghezza delle spalle, braccia lungo i fianchi.",
+        "Con le braccia tese, portale in avanti e in alto con movimenti controllati, aumentando gradualmente l'ampiezza fino a superare la testa. Ripeti 5-10 volte senza forzare in caso di dolore."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "dorsale"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
-      "mobilita",
-      "allungamento",
-      "catena-cinetica"
+      "dorsale",
+      "mobilita"
     ]
   }
 }

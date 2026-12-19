@@ -20,19 +20,26 @@
   "id": "Peroneals-SMR",
   "translations": {
     "it": {
-      "name": "SMR dei peronei",
+      "name": "Auto-massaggio dei peronieri con foam roller",
+      "description": "Auto-trattamento miofasciale della loggia laterale della gamba con foam roller.",
       "instructions": [
-        "Sdraiati su un fianco, sostenendo il peso sull'avambraccio e su un foam roller posizionato sulla parte esterna della gamba inferiore. La gamba superiore può essere appoggiata sopra quella inferiore oppure incrociata davanti a te. Questa sarà la posizione di partenza.",
-        "Solleva i fianchi da terra e inizia a rullare dal sotto del ginocchio fino a sopra la caviglia sul lato della gamba, fermandoti sui punti di tensione per 10-30 secondi. Ripeti sull'altra gamba."
+        "Sdraiati sul fianco in appoggio sull'avambraccio, con il foam roller sotto la parte esterna della gamba; l'altra gamba può stare sopra o incrociata davanti. Questa è la posizione di partenza.",
+        "Solleva il bacino e scorri dal ginocchio alla caviglia sulla parte laterale della gamba, soffermandoti 10-30 secondi sui punti di tensione. Cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "caviglia-piede"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "decubito-laterale",
     "tags": [
-      "caviglia",
-      "allungamento",
-      "mobilita"
+      "caviglia-piede",
+      "rilascio-miofasciale"
     ]
   }
 }

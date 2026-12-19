@@ -24,23 +24,30 @@
   "id": "Crunches",
   "translations": {
     "it": {
-      "name": "Crunch",
+      "name": "Curl-up addominale",
+      "description": "Rinforzo del retto dell'addome con sollevamento limitato di testa e spalle, mantenendo la zona lombare in posizione neutra.",
       "instructions": [
-        "Sdraiati supino con i piedi appoggiati al pavimento, oppure su una panca con le ginocchia flesse a 90 gradi. Se appoggi i piedi su una panca, posizionali a una distanza di 8-10 cm e ruota le punte verso l'interno in modo che si tocchino.",
-        "Ora appoggia le mani leggermente ai lati della testa mantenendo i gomiti vicini al busto. Consiglio: non intrecciare le dita dietro la testa.",
-        "Mentre premi la zona lombare verso il pavimento per isolare meglio gli addominali, inizia a sollevare le spalle da terra.",
-        "Continua a premere verso il basso con la zona lombare il più possibile mentre contrai gli addominali ed espiri. Le spalle devono sollevarsi da terra solo di circa 10 cm e la zona lombare deve rimanere a contatto con il pavimento. Al culmine del movimento contrai con forza gli addominali e mantieni la contrazione per un secondo. Consiglio: concentrati su un movimento lento e controllato - non barare usando lo slancio.",
-        "Dopo la contrazione di un secondo, inizia a scendere lentamente verso la posizione di partenza mentre inspiri.",
-        "Ripeti per il numero di ripetizioni consigliato."
+        "Sdraiati supino con le ginocchia piegate e i piedi appoggiati a terra (oppure una gamba distesa, come nel curl-up di McGill).",
+        "Appoggia le mani sotto la zona lombare o incrociale sul petto; evita di tirare la testa con le mani.",
+        "Mantieni la colonna in posizione neutra, senza schiacciare né inarcare la schiena, e solleva leggermente testa e spalle dal pavimento.",
+        "Contrai l'addome espirando: le spalle si staccano da terra solo di pochi centimetri; mantieni 2-5 secondi.",
+        "Torna lentamente a terra inspirando.",
+        "Esegui 2-3 serie da 8-12 ripetizioni."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "core"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "supino",
     "tags": [
       "core",
-      "forza",
-      "controllo-motorio"
+      "rinforzo"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Intermediate Groin Stretch",
   "force": "static",
-  "level": "intermediate",
+  "level": "beginner",
   "mechanic": "isolation",
   "equipment": "other",
   "primaryMuscles": [
@@ -20,20 +20,26 @@
   "id": "Intermediate_Groin_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento intermedio per l'interno coscia",
+      "name": "Allungamento degli adduttori da supino con cintura",
+      "description": "Allungamento degli adduttori e dei femorali mediali da supino, portando lateralmente la gamba tesa con una cintura.",
       "instructions": [
-        "Sdraiati supino con le gambe estese. Fai passare una cintura, una corda o un elastico attorno a un piede e porta quella gamba il più possibile di lato. Questa sarà la tua posizione di partenza.",
-        "Tira delicatamente la cintura per creare tensione nei muscoli dell'interno coscia e nei femorali. Mantieni per 10-20 secondi e ripeti dall'altro lato."
+        "Sdraiati supino con le gambe distese. Fai passare una cintura o un elastico sotto un piede, solleva la gamba e portala lateralmente fin dove possibile. Questa è la posizione di partenza.",
+        "Tira delicatamente la cintura per aumentare l'allungamento all'interno della coscia, mantenendo il bacino a terra. Mantieni 20-30 secondi e cambia lato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "anca"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "supino",
     "tags": [
-      "allungamento",
       "anca",
-      "mobilita",
-      "bassa-intensita"
+      "allungamento"
     ]
   }
 }

@@ -10,7 +10,10 @@
       "type": "string"
     },
     "force": {
-      "type": [ "string", "null" ],
+      "type": [
+        "string",
+        "null"
+      ],
       "enum": [
         null,
         "static",
@@ -27,7 +30,10 @@
       ]
     },
     "mechanic": {
-      "type": [ "string", "null" ],
+      "type": [
+        "string",
+        "null"
+      ],
       "enum": [
         "isolation",
         "compound",
@@ -35,7 +41,10 @@
       ]
     },
     "equipment": {
-      "type": [ "string", "null" ],
+      "type": [
+        "string",
+        "null"
+      ],
       "enum": [
         null,
         "medicine ball",
@@ -136,7 +145,7 @@
     },
     "translations": {
       "type": "object",
-      "description": "Localized content keyed by BCP-47-ish language code (e.g. \"it\"). The instructions array MUST have the same length as the base \"instructions\" array so translations stay aligned 1:1.",
+      "description": "Localized content keyed by language code (e.g. \"it\"). Each locale is an independent, clinically reviewed rewrite: its instructions do not need to mirror the base English steps 1:1.",
       "additionalProperties": {
         "type": "object",
         "properties": {
@@ -148,6 +157,10 @@
             "items": {
               "type": "string"
             }
+          },
+          "description": {
+            "type": "string",
+            "description": "One-sentence clinical purpose/indication of the exercise."
           }
         },
         "required": [
@@ -158,10 +171,60 @@
     },
     "physiotherapy": {
       "type": "object",
-      "description": "Whether and why the exercise is suitable for physiotherapy/rehab use.",
+      "description": "Physiotherapy classification used to browse the catalog by body region, goal and patient position.",
       "properties": {
         "suitable": {
           "type": "boolean"
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "cervicale",
+              "spalla",
+              "gomito",
+              "polso-mano",
+              "dorsale",
+              "lombare",
+              "core",
+              "anca",
+              "ginocchio",
+              "caviglia-piede"
+            ]
+          },
+          "minItems": 1
+        },
+        "goals": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "mobilita",
+              "allungamento",
+              "rinforzo",
+              "controllo-motorio",
+              "equilibrio",
+              "rilascio-miofasciale",
+              "neurodinamica",
+              "respirazione",
+              "aerobico",
+              "pliometria"
+            ]
+          },
+          "minItems": 1
+        },
+        "position": {
+          "type": "string",
+          "enum": [
+            "supino",
+            "prono",
+            "decubito-laterale",
+            "seduto",
+            "in-piedi",
+            "quadrupedia",
+            "in-ginocchio"
+          ]
         },
         "tags": {
           "type": "array",
@@ -171,7 +234,10 @@
         }
       },
       "required": [
-        "suitable"
+        "suitable",
+        "regions",
+        "goals",
+        "position"
       ]
     }
   },
@@ -185,6 +251,8 @@
     "secondaryMuscles",
     "instructions",
     "category",
-    "images"
+    "images",
+    "translations",
+    "physiotherapy"
   ]
 }

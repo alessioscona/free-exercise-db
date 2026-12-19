@@ -24,16 +24,25 @@
   "id": "Round_The_World_Shoulder_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento delle spalle Round The World",
+      "name": "Mobilizzazione della spalla in estensione con bastone dietro la schiena",
+      "description": "Mobilizzazione attivo-assistita della spalla in estensione con bastone impugnato dietro i glutei; allunga la parte anteriore della spalla.",
       "instructions": [
-        "Stai in piedi dritto con le gambe unite, tenendo un bodybar o un manico di scopa.",
-        "Tieni il bastone dietro i fianchi con una presa più ampia della larghezza delle spalle. I palmi devono essere rivolti verso il basso e i pollici verso l'esterno.",
-        "Solleva lentamente le braccia dietro la testa. Non forzare se diventa difficile sollevare ulteriormente."
+        "In piedi con i piedi uniti, impugna un bastone (o un manico di scopa).",
+        "Tieni il bastone dietro i glutei con una presa più larga delle spalle, palmi rivolti verso il basso e pollici verso l'esterno.",
+        "Solleva lentamente il bastone allontanandolo dalla schiena; fermati appena senti resistenza, senza forzare. Ripeti 8-10 volte."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla"
+    ],
+    "goals": [
+      "mobilita",
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
       "spalla",
       "mobilita",

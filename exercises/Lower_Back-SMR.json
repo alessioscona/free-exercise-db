@@ -20,20 +20,26 @@
   "id": "Lower_Back-SMR",
   "translations": {
     "it": {
-      "name": "Auto-rilascio miofasciale della zona lombare",
+      "name": "Auto-massaggio della muscolatura lombare con foam roller",
+      "description": "Auto-trattamento miofasciale dei muscoli paravertebrali lombari, lateralmente alla colonna.",
       "instructions": [
-        "In posizione seduta, posiziona un foam roller sotto la zona lombare. Incrocia le braccia davanti a te e protrai le spalle. Questa sarà la tua posizione di partenza.",
-        "Solleva i fianchi da terra e inclinati indietro, mantenendo il peso sulla zona lombare. Ora sposta leggermente il peso su un lato, tenendolo lontano dalla colonna vertebrale e sui muscoli ai lati di essa. Rulla sulla zona lombare, mantenendo i punti di tensione per 10-30 secondi. Ripeti sull'altro lato."
+        "Siediti e posiziona il foam roller sotto la zona lombare; incrocia le braccia davanti al petto.",
+        "Solleva leggermente il bacino e sposta il peso su un lato, così da premere sui muscoli accanto alla colonna e non sulle vertebre. Scorri lentamente soffermandoti 10-30 secondi sui punti tesi, poi cambia lato. Interrompi in caso di dolore acuto o irradiato."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "lombare"
+    ],
+    "goals": [
+      "rilascio-miofasciale"
+    ],
+    "position": "supino",
     "tags": [
       "lombare",
-      "schiena",
-      "allungamento",
-      "mobilita"
+      "rilascio-miofasciale"
     ]
   }
 }

@@ -1,0 +1,44 @@
+{
+  "name": "Seated Knee Extension (Long Arc Quad)",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit on a chair with your back supported and feet on the floor.",
+    "Slowly straighten one knee fully, pulling your toes towards you.",
+    "Hold for 3-5 seconds and lower slowly. Repeat 10-15 times per leg."
+  ],
+  "category": "strength",
+  "images": [],
+  "id": "Seated_Knee_Extension",
+  "translations": {
+    "it": {
+      "name": "Estensione del ginocchio da seduto",
+      "description": "Rinforzo del quadricipite in catena cinetica aperta da seduto; semplice da eseguire a casa, anche con cavigliera, per artrosi di ginocchio e post-chirurgia.",
+      "instructions": [
+        "Siediti su una sedia con la schiena appoggiata e i piedi a terra.",
+        "Distendi lentamente un ginocchio fino all'estensione completa portando la punta del piede verso di te.",
+        "Mantieni 3-5 secondi e riabbassa lentamente. Esegui 2-3 serie da 10-15 ripetizioni per gamba; progressione con cavigliera da 0,5-3 kg."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "ginocchio"
+    ],
+    "goals": [
+      "rinforzo"
+    ],
+    "position": "seduto",
+    "tags": [
+      "ginocchio",
+      "rinforzo"
+    ]
+  }
+}

@@ -23,20 +23,28 @@
   "id": "Standing_Biceps_Stretch",
   "translations": {
     "it": {
-      "name": "Allungamento dei bicipiti in piedi",
+      "name": "Allungamento del bicipite e della spalla anteriore",
+      "description": "Allungamento del bicipite brachiale e del deltoide anteriore con le braccia in estensione dietro la schiena.",
       "instructions": [
-        "Intreccia le mani dietro la schiena con i palmi uniti, raddrizza le braccia e poi ruotale in modo che i palmi siano rivolti verso il basso.",
-        "Solleva le braccia e mantieni finché non senti un allungamento nei bicipiti."
+        "Intreccia le mani dietro la schiena, distendi i gomiti e ruota le braccia in modo che i palmi guardino verso il basso.",
+        "Solleva lentamente le braccia allontanandole dalla schiena, senza piegare il busto in avanti, fino a sentire l'allungamento sulla parte anteriore di spalle e braccia. Mantieni 20-30 secondi."
       ]
     }
   },
   "physiotherapy": {
     "suitable": true,
+    "regions": [
+      "spalla",
+      "gomito"
+    ],
+    "goals": [
+      "allungamento"
+    ],
+    "position": "in-piedi",
     "tags": [
-      "allungamento",
       "spalla",
       "gomito",
-      "mobilita"
+      "allungamento"
     ]
   }
 }

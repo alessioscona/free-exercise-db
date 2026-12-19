@@ -1,0 +1,46 @@
+{
+  "name": "Prone Press-Up (McKenzie Extension)",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abdominals"
+  ],
+  "instructions": [
+    "Lie face down with your hands under your shoulders.",
+    "Push your upper body up by straightening your arms, keeping your hips and pelvis relaxed on the floor.",
+    "Hold for 1-2 seconds and lower slowly. Repeat 10 times."
+  ],
+  "category": "stretching",
+  "images": [],
+  "id": "Prone_Press_Up",
+  "translations": {
+    "it": {
+      "name": "Estensione lombare da prono sulle braccia (McKenzie)",
+      "description": "Mobilizzazione ripetuta del rachide lombare in estensione secondo il metodo McKenzie; indicata nella lombalgia con preferenza direzionale in estensione (centralizzazione dei sintomi).",
+      "instructions": [
+        "Sdraiati a pancia in giù con le mani sotto le spalle (fase iniziale: resta qualche minuto in appoggio sugli avambracci).",
+        "Distendi le braccia sollevando il busto e lasciando bacino e glutei rilassati a terra: la schiena si estende passivamente.",
+        "Mantieni 1-2 secondi e scendi lentamente. Ripeti 10 volte. Prosegui solo se il dolore alla gamba si riduce o si sposta verso la schiena (centralizzazione); interrompi se peggiora o si irradia."
+      ]
+    }
+  },
+  "physiotherapy": {
+    "suitable": true,
+    "regions": [
+      "lombare"
+    ],
+    "goals": [
+      "mobilita"
+    ],
+    "position": "prono",
+    "tags": [
+      "lombare",
+      "mobilita"
+    ]
+  }
+}
